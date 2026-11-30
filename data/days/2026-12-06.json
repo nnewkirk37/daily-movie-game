@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-06",
+ "movies": [
+  {
+   "tmdb_id": 631842,
+   "imdb_id": "tt8272064",
+   "title": "Knock at the Cabin",
+   "year": 2023,
+   "imdb": 6.1,
+   "poster": "https://image.tmdb.org/t/p/w342/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg",
+   "cast": [
+    {
+     "name": "Dave Bautista",
+     "character": "Leonard",
+     "popularity": 4
+    },
+    {
+     "name": "Jonathan Groff",
+     "character": "Eric",
+     "popularity": 1.6
+    },
+    {
+     "name": "Ben Aldridge",
+     "character": "Andrew",
+     "popularity": 0.7
+    },
+    {
+     "name": "Nikki Amuka-Bird",
+     "character": "Sabrina",
+     "popularity": 0.9
+    },
+    {
+     "name": "Rupert Grint",
+     "character": "Redmond",
+     "popularity": 3.7
+    },
+    {
+     "name": "Abby Quinn",
+     "character": "Adriane",
+     "popularity": 1
+    },
+    {
+     "name": "Kristen Cui",
+     "character": "Wen",
+     "popularity": 0.2
+    },
+    {
+     "name": "McKenna Kerrigan",
+     "character": "Andrew's Mom",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ian Merrill Peakes",
+     "character": "Andrew's Father",
+     "popularity": 0.3
+    },
+    {
+     "name": "Denise Nakano",
+     "character": "TV Newscaster #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rose Luardo",
+     "character": "PWTC Spokeswoman",
+     "popularity": 0
+    },
+    {
+     "name": "Billy Vargus",
+     "character": "Seismologist",
+     "popularity": 0.1
+    },
+    {
+     "name": "Satomi Hofmann",
+     "character": "TV Newscaster #2",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kevin Leung",
+     "character": "Man with Child on TV",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lee Avant",
+     "character": "TV News Anchor #3",
+     "popularity": 0.2
+    },
+    {
+     "name": "Odera Adimorah",
+     "character": "International TV News Anchor",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kat Murphy",
+     "character": "Scottish Female Doctor",
+     "popularity": 0
+    },
+    {
+     "name": "Kittson O'Neill",
+     "character": "BBC Anchor",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lya Yanne",
+     "character": "Adoption Center Employee",
+     "popularity": 0.2
+    },
+    {
+     "name": "M. Night Shyamalan",
+     "character": "Infomercial Host",
+     "popularity": 1.8
+    },
+    {
+     "name": "Clare Louise Frost",
+     "character": "Infomercial Co-Host",
+     "popularity": 0.1
+    },
+    {
+     "name": "Hanna Gaffney",
+     "character": "Waitress",
+     "popularity": 0.1
+    },
+    {
+     "name": "Monica Fleurette",
+     "character": "Woman in Diner",
+     "popularity": 0.2
+    },
+    {
+     "name": "Saria Chen",
+     "character": "Adult Wen",
+     "popularity": 0
+    }
+   ]
+  },
+  {
+   "tmdb_id": 882569,
+   "imdb_id": "tt4873118",
+   "title": "Guy Ritchie's The Covenant",
+   "year": 2023,
+   "imdb": 7.5,
+   "poster": "https://image.tmdb.org/t/p/w342/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
+   "cast": [
+    {
+     "name": "Jake Gyllenhaal",
+     "character": "Master Sergeant John Kinley",
+     "popularity": 6.8
+    },
+    {
+     "name": "Dar Salim",
+     "character": "Ahmed",
+     "popularity": 3.1
+    },
+    {
+     "name": "Sean Sagar",
+     "character": "Charlie 'Jizzy' Crow",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jason Wong",
+     "character": "Joshua 'JJ' Jung",
+     "popularity": 0.5
+    },
+    {
+     "name": "Rhys Yates",
+     "character": "Tom 'Tom Cat' Hancock",
+     "popularity": 0.5
+    },
+    {
+     "name": "Christian Ochoa Lavernia",
+     "character": "Eduardo 'Chow Chow' Lopez",
+     "popularity": 1
+    },
+    {
+     "name": "Bobby Schofield",
+     "character": "Steve Kersher",
+     "popularity": 0.6
+    },
+    {
+     "name": "Emily Beecham",
+     "character": "Caroline Kinley",
+     "popularity": 1.9
+    },
+    {
+     "name": "Jonny Lee Miller",
+     "character": "Colonel Vokes",
+     "popularity": 2.7
+    },
+    {
+     "name": "Alexander Ludwig",
+     "character": "Sergeant Declan O'Brady",
+     "popularity": 2.9
+    },
+    {
+     "name": "Reza Diako",
+     "character": "Haadee",
+     "popularity": 0.7
+    },
+    {
+     "name": "James Nelson-Joyce",
+     "character": "Jack 'Jack Jack' Jackson",
+     "popularity": 1.2
+    },
+    {
+     "name": "Gary Anthony Stennette",
+     "character": "Desk Sergeant",
+     "popularity": 0.5
+    },
+    {
+     "name": "Saboor Sahak",
+     "character": "Afghan Man",
+     "popularity": 0.1
+    },
+    {
+     "name": "Antony Starr",
+     "character": "Eddie Parker",
+     "popularity": 2.7
+    },
+    {
+     "name": "Abbas Fasaei",
+     "character": "Pooya",
+     "popularity": 0.2
+    },
+    {
+     "name": "Hadi Khanjanpour",
+     "character": "Edris",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ash Goldeh",
+     "character": "Faraj",
+     "popularity": 0.2
+    },
+    {
+     "name": "Walid Shahalami",
+     "character": "Kalan",
+     "popularity": 0.2
+    },
+    {
+     "name": "Babrak Akbari",
+     "character": "Lashkar",
+     "popularity": 0.1
+    },
+    {
+     "name": "Fariba Sheikhan",
+     "character": "Basira",
+     "popularity": 0.4
+    },
+    {
+     "name": "Savannah Fort",
+     "character": "Jess",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kieran Fort",
+     "character": "Lil Chris",
+     "popularity": 0.1
+    },
+    {
+     "name": "Javid Hakim",
+     "character": "Ismail",
+     "popularity": 0.1
+    },
+    {
+     "name": "Shoaib Lodin",
+     "character": "Afghan Miner",
+     "popularity": 0
+    },
+    {
+     "name": "Marcus Glimne",
+     "character": "Medic",
+     "popularity": 0.1
+    },
+    {
+     "name": "Javier Ramos",
+     "character": "Archangel",
+     "popularity": 0.1
+    },
+    {
+     "name": "Altamasch Noor",
+     "character": "Didar",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marcel Zadé",
+     "character": "Jabar",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paeman Arianfar",
+     "character": "Fakhrudin",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ali Nazarian",
+     "character": "Mountain Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Damon Zolfaghari",
+     "character": "Ali",
+     "popularity": 0
+    },
+    {
+     "name": "Mo Ahmadi",
+     "character": "Commander Satar",
+     "popularity": 0.2
+    },
+    {
+     "name": "Swen Temmel",
+     "character": "Team Member Joe",
+     "popularity": 1
+    },
+    {
+     "name": "Cyrus Khodaveisi",
+     "character": "Wahid",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sina Parvaneh",
+     "character": "Zaman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Abdullah Noori-Nooristani Sunara",
+     "character": "Guv",
+     "popularity": 0
+    },
+    {
+     "name": "Ahmad Zaki Watandost",
+     "character": "Afghan Local",
+     "popularity": 0
+    },
+    {
+     "name": "Kawa Mawlayee",
+     "character": "Kawa",
+     "popularity": 0.1
+    },
+    {
+     "name": "Matthew Hawksley",
+     "character": "US Soldier",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jonathan Hunt",
+     "character": "US Soldier",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sergio Martí",
+     "character": "Miguel",
+     "popularity": 0.1
+    },
+    {
+     "name": "Paula Leiva",
+     "character": "Nurse",
+     "popularity": 0.1
+    },
+    {
+     "name": "Timothy Siddall",
+     "character": "First Officer Caro",
+     "popularity": 0.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 140300,
+   "imdb_id": "tt2267968",
+   "title": "Kung Fu Panda 3",
+   "year": 2016,
+   "imdb": 7.1,
+   "poster": "https://image.tmdb.org/t/p/w342/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+   "cast": [
+    {
+     "name": "Jack Black",
+     "character": "Po",
+     "popularity": 6.1
+    },
+    {
+     "name": "Bryan Cranston",
+     "character": "Li",
+     "popularity": 3.5
+    },
+    {
+     "name": "Dustin Hoffman",
+     "character": "Shifu",
+     "popularity": 3.3
+    },
+    {
+     "name": "Angelina Jolie",
+     "character": "Tigress",
+     "popularity": 7.7
+    },
+    {
+     "name": "J.K. Simmons",
+     "character": "Kai",
+     "popularity": 6.4
+    },
+    {
+     "name": "Jackie Chan",
+     "character": "Monkey",
+     "popularity": 10.6
+    },
+    {
+     "name": "Seth Rogen",
+     "character": "Mantis",
+     "popularity": 5.2
+    },
+    {
+     "name": "Lucy Liu",
+     "character": "Viper",
+     "popularity": 3.9
+    },
+    {
+     "name": "David Cross",
+     "character": "Crane",
+     "popularity": 2.3
+    },
+    {
+     "name": "Kate Hudson",
+     "character": "Mei Mei",
+     "popularity": 3.5
+    },
+    {
+     "name": "James Hong",
+     "character": "Mr. Ping",
+     "popularity": 2.4
+    },
+    {
+     "name": "Randall Duk Kim",
+     "character": "Oogway",
+     "popularity": 0.8
+    },
+    {
+     "name": "Steele Gagnon",
+     "character": "Bao",
+     "popularity": 0.5
+    },
+    {
+     "name": "Liam Knight",
+     "character": "Lei Lei",
+     "popularity": 0.1
+    },
+    {
+     "name": "Wayne Knight",
+     "character": "Big Fun / Hom-Lee",
+     "popularity": 2.1
+    },
+    {
+     "name": "Barbara Dirickson",
+     "character": "Grandma Panda",
+     "popularity": 0.4
+    },
+    {
+     "name": "Al Roker",
+     "character": "Sum",
+     "popularity": 1.2
+    },
+    {
+     "name": "Willie Geist",
+     "character": "Dim",
+     "popularity": 0.4
+    },
+    {
+     "name": "Fred Tatasciore",
+     "character": "Master Bear",
+     "popularity": 2.3
+    },
+    {
+     "name": "Pax Jolie-Pitt",
+     "character": "Yoo",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kelly Cooney Cilella",
+     "character": "Female Palace Goose",
+     "popularity": 0.2
+    },
+    {
+     "name": "Stephen Kearin",
+     "character": "Master Chicken",
+     "popularity": 0.6
+    },
+    {
+     "name": "Mick Wingert",
+     "character": "Farmer Goose / Farmer Rabbit",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ming Tsai",
+     "character": "Ming",
+     "popularity": 0.4
+    },
+    {
+     "name": "April Hong",
+     "character": "Mrs. Chow",
+     "popularity": 0.5
+    },
+    {
+     "name": "Knox Jolie-Pitt",
+     "character": "Ku Ku",
+     "popularity": 0.1
+    },
+    {
+     "name": "Zahara Jolie",
+     "character": "Meng Meng",
+     "popularity": 0.1
+    },
+    {
+     "name": "Shiloh Jolie",
+     "character": "Shuai Shuai",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jean-Claude Van Damme",
+     "character": "Master Croc",
+     "popularity": 5.1
+    },
+    {
+     "name": "Radzi Chinyanganya",
+     "character": "Mi",
+     "popularity": 0.4
+    },
+    {
+     "name": "Lindsey Russell",
+     "character": "Peony",
+     "popularity": 0.2
+    },
+    {
+     "name": "Joseph Izzo",
+     "character": "Dumpling Record Pig",
+     "popularity": 0.3
+    },
+    {
+     "name": "Lena Golia",
+     "character": "Cheering Bunny",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gus Culligan",
+     "character": "Panda Villager Kid",
+     "popularity": 0
+    },
+    {
+     "name": "Mike Mitchell",
+     "character": "Male Palace Goose / Smart Panda Villager",
+     "popularity": 0.9
+    }
+   ]
+  }
+ ]
+}
