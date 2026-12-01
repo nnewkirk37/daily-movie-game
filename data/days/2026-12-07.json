@@ -1,0 +1,860 @@
+{
+ "date": "2026-12-07",
+ "movies": [
+  {
+   "tmdb_id": 10764,
+   "imdb_id": "tt0830515",
+   "title": "Quantum of Solace",
+   "year": 2008,
+   "imdb": 6.5,
+   "poster": "https://image.tmdb.org/t/p/w342/e3DXXLJHGqMx9yYpXsql1XNljmM.jpg",
+   "cast": [
+    {
+     "name": "Daniel Craig",
+     "character": "James Bond",
+     "popularity": 4.4
+    },
+    {
+     "name": "Olga Kurylenko",
+     "character": "Camille",
+     "popularity": 7.1
+    },
+    {
+     "name": "Mathieu Amalric",
+     "character": "Dominic Greene",
+     "popularity": 1.5
+    },
+    {
+     "name": "Judi Dench",
+     "character": "M",
+     "popularity": 3.4
+    },
+    {
+     "name": "Giancarlo Giannini",
+     "character": "Mathis",
+     "popularity": 1.5
+    },
+    {
+     "name": "Gemma Arterton",
+     "character": "Strawberry Fields",
+     "popularity": 2.6
+    },
+    {
+     "name": "Jeffrey Wright",
+     "character": "Felix Leiter",
+     "popularity": 3.5
+    },
+    {
+     "name": "David Harbour",
+     "character": "Gregg Beam",
+     "popularity": 4.2
+    },
+    {
+     "name": "Jesper Christensen",
+     "character": "Mr. White",
+     "popularity": 1.1
+    },
+    {
+     "name": "Anatole Taubman",
+     "character": "Elvis",
+     "popularity": 0.6
+    },
+    {
+     "name": "Rory Kinnear",
+     "character": "Tanner",
+     "popularity": 2.9
+    },
+    {
+     "name": "Tim Pigott-Smith",
+     "character": "Foreign Secretary",
+     "popularity": 1.1
+    },
+    {
+     "name": "Joaquín Cosío",
+     "character": "General Medrano",
+     "popularity": 0.9
+    },
+    {
+     "name": "Fernando Guillén Cuervo",
+     "character": "Colonel of Police",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jesús Ochoa",
+     "character": "Lt. Orso",
+     "popularity": 0.7
+    },
+    {
+     "name": "Lucrezia Lante della Rovere",
+     "character": "Gemma",
+     "popularity": 0.4
+    },
+    {
+     "name": "Glenn Foster",
+     "character": "Mitchell",
+     "popularity": 0.3
+    },
+    {
+     "name": "Paul Ritter",
+     "character": "Guy Haines",
+     "popularity": 0.8
+    },
+    {
+     "name": "Simon Kassianides",
+     "character": "Yusef",
+     "popularity": 0.5
+    },
+    {
+     "name": "Stana Katic",
+     "character": "Corinne",
+     "popularity": 3.7
+    },
+    {
+     "name": "Neil Jackson",
+     "character": "Mr. Slate",
+     "popularity": 0.9
+    },
+    {
+     "name": "Oona Chaplin",
+     "character": "Perla de las Dunas Receptionist",
+     "popularity": 2.5
+    },
+    {
+     "name": "Brendan O'Hea",
+     "character": "Forensics Tech",
+     "popularity": 0.4
+    },
+    {
+     "name": "Rufus Wright",
+     "character": "Treasury Agent",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kari Patrice Coley",
+     "character": "Hôtel Dessalines Clerk",
+     "popularity": 0
+    },
+    {
+     "name": "Sarah Hadland",
+     "character": "Ocean Sky Receptionist",
+     "popularity": 0.9
+    },
+    {
+     "name": "Jake Seal",
+     "character": "Bartender on Virgin Flight",
+     "popularity": 0.2
+    },
+    {
+     "name": "Peñarandam Felix",
+     "character": "Bolivian Taxi Driver",
+     "popularity": 0.1
+    },
+    {
+     "name": "Emiliano Valdés",
+     "character": "Andean Grand Hotel Receptionist",
+     "popularity": 0
+    },
+    {
+     "name": "Daniel da Silva",
+     "character": "Andean Grand Hotel Porter",
+     "popularity": 0
+    },
+    {
+     "name": "Elizabeth Arciniega",
+     "character": "Mr. White's Girlfriend",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alessio Sossas",
+     "character": "Carabinieri on Radio",
+     "popularity": 0
+    },
+    {
+     "name": "Mark Wakeling",
+     "character": "MI6 Agent",
+     "popularity": 0.2
+    },
+    {
+     "name": "Susana Albornoz",
+     "character": "Woman with Bucket",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jacques Duckins",
+     "character": "Haitian Gang Member",
+     "popularity": 0
+    },
+    {
+     "name": "Anthony Hansell",
+     "character": "Dockside Valet",
+     "popularity": 0
+    },
+    {
+     "name": "Karin Lanz",
+     "character": "Gift Bag Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Christian Heller",
+     "character": "Man with Gift Bag",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dante Concha",
+     "character": "Investor at Party",
+     "popularity": 0
+    },
+    {
+     "name": "Diego Fernández de Córdoba",
+     "character": "Investor at Party",
+     "popularity": 0
+    },
+    {
+     "name": "Edwin Cedeño",
+     "character": "Investor at Party",
+     "popularity": 0
+    },
+    {
+     "name": "Mike Pérez",
+     "character": "Motorcycle Cop",
+     "popularity": 0.1
+    },
+    {
+     "name": "Juan Carlos Avendaño",
+     "character": "Motorcycle Cop",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rachel McDowall",
+     "character": "CIA Flight Attendant",
+     "popularity": 0.2
+    },
+    {
+     "name": "Rodrigo Farrugia",
+     "character": "Hotel Bolívar Receptionist",
+     "popularity": 0
+    },
+    {
+     "name": "Carl Von Malaisé",
+     "character": "Greene's Driver",
+     "popularity": 0.1
+    },
+    {
+     "name": "Robert Braithwaite",
+     "character": "Speedboat Captain",
+     "popularity": 0.1
+    },
+    {
+     "name": "Raffaello Degruttola",
+     "character": "Alfa 2 Driver",
+     "popularity": 0.6
+    },
+    {
+     "name": "Santos Varas Ramos",
+     "character": "DC-3 Caretaker",
+     "popularity": 0
+    },
+    {
+     "name": "Antonio Gil",
+     "character": "Marchetti Pilot",
+     "popularity": 0.4
+    },
+    {
+     "name": "Luis Antonio Gotti",
+     "character": "Bureaucrat at Party",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jaime Newball",
+     "character": "La Paz Bartender",
+     "popularity": 0.2
+    },
+    {
+     "name": "Guillermo del Toro",
+     "character": "Additional Voices",
+     "popularity": 3.1
+    },
+    {
+     "name": "Alfonso Cuarón",
+     "character": "Additional Voices",
+     "popularity": 1.5
+    },
+    {
+     "name": "Kamil Krejčí",
+     "character": "Quantum Member",
+     "popularity": 0.3
+    },
+    {
+     "name": "Gustavo Nanez",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Erosi Margiani",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Uygar Tamer",
+     "character": "Quantum Member",
+     "popularity": 0.3
+    },
+    {
+     "name": "Alexandra Prusa",
+     "character": "Quantum Member",
+     "popularity": 0.2
+    },
+    {
+     "name": "Muhamed Gandura",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Shamel El-Salhy",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Tsedor Gyalzur",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Daniel Stüssi",
+     "character": "Quantum Member",
+     "popularity": 0
+    },
+    {
+     "name": "Karine Babajanyan",
+     "character": "Floria Tosca",
+     "popularity": 0
+    },
+    {
+     "name": "Sebastien Soules",
+     "character": "Baron Scarpia",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brandon Jovanovich",
+     "character": "Mario Cavaradossi",
+     "popularity": 0.3
+    },
+    {
+     "name": "Martin Busen",
+     "character": "Sciarrone",
+     "popularity": 0
+    },
+    {
+     "name": "Alexandre Krawetz",
+     "character": "Spoletta",
+     "popularity": 0
+    },
+    {
+     "name": "Dale Albright",
+     "character": "Spoletta",
+     "popularity": 0
+    },
+    {
+     "name": "Katia Velletaz",
+     "character": "Hirtenknabe",
+     "popularity": 0
+    },
+    {
+     "name": "Emilia Pountney",
+     "character": "Hirtenknabe",
+     "popularity": 0.1
+    },
+    {
+     "name": "Derek Lea",
+     "character": "Haines' Bodyguard",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tatiana Lavrentieva",
+     "character": "Russian Neighbour",
+     "popularity": 0.2
+    },
+    {
+     "name": "Laila Alina Reischer",
+     "character": "Company Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rene Costa",
+     "character": "Plane passenger",
+     "popularity": 0.4
+    },
+    {
+     "name": "Eva Green",
+     "character": "Vesper Lynd",
+     "popularity": 5.4
+    }
+   ]
+  },
+  {
+   "tmdb_id": 131634,
+   "imdb_id": "tt1951266",
+   "title": "The Hunger Games: Mockingjay - Part 2",
+   "year": 2015,
+   "imdb": 6.6,
+   "poster": "https://image.tmdb.org/t/p/w342/lImKHDfExAulp16grYm8zD5eONE.jpg",
+   "cast": [
+    {
+     "name": "Jennifer Lawrence",
+     "character": "Katniss Everdeen",
+     "popularity": 9.1
+    },
+    {
+     "name": "Josh Hutcherson",
+     "character": "Peeta Mellark",
+     "popularity": 7.4
+    },
+    {
+     "name": "Woody Harrelson",
+     "character": "Haymitch Abernathy",
+     "popularity": 6.2
+    },
+    {
+     "name": "Elizabeth Banks",
+     "character": "Effie Trinket",
+     "popularity": 4
+    },
+    {
+     "name": "Liam Hemsworth",
+     "character": "Gale Hawthorne",
+     "popularity": 2.6
+    },
+    {
+     "name": "Julianne Moore",
+     "character": "President Alma Coin",
+     "popularity": 5.3
+    },
+    {
+     "name": "Philip Seymour Hoffman",
+     "character": "Plutarch Heavensbee",
+     "popularity": 3.8
+    },
+    {
+     "name": "Jeffrey Wright",
+     "character": "Beetee",
+     "popularity": 3.5
+    },
+    {
+     "name": "Stanley Tucci",
+     "character": "Caesar Flickerman",
+     "popularity": 4.3
+    },
+    {
+     "name": "Donald Sutherland",
+     "character": "President Snow",
+     "popularity": 3.1
+    },
+    {
+     "name": "Willow Shields",
+     "character": "Primrose Everdeen",
+     "popularity": 1.6
+    },
+    {
+     "name": "Sam Claflin",
+     "character": "Finnick Odair",
+     "popularity": 4
+    },
+    {
+     "name": "Jena Malone",
+     "character": "Johanna Mason",
+     "popularity": 4.4
+    },
+    {
+     "name": "Mahershala Ali",
+     "character": "Boggs",
+     "popularity": 3.3
+    },
+    {
+     "name": "Natalie Dormer",
+     "character": "Cressida",
+     "popularity": 4.1
+    },
+    {
+     "name": "Wes Chatham",
+     "character": "Castor",
+     "popularity": 1.9
+    },
+    {
+     "name": "Michelle Forbes",
+     "character": "Lieutenant Jackson",
+     "popularity": 1.8
+    },
+    {
+     "name": "Elden Henson",
+     "character": "Pollux",
+     "popularity": 1.8
+    },
+    {
+     "name": "Patina Miller",
+     "character": "Commander Paylor",
+     "popularity": 0.7
+    },
+    {
+     "name": "Evan Ross",
+     "character": "Messalla",
+     "popularity": 1
+    },
+    {
+     "name": "Paula Malcomson",
+     "character": "Katniss' Mother",
+     "popularity": 2.2
+    },
+    {
+     "name": "Eugenie Bondurant",
+     "character": "Tigris Snow",
+     "popularity": 0.7
+    },
+    {
+     "name": "Sarita Choudhury",
+     "character": "Egeria",
+     "popularity": 1.4
+    },
+    {
+     "name": "Stef Dawson",
+     "character": "Annie Cresta",
+     "popularity": 0.5
+    },
+    {
+     "name": "Meta Golding",
+     "character": "Enobaria",
+     "popularity": 1.1
+    },
+    {
+     "name": "Omid Abtahi",
+     "character": "Homes",
+     "popularity": 1.6
+    },
+    {
+     "name": "Joe Chrest",
+     "character": "Mitchell",
+     "popularity": 1
+    },
+    {
+     "name": "Misty Ormiston",
+     "character": "Leeg #1",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kim Ormiston",
+     "character": "Leeg #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Gwendoline Christie",
+     "character": "Commander Lyme",
+     "popularity": 2.5
+    },
+    {
+     "name": "Robert Knepper",
+     "character": "Antonius",
+     "popularity": 2.2
+    },
+    {
+     "name": "Mark Jeffrey Miller",
+     "character": "D4 Officiant",
+     "popularity": 0.5
+    },
+    {
+     "name": "April Grace",
+     "character": "Doctor Aurelius",
+     "popularity": 0.8
+    },
+    {
+     "name": "David Hallyday",
+     "character": "Greenhouse Guard #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "Linds Edwards",
+     "character": "Injured Career",
+     "popularity": 0.4
+    },
+    {
+     "name": "Thomas Blake, Jr.",
+     "character": "Rebel Sniper",
+     "popularity": 0.3
+    },
+    {
+     "name": "Cameron MacConomy",
+     "character": "Pugnax",
+     "popularity": 0.4
+    },
+    {
+     "name": "Desmond Phillips",
+     "character": "Commander of D5",
+     "popularity": 0.4
+    },
+    {
+     "name": "Elle Graham",
+     "character": "Girl in Lemon Yellow Coat",
+     "popularity": 0.6
+    },
+    {
+     "name": "Lacy Dmitriew",
+     "character": "Rebel Nurse",
+     "popularity": 0
+    },
+    {
+     "name": "Kate Rachesky",
+     "character": "Capitol Girl",
+     "popularity": 0.6
+    },
+    {
+     "name": "Phillip Troy Linger",
+     "character": "Burdock Everdeen",
+     "popularity": 0.4
+    },
+    {
+     "name": "Bear Lawrence",
+     "character": "Everdeen Child #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Theodore Lawrence",
+     "character": "Everdeen Child #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Toby Jones",
+     "character": "Claudius Templesmith",
+     "popularity": 5
+    },
+    {
+     "name": "Gary Sievers",
+     "character": "District 7 Rebel",
+     "popularity": 0.4
+    },
+    {
+     "name": "Emma Elle Roberts",
+     "character": "Capitol Citizen",
+     "popularity": 0.6
+    },
+    {
+     "name": "Alexander Yassin",
+     "character": "District 13 Citizen",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jasmine Ahnie",
+     "character": "District 8 Hospital Patient",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sue-Lynn Ansari",
+     "character": "District 8",
+     "popularity": 0.3
+    },
+    {
+     "name": "Scott Hunter",
+     "character": "Peacekeeper",
+     "popularity": 0.4
+    },
+    {
+     "name": "Sam Hargrave",
+     "character": "Peacekeeper",
+     "popularity": 0.9
+    },
+    {
+     "name": "R.A. Rondell",
+     "character": "Peacekeeper",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jean Christophe Loustau",
+     "character": "Peacekeeper",
+     "popularity": 0.2
+    },
+    {
+     "name": "Izzy Fenech",
+     "character": "Capitol Kid",
+     "popularity": 0.1
+    },
+    {
+     "name": "Francis Dobrisky",
+     "character": "District 7 Rebel",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jennifer Lawrence",
+     "character": "Katniss Mellark",
+     "popularity": 9.1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 1368166,
+   "imdb_id": "tt27543632",
+   "title": "The Housemaid",
+   "year": 2025,
+   "imdb": 6.7,
+   "poster": "https://image.tmdb.org/t/p/w342/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
+   "cast": [
+    {
+     "name": "Sydney Sweeney",
+     "character": "Millie Calloway",
+     "popularity": 7.4
+    },
+    {
+     "name": "Amanda Seyfried",
+     "character": "Nina Winchester",
+     "popularity": 7.8
+    },
+    {
+     "name": "Brandon Sklenar",
+     "character": "Andrew Winchester",
+     "popularity": 2.7
+    },
+    {
+     "name": "Michele Morrone",
+     "character": "Enzo",
+     "popularity": 3.2
+    },
+    {
+     "name": "Indiana Elle",
+     "character": "Cece Winchester",
+     "popularity": 0.6
+    },
+    {
+     "name": "Sarah Cooper",
+     "character": "Pam",
+     "popularity": 0.7
+    },
+    {
+     "name": "Elizabeth Perkins",
+     "character": "Mrs. Winchester",
+     "popularity": 3.2
+    },
+    {
+     "name": "Amanda Joy Erickson",
+     "character": "Suzanne",
+     "popularity": 0.6
+    },
+    {
+     "name": "Megan Ferguson",
+     "character": "Jilliane",
+     "popularity": 1
+    },
+    {
+     "name": "Ellen Tamaki",
+     "character": "Patrice",
+     "popularity": 0.7
+    },
+    {
+     "name": "Peter Colandro",
+     "character": "Cashier",
+     "popularity": 0.1
+    },
+    {
+     "name": "Don DiPetta",
+     "character": "Officer Jenkins",
+     "popularity": 0.3
+    },
+    {
+     "name": "Lamar Baucom-Slaughter",
+     "character": "Officer Stanley",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kathy Costa McKeown",
+     "character": "Ballet Instructor",
+     "popularity": 0
+    },
+    {
+     "name": "Alaina Surgener",
+     "character": "Amanda",
+     "popularity": 0.3
+    },
+    {
+     "name": "Cailen Fu",
+     "character": "Hotel Desk Clerk",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alexandra Seal",
+     "character": "Officer Jessica Connors",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brian D. Cohen",
+     "character": "Detective Smythe",
+     "popularity": 0.5
+    },
+    {
+     "name": "Arabella Olivia Clark",
+     "character": "Young Nina",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ken Barnett",
+     "character": "Professor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Matt Walton",
+     "character": "Lynch",
+     "popularity": 0.5
+    },
+    {
+     "name": "Maury Ginsberg",
+     "character": "Therapist",
+     "popularity": 0.4
+    },
+    {
+     "name": "Piper Rae Patterson",
+     "character": "Pretty Nurse",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sophia Bunnell",
+     "character": "Kelsey",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jeffrey Bean",
+     "character": "Andrew's Reverend",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ellen Adair",
+     "character": "Lisa",
+     "popularity": 0.5
+    },
+    {
+     "name": "Bryce Biederman",
+     "character": "Male Student",
+     "popularity": 0.4
+    },
+    {
+     "name": "Brian Smyj",
+     "character": "Charlie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jen Egan",
+     "character": "Prison Guard",
+     "popularity": 0.2
+    },
+    {
+     "name": "Emely Cartagena",
+     "character": "Prisoner",
+     "popularity": 0.2
+    },
+    {
+     "name": "Hannah Scott",
+     "character": "Prisoner",
+     "popularity": 0.3
+    },
+    {
+     "name": "Hannah Cruz",
+     "character": "Lexi",
+     "popularity": 0.2
+    }
+   ]
+  }
+ ]
+}
