@@ -1,0 +1,1365 @@
+{
+ "date": "2026-12-09",
+ "movies": [
+  {
+   "tmdb_id": 285783,
+   "imdb_id": "tt3488710",
+   "title": "The Walk",
+   "year": 2015,
+   "imdb": 7.3,
+   "poster": "https://image.tmdb.org/t/p/w342/tiESRqurrZwAC0hpERogOsBhjeg.jpg",
+   "cast": [
+    {
+     "name": "Joseph Gordon-Levitt",
+     "character": "Philippe Petit",
+     "popularity": 5.4
+    },
+    {
+     "name": "Ben Kingsley",
+     "character": "Papa Rudy",
+     "popularity": 3.9
+    },
+    {
+     "name": "Charlotte Le Bon",
+     "character": "Annie Allix",
+     "popularity": 1.2
+    },
+    {
+     "name": "James Badge Dale",
+     "character": "J.P.",
+     "popularity": 1.7
+    },
+    {
+     "name": "Clément Sibony",
+     "character": "Jean-Louis",
+     "popularity": 0.4
+    },
+    {
+     "name": "César Domboy",
+     "character": "Jeff / Jean-François",
+     "popularity": 0.6
+    },
+    {
+     "name": "Benedict Samuel",
+     "character": "David",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ben Schwartz",
+     "character": "Albert",
+     "popularity": 1.7
+    },
+    {
+     "name": "Steve Valentine",
+     "character": "Barry Greenhouse",
+     "popularity": 1.5
+    },
+    {
+     "name": "Mark Camacho",
+     "character": "Guy Tozolli",
+     "popularity": 0.8
+    },
+    {
+     "name": "Sergio Di Zio",
+     "character": "Officer Genco",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kwasi Songui",
+     "character": "Man with Plaid Sports Coat",
+     "popularity": 0.5
+    },
+    {
+     "name": "Melantha Blackthorne",
+     "character": "Parisian Flower Child",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jason Blicker",
+     "character": "Officer Daley",
+     "popularity": 0.8
+    },
+    {
+     "name": "Larry Day",
+     "character": "Texas Tourist",
+     "popularity": 0.6
+    },
+    {
+     "name": "Karl Graboshas",
+     "character": "Earbud Guy",
+     "popularity": 0.2
+    },
+    {
+     "name": "Daniel Harroch",
+     "character": "Clemenza",
+     "popularity": 0.2
+    },
+    {
+     "name": "Guillaume Baillargeon",
+     "character": "Outdoor Café Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Émilie Leclerc",
+     "character": "Outdoor Café Woman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mark Trafford",
+     "character": "American Tourist",
+     "popularity": 0.1
+    },
+    {
+     "name": "Inka Malovic",
+     "character": "Woman in Chalk Circle",
+     "popularity": 0.2
+    },
+    {
+     "name": "Lucas Ramacière",
+     "character": "Boy in Chalk Circle",
+     "popularity": 0
+    },
+    {
+     "name": "Martin Lefebvre",
+     "character": "Gendarme",
+     "popularity": 0.2
+    },
+    {
+     "name": "Philippe Bertrand",
+     "character": "Gendarme",
+     "popularity": 0.1
+    },
+    {
+     "name": "Laurence Deschênes",
+     "character": "Young Girl with Candy",
+     "popularity": 0.3
+    },
+    {
+     "name": "Patricia Tulasne",
+     "character": "Dental Office Receptionist",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jean-Robert Bourdage",
+     "character": "Dental Patient",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sylvie Lemay",
+     "character": "Dental Patient",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sasha Dominique",
+     "character": "Dental Patient",
+     "popularity": 0.1
+    },
+    {
+     "name": "Soleyman Pierini",
+     "character": "Boy Petit",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jade Kindar-Martin",
+     "character": "Circus High Wire Performer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Patrick Baby",
+     "character": "Petit's Father",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marie Turgeon",
+     "character": "Petit's Mother",
+     "popularity": 0.4
+    },
+    {
+     "name": "Cat Lemieux",
+     "character": "Texan Tourist Woman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Denis Michaud",
+     "character": "Fisherman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Serge Boulianne",
+     "character": "Fisherman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Maxime Paradis",
+     "character": "Fisherman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jean-Marie Montbarbut",
+     "character": "Fisherman",
+     "popularity": 0
+    },
+    {
+     "name": "Vlado Stokanic",
+     "character": "Portly Photographer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Philippe Soucy",
+     "character": "Notre Dame Police Officer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Philippe Hartmann",
+     "character": "Notre Dame Police Officer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Guido Grasso Jr.",
+     "character": "WTC Construction Worker",
+     "popularity": 0.3
+    },
+    {
+     "name": "Joel Rinzler",
+     "character": "US Customs Agent",
+     "popularity": 0.2
+    },
+    {
+     "name": "Harvey Diamond",
+     "character": "WTC Architect",
+     "popularity": 0
+    },
+    {
+     "name": "Sylvain Landry",
+     "character": "Port Authority Officer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Robert D'Alessio",
+     "character": "WTC Lobby Guard",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rosaruby Kagan",
+     "character": "WTC Visitor's Concierge",
+     "popularity": 0
+    },
+    {
+     "name": "Mizinga Mwinga",
+     "character": "Officer Foley",
+     "popularity": 0.2
+    },
+    {
+     "name": "Harry Standjofski",
+     "character": "Dock Foreman",
+     "popularity": 0.6
+    },
+    {
+     "name": "Stuart Fink",
+     "character": "Elevator Operator",
+     "popularity": 0.3
+    },
+    {
+     "name": "Doug Price",
+     "character": "WTC Rooftop Guard",
+     "popularity": 0.1
+    },
+    {
+     "name": "Yanik Ethier",
+     "character": "Mysterious Visitor",
+     "popularity": 0.1
+    },
+    {
+     "name": "Vittorio Rossi",
+     "character": "Sgt. O'Donnell",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jason Deline",
+     "character": "Officer Tessio",
+     "popularity": 0.3
+    },
+    {
+     "name": "Darrell Lee-Izeard",
+     "character": "Officer Washington",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kent McQuaid",
+     "character": "Officer Hagan",
+     "popularity": 0.2
+    },
+    {
+     "name": "Adam Bernett",
+     "character": "Bearded Man",
+     "popularity": 0.3
+    },
+    {
+     "name": "Massimo Cannistraro",
+     "character": "Officer Sollozzo",
+     "popularity": 0.1
+    },
+    {
+     "name": "Karl Werleman",
+     "character": "Engineer Cop",
+     "popularity": 0.2
+    },
+    {
+     "name": "Chris Cavener",
+     "character": "Construction Worker with Blow Torch",
+     "popularity": 0.1
+    },
+    {
+     "name": "Leif Anderson",
+     "character": "Officer Cicci",
+     "popularity": 0.3
+    },
+    {
+     "name": "Trevor Botkin",
+     "character": "News Reporter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rebecca Croll",
+     "character": "News Reporter",
+     "popularity": 0.3
+    },
+    {
+     "name": "Gara Nlandu",
+     "character": "News Reporter",
+     "popularity": 0
+    },
+    {
+     "name": "Stephen Walters",
+     "character": "News Reporter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tom Hanks",
+     "character": "Security Guard",
+     "popularity": 10.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 466272,
+   "imdb_id": "tt7131622",
+   "title": "Once Upon a Time in... Hollywood",
+   "year": 2019,
+   "imdb": 7.6,
+   "poster": "https://image.tmdb.org/t/p/w342/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+   "cast": [
+    {
+     "name": "Leonardo DiCaprio",
+     "character": "Rick Dalton",
+     "popularity": 7.6
+    },
+    {
+     "name": "Brad Pitt",
+     "character": "Cliff Booth",
+     "popularity": 9.5
+    },
+    {
+     "name": "Margot Robbie",
+     "character": "Sharon Tate",
+     "popularity": 6
+    },
+    {
+     "name": "Emile Hirsch",
+     "character": "Jay Sebring",
+     "popularity": 2.8
+    },
+    {
+     "name": "Margaret Qualley",
+     "character": "'Pussycat'",
+     "popularity": 4.7
+    },
+    {
+     "name": "Timothy Olyphant",
+     "character": "Jim Stacy",
+     "popularity": 4.2
+    },
+    {
+     "name": "Julia Butters",
+     "character": "Trudi Fraser",
+     "popularity": 2.4
+    },
+    {
+     "name": "Austin Butler",
+     "character": "'Tex'",
+     "popularity": 2.9
+    },
+    {
+     "name": "Dakota Fanning",
+     "character": "'Squeaky'",
+     "popularity": 5.2
+    },
+    {
+     "name": "Bruce Dern",
+     "character": "George Spahn",
+     "popularity": 2.8
+    },
+    {
+     "name": "Mike Moh",
+     "character": "Bruce Lee",
+     "popularity": 0.7
+    },
+    {
+     "name": "Luke Perry",
+     "character": "Wayne Maunder",
+     "popularity": 1.6
+    },
+    {
+     "name": "Damian Lewis",
+     "character": "Steve McQueen",
+     "popularity": 2.8
+    },
+    {
+     "name": "Al Pacino",
+     "character": "Marvin Schwarz",
+     "popularity": 5.4
+    },
+    {
+     "name": "Nicholas Hammond",
+     "character": "Sam Wanamaker",
+     "popularity": 1.9
+    },
+    {
+     "name": "Samantha Robinson",
+     "character": "Abigail Folger",
+     "popularity": 0.9
+    },
+    {
+     "name": "Rafał Zawierucha",
+     "character": "Roman Polanski",
+     "popularity": 0.5
+    },
+    {
+     "name": "Lorenza Izzo",
+     "character": "Francesca Capucci",
+     "popularity": 1.1
+    },
+    {
+     "name": "Costa Ronin",
+     "character": "Voytek Frykowski",
+     "popularity": 1.8
+    },
+    {
+     "name": "Damon Herriman",
+     "character": "Charlie",
+     "popularity": 1.9
+    },
+    {
+     "name": "Lena Dunham",
+     "character": "'Gypsy'",
+     "popularity": 1.2
+    },
+    {
+     "name": "Madisen Beaty",
+     "character": "'Katie'",
+     "popularity": 0.7
+    },
+    {
+     "name": "Mikey Madison",
+     "character": "'Sadie'",
+     "popularity": 3.4
+    },
+    {
+     "name": "James Landry Hébert",
+     "character": "'Clem'",
+     "popularity": 1.1
+    },
+    {
+     "name": "Maya Hawke",
+     "character": "'Flowerchild'",
+     "popularity": 4
+    },
+    {
+     "name": "Victoria Pedretti",
+     "character": "'Lulu'",
+     "popularity": 2
+    },
+    {
+     "name": "Sydney Sweeney",
+     "character": "'Snake'",
+     "popularity": 7.3
+    },
+    {
+     "name": "Harley Quinn Smith",
+     "character": "'Froggie'",
+     "popularity": 0.7
+    },
+    {
+     "name": "Dallas Jay Hunter",
+     "character": "'Deliah'",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kansas Bowling",
+     "character": "'Blue'",
+     "popularity": 0.6
+    },
+    {
+     "name": "Parker Love Bowling",
+     "character": "'Tadpole'",
+     "popularity": 0.4
+    },
+    {
+     "name": "Cassidy Vick Hice",
+     "character": "'Sundance'",
+     "popularity": 0.5
+    },
+    {
+     "name": "Ruby Rose Skotchdopole",
+     "character": "'Butterfly'",
+     "popularity": 0.1
+    },
+    {
+     "name": "Danielle Harris",
+     "character": "'Angel'",
+     "popularity": 1.7
+    },
+    {
+     "name": "Josephine Valentina Clark",
+     "character": "'Happy Cappy'",
+     "popularity": 0.2
+    },
+    {
+     "name": "Scoot McNairy",
+     "character": "'Lancer' - 'Business Bob' Gilbert",
+     "popularity": 2.3
+    },
+    {
+     "name": "Clifton Collins Jr.",
+     "character": "'Lancer' - Ernesto the Mexican Vaquero",
+     "popularity": 1.6
+    },
+    {
+     "name": "Marco Rodríguez",
+     "character": "'Lancer' - Bartender Pepe",
+     "popularity": 1
+    },
+    {
+     "name": "Ramón Franco",
+     "character": "Movie Theater Manager",
+     "popularity": 0.7
+    },
+    {
+     "name": "Raúl Cardona",
+     "character": "'Lancer' - 'Bad Guy' Delgado",
+     "popularity": 0
+    },
+    {
+     "name": "Courtney Hoffman",
+     "character": "Rebekka",
+     "popularity": 0.3
+    },
+    {
+     "name": "Dreama Walker",
+     "character": "Connie Stevens",
+     "popularity": 1
+    },
+    {
+     "name": "Rachel Redleaf",
+     "character": "Mama Cass",
+     "popularity": 0.3
+    },
+    {
+     "name": "Rebecca Rittenhouse",
+     "character": "Michelle Phillips",
+     "popularity": 0.8
+    },
+    {
+     "name": "Rumer Willis",
+     "character": "Joanna Pettet",
+     "popularity": 1.2
+    },
+    {
+     "name": "Spencer Garrett",
+     "character": "Allen Kincade",
+     "popularity": 0.9
+    },
+    {
+     "name": "Clu Gulager",
+     "character": "Book Store Man",
+     "popularity": 1.2
+    },
+    {
+     "name": "Martin Kove",
+     "character": "'Bounty Law' - Sheriff",
+     "popularity": 1.7
+    },
+    {
+     "name": "Rebecca Gayheart",
+     "character": "Billie Booth",
+     "popularity": 1.1
+    },
+    {
+     "name": "Kurt Russell",
+     "character": "Randy / Narrator",
+     "popularity": 4.2
+    },
+    {
+     "name": "Zoë Bell",
+     "character": "Janet",
+     "popularity": 1.2
+    },
+    {
+     "name": "Michael Madsen",
+     "character": "'Bounty Law' - Sheriff Hackett",
+     "popularity": 2.2
+    },
+    {
+     "name": "Perla Haney-Jardine",
+     "character": "Hippie Selling Acid Cigarettes",
+     "popularity": 1
+    },
+    {
+     "name": "James Remar",
+     "character": "'Bounty Law' - 'Ugly Owl'",
+     "popularity": 3.3
+    },
+    {
+     "name": "Monica Staggs",
+     "character": "Connie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Craig Stark",
+     "character": "Land Pirate Craig",
+     "popularity": 0.7
+    },
+    {
+     "name": "Keith Jefferson",
+     "character": "Land Pirate Keith",
+     "popularity": 0.3
+    },
+    {
+     "name": "Omar Doom",
+     "character": "Donnie",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kate Berlant",
+     "character": "Bruin Box Office Girl",
+     "popularity": 1.4
+    },
+    {
+     "name": "Victoria Truscott",
+     "character": "Musso & Frank Hostess",
+     "popularity": 0.1
+    },
+    {
+     "name": "Allison Yaple",
+     "character": "'Lancer' - Script Girl",
+     "popularity": 0
+    },
+    {
+     "name": "Bruce Del Castillo",
+     "character": "Back Lot Crew Member",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brenda Vaccaro",
+     "character": "Mary Alice Schwarz",
+     "popularity": 1.4
+    },
+    {
+     "name": "Lew Temple",
+     "character": "Land Pirate Lew",
+     "popularity": 0.8
+    },
+    {
+     "name": "Daniella Pick",
+     "character": "Daphna Ben-Cobo",
+     "popularity": 0.4
+    },
+    {
+     "name": "David Steen",
+     "character": "'Straight Satan' David",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mark Warrack",
+     "character": "Curt",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gabriela Flores",
+     "character": "Maralu the Fiddle Player",
+     "popularity": 0.2
+    },
+    {
+     "name": "Heba Thorisdottir",
+     "character": "Make-Up Artist Sonya",
+     "popularity": 0.5
+    },
+    {
+     "name": "Breanna Wing",
+     "character": "Young Girl Hippy Hitchhiker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kenneth Sonny Donato",
+     "character": "Musso & Frank Bartender",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sergio Gonzalez",
+     "character": "Musso & Frank Waiter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Casey O'Neill",
+     "character": "Nazi Soldier / McCluskey Burn Nazi #1",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michael Graham",
+     "character": "Policeman",
+     "popularity": 0.3
+    },
+    {
+     "name": "Emile Williams",
+     "character": "Paramedic",
+     "popularity": 0
+    },
+    {
+     "name": "Vincent Laresca",
+     "character": "Land Pirate Vincent",
+     "popularity": 0.9
+    },
+    {
+     "name": "JLouis Mills",
+     "character": "Land Pirate J",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gilbert Saldivar",
+     "character": "Land Pirate Gil",
+     "popularity": 0.1
+    },
+    {
+     "name": "Maurice Compte",
+     "character": "Land Pirate Maurice",
+     "popularity": 1.6
+    },
+    {
+     "name": "Eddie Perez",
+     "character": "Land Pirate Eddie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Hugh McCallum",
+     "character": "'Lancer' - Camera Operator Hugh",
+     "popularity": 0.1
+    },
+    {
+     "name": "Zander Grable",
+     "character": "Hermann the Nazi Youth",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ed Regine",
+     "character": "Cicada Maitre'd",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael Bissett",
+     "character": "Officer Mike",
+     "popularity": 0
+    },
+    {
+     "name": "Lenny Langley Jr.",
+     "character": "Dashihi Donnell",
+     "popularity": 0
+    },
+    {
+     "name": "Gillian M. Berrow",
+     "character": "Gillian",
+     "popularity": 0.4
+    },
+    {
+     "name": "Chad Ridgely",
+     "character": "Cop #1",
+     "popularity": 0.3
+    },
+    {
+     "name": "Chic Daniel",
+     "character": "Cop #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Corey Burton",
+     "character": "'Bounty Law' - Promo Announcer",
+     "popularity": 1.7
+    },
+    {
+     "name": "Michaela Sprague",
+     "character": "Dancer #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ryan Ramirez",
+     "character": "Dancer #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kayla Jenee Radomski",
+     "character": "Dancer #3",
+     "popularity": 0.5
+    },
+    {
+     "name": "Kerry Westcott",
+     "character": "Dancer #4",
+     "popularity": 0.2
+    },
+    {
+     "name": "William DeAtley",
+     "character": "Jack",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brianna Joy Chomer",
+     "character": "Starlet",
+     "popularity": 0.5
+    },
+    {
+     "name": "Quentin Tarantino",
+     "character": "Red Apple Ad Director",
+     "popularity": 5.7
+    },
+    {
+     "name": "Johnny Otto",
+     "character": "Police Officer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Katarína Paveleková",
+     "character": "Movie Date",
+     "popularity": 0.1
+    },
+    {
+     "name": "Weston Razooli",
+     "character": "Hippie",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jack Perry",
+     "character": "",
+     "popularity": 0.6
+    }
+   ]
+  },
+  {
+   "tmdb_id": 600,
+   "imdb_id": "tt0093058",
+   "title": "Full Metal Jacket",
+   "year": 1987,
+   "imdb": 8.2,
+   "poster": "https://image.tmdb.org/t/p/w342/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+   "cast": [
+    {
+     "name": "Matthew Modine",
+     "character": "Pvt. Joker",
+     "popularity": 2
+    },
+    {
+     "name": "Adam Baldwin",
+     "character": "Animal Mother",
+     "popularity": 1.8
+    },
+    {
+     "name": "Vincent D'Onofrio",
+     "character": "Pvt. Pyle",
+     "popularity": 2.6
+    },
+    {
+     "name": "R. Lee Ermey",
+     "character": "Gny. Sgt. Hartman",
+     "popularity": 1.2
+    },
+    {
+     "name": "Dorian Harewood",
+     "character": "Eightball",
+     "popularity": 1.3
+    },
+    {
+     "name": "Kevyn Major Howard",
+     "character": "Rafterman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Arliss Howard",
+     "character": "Pvt. Cowboy",
+     "popularity": 1
+    },
+    {
+     "name": "Ed O'Ross",
+     "character": "Lt. Touchdown",
+     "popularity": 1.1
+    },
+    {
+     "name": "John Terry",
+     "character": "Lt. Lockhart",
+     "popularity": 0.8
+    },
+    {
+     "name": "Kieron Jecchinis",
+     "character": "Crazy Earl",
+     "popularity": 0.5
+    },
+    {
+     "name": "Kirk Taylor",
+     "character": "Payback",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tim Colceri",
+     "character": "Doorgunner",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jon Stafford",
+     "character": "Doc Jay",
+     "popularity": 0.5
+    },
+    {
+     "name": "Bruce Boa",
+     "character": "Poge Colonel",
+     "popularity": 0.6
+    },
+    {
+     "name": "Ian Tyler",
+     "character": "Lt. Cleves",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sal Lopez",
+     "character": "T.H.E. Rock",
+     "popularity": 0.8
+    },
+    {
+     "name": "Gary Landon Mills",
+     "character": "Donlon",
+     "popularity": 0.3
+    },
+    {
+     "name": "Papillon Soo",
+     "character": "Da Nang Hooker",
+     "popularity": 0.4
+    },
+    {
+     "name": "Peter Edmund",
+     "character": "Snowball",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ngoc Le",
+     "character": "V.C. Sniper",
+     "popularity": 0.2
+    },
+    {
+     "name": "Leanne Hong",
+     "character": "Motorbike Hooker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tan Hung Francione",
+     "character": "ARVN Pimp",
+     "popularity": 0
+    },
+    {
+     "name": "Marcus D'Amico",
+     "character": "Hand Job",
+     "popularity": 0.3
+    },
+    {
+     "name": "Costas Dino Chimona",
+     "character": "Chili",
+     "popularity": 0
+    },
+    {
+     "name": "Gil Kopel",
+     "character": "Stork",
+     "popularity": 0.1
+    },
+    {
+     "name": "Keith Hodiak",
+     "character": "Daddy DA",
+     "popularity": 0.2
+    },
+    {
+     "name": "Peter Merrill",
+     "character": "TV Journalist",
+     "popularity": 0.2
+    },
+    {
+     "name": "Herbert Norville",
+     "character": "Daytona Dave",
+     "popularity": 0.4
+    },
+    {
+     "name": "Nguyen Hue Phong",
+     "character": "Camera Thief",
+     "popularity": 0
+    },
+    {
+     "name": "Duc Hu Ta",
+     "character": "Dead N.V.A.",
+     "popularity": 0
+    },
+    {
+     "name": "Martin Adams",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Kevin Albridge",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Del Anderson",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Philip Bailey",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.5
+    },
+    {
+     "name": "Louis Barlotti",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "John Beddows",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Patrick Benn",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Steve Boucher",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Adrian Bush",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Tony Carey",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gary Cheeseman",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Wayne Clark",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Chris Cornibert",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Danny Cornibert",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "John Curtis",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "John Davis",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Harry Davies",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Kevin Day",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Gordon Duncan",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Phil Elmer",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Colin Elvis",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Hadrian Follett",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Sean Frank",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "David George",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Laurie Gomes",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brian Goodwin",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Nigel Goulding",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Tony Hague",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Steve Hands",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Chris Harris",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Robert E. Hartenberger",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Derek Hart",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Barry Hayes",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tony Hayes",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Robin Hedgeland",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Duncan Henry",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Kenneth Head",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Liam Hogan",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Trevor Hogan",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Luke Hogdal",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Steve Hudson",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.5
+    },
+    {
+     "name": "Tony Howard",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Sean Lamming",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Dan Landin",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Tony Leete",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Nigel Lough",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Terry Lowe",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Frank McCardle",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gary Meyer",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brett Middleton",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "David Milner",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sean Minmagh",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Tony Minmagh",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "John Morrison",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Russell Mott",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "John Ness",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Robert Booth Nichols",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "David Perry",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Peter Rommely",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Pat Sands",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jim Sarup",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Chris Maybach",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.2
+    },
+    {
+     "name": "Al Simpson",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Russell Slater",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gary Smith",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.2
+    },
+    {
+     "name": "Roger Smith",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Tony Smith",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Anthony Styliano",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0.1
+    },
+    {
+     "name": "Bill Thompson",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    },
+    {
+     "name": "Mike Turjansky",
+     "character": "Parris Island Recruit and Vietnam Platoon",
+     "popularity": 0
+    }
+   ]
+  }
+ ]
+}
