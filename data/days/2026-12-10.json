@@ -1,0 +1,845 @@
+{
+ "date": "2026-12-10",
+ "movies": [
+  {
+   "tmdb_id": 166424,
+   "imdb_id": "tt1502712",
+   "title": "Fantastic Four",
+   "year": 2015,
+   "imdb": 4.3,
+   "poster": "https://image.tmdb.org/t/p/w342/cDroz5qSlP8xZ6tOpeYoPkBvKyL.jpg",
+   "cast": [
+    {
+     "name": "Miles Teller",
+     "character": "Reed Richards",
+     "popularity": 3.6
+    },
+    {
+     "name": "Michael B. Jordan",
+     "character": "Johnny Storm",
+     "popularity": 5
+    },
+    {
+     "name": "Kate Mara",
+     "character": "Sue Storm",
+     "popularity": 3.5
+    },
+    {
+     "name": "Jamie Bell",
+     "character": "Ben Grimm / The Thing",
+     "popularity": 2.7
+    },
+    {
+     "name": "Toby Kebbell",
+     "character": "Victor von Doom / Dr. Doom",
+     "popularity": 2
+    },
+    {
+     "name": "Reg E. Cathey",
+     "character": "Dr. Franklin Storm",
+     "popularity": 1.2
+    },
+    {
+     "name": "Tim Blake Nelson",
+     "character": "Dr. Allen",
+     "popularity": 2.8
+    },
+    {
+     "name": "Tim Heidecker",
+     "character": "Mr. Richards",
+     "popularity": 1.4
+    },
+    {
+     "name": "Joshua Montes",
+     "character": "Quarterback Speech School Kid",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dan Castellaneta",
+     "character": "Mr. Kenny",
+     "popularity": 2.1
+    },
+    {
+     "name": "Owen Judge",
+     "character": "Young Reed",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kylen Davis",
+     "character": "Teasing School Kid",
+     "popularity": 0.3
+    },
+    {
+     "name": "Evan Hannemann",
+     "character": "Young Ben",
+     "popularity": 0.3
+    },
+    {
+     "name": "Chet Hanks",
+     "character": "Jimmy Grimm",
+     "popularity": 0.7
+    },
+    {
+     "name": "Mary-Pat Green",
+     "character": "Mrs. Grimm",
+     "popularity": 0.6
+    },
+    {
+     "name": "Mary Rachel Quinn",
+     "character": "Mrs. Richards",
+     "popularity": 0.6
+    },
+    {
+     "name": "Wayne Péré",
+     "character": "Science Fair Judge",
+     "popularity": 0.9
+    },
+    {
+     "name": "Rhonda Johnson Dents",
+     "character": "Science Fair Judge",
+     "popularity": 0.3
+    },
+    {
+     "name": "Barney Lanning",
+     "character": "Science Fair Plane Kid",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dennis Thomas IV",
+     "character": "Baxter Security Guard",
+     "popularity": 0.1
+    },
+    {
+     "name": "Abhi Trivedi",
+     "character": "Baxter Employee",
+     "popularity": 0.2
+    },
+    {
+     "name": "Benjamin Papac",
+     "character": "Baxter Student",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jim Gleason",
+     "character": "Board Member",
+     "popularity": 0.8
+    },
+    {
+     "name": "Gabe Begneaud",
+     "character": "Trash Talk Car Driver",
+     "popularity": 0.2
+    },
+    {
+     "name": "Anna Parsons",
+     "character": "Girl Classmate",
+     "popularity": 0
+    },
+    {
+     "name": "Brian Stapf",
+     "character": "Reed's Guard",
+     "popularity": 0.4
+    },
+    {
+     "name": "Ben VanderMey",
+     "character": "Soldier",
+     "popularity": 0.6
+    },
+    {
+     "name": "Elvin Presley",
+     "character": "Drag Race Official",
+     "popularity": 0
+    },
+    {
+     "name": "Brittney Alger",
+     "character": "Street Race Girl",
+     "popularity": 0.8
+    },
+    {
+     "name": "J.T. Rowland",
+     "character": "Monkey Test Lab Technician",
+     "popularity": 0
+    },
+    {
+     "name": "Gretchen Koerner",
+     "character": "Reed's Scientist",
+     "popularity": 0.3
+    },
+    {
+     "name": "Hunter Burke",
+     "character": "Reed's Scientist",
+     "popularity": 0.4
+    },
+    {
+     "name": "Han Soto",
+     "character": "Reed's Doctor",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michael Harrity",
+     "character": "Military Interrogator",
+     "popularity": 0.2
+    },
+    {
+     "name": "Melissa McCurley",
+     "character": "Sue's Doctor",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jane Rumbaua",
+     "character": "Johnny's Doctor",
+     "popularity": 0.2
+    },
+    {
+     "name": "Anthony Reynolds",
+     "character": "Airplane Military Official",
+     "popularity": 0.6
+    },
+    {
+     "name": "Spence Maughon",
+     "character": "Johnny's Technician",
+     "popularity": 0.2
+    },
+    {
+     "name": "Lance E. Nichols",
+     "character": "DC Senior Official",
+     "popularity": 0.8
+    },
+    {
+     "name": "Deneen Tyler",
+     "character": "DC Military Official",
+     "popularity": 0.5
+    },
+    {
+     "name": "Marco St. John",
+     "character": "DC Military Official",
+     "popularity": 0.8
+    },
+    {
+     "name": "Shauna Rappold",
+     "character": "Computer Military Tech",
+     "popularity": 0.6
+    },
+    {
+     "name": "Fernando Rivera",
+     "character": "Disguised Reed",
+     "popularity": 0.5
+    },
+    {
+     "name": "Juan Corrigan",
+     "character": "Barber Shop Owner",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jaylen Moore",
+     "character": "Tarmac Guard",
+     "popularity": 0.9
+    },
+    {
+     "name": "Tre Styles",
+     "character": "Tarmac Guard",
+     "popularity": 0.2
+    },
+    {
+     "name": "Adam Fristoe",
+     "character": "Quantum Gate Scientist",
+     "popularity": 0.5
+    },
+    {
+     "name": "Dina Morrone",
+     "character": "Emergency Announcer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Don Yesso",
+     "character": "General",
+     "popularity": 1
+    },
+    {
+     "name": "Jackson Pyle",
+     "character": "Government Caretaker",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jodi Lyn Brockton",
+     "character": "Lawyer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ravi Naidu",
+     "character": "Ben's Scientist",
+     "popularity": 0.5
+    },
+    {
+     "name": "Kesha Bullard Lewis",
+     "character": "Ben's Scientist",
+     "popularity": 0.1
+    },
+    {
+     "name": "Aaron V. Williamson",
+     "character": "Navy Seal",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tim Bell",
+     "character": "Local Cop",
+     "popularity": 0.5
+    },
+    {
+     "name": "Nicolas Bosc",
+     "character": "Rebel",
+     "popularity": 0.6
+    },
+    {
+     "name": "Osvaldo Fernandez",
+     "character": "Delta Force Soldier",
+     "popularity": 0
+    },
+    {
+     "name": "Christopher Heskey",
+     "character": "Delta Force Soldier",
+     "popularity": 0.2
+    },
+    {
+     "name": "Nathaniel Holt",
+     "character": "Military Tech",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lisa Ann Smith",
+     "character": "NYC Passerby",
+     "popularity": 0.1
+    },
+    {
+     "name": "Catherine Kresge",
+     "character": "Lab Tech",
+     "popularity": 0.4
+    },
+    {
+     "name": "Samantha Hopkins",
+     "character": "Sibling",
+     "popularity": 0
+    },
+    {
+     "name": "David Jensen",
+     "character": "War Room Soldier",
+     "popularity": 1
+    },
+    {
+     "name": "Michael Papajohn",
+     "character": "Tank Commander",
+     "popularity": 0.8
+    }
+   ]
+  },
+  {
+   "tmdb_id": 353486,
+   "imdb_id": "tt2283362",
+   "title": "Jumanji: Welcome to the Jungle",
+   "year": 2017,
+   "imdb": 6.9,
+   "poster": "https://image.tmdb.org/t/p/w342/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg",
+   "cast": [
+    {
+     "name": "Dwayne Johnson",
+     "character": "Spencer",
+     "popularity": 5.8
+    },
+    {
+     "name": "Kevin Hart",
+     "character": "Fridge",
+     "popularity": 4.1
+    },
+    {
+     "name": "Jack Black",
+     "character": "Bethany",
+     "popularity": 6.3
+    },
+    {
+     "name": "Karen Gillan",
+     "character": "Martha",
+     "popularity": 6
+    },
+    {
+     "name": "Rhys Darby",
+     "character": "Nigel",
+     "popularity": 1.4
+    },
+    {
+     "name": "Bobby Cannavale",
+     "character": "Van Pelt",
+     "popularity": 3.4
+    },
+    {
+     "name": "Nick Jonas",
+     "character": "Alex",
+     "popularity": 1.7
+    },
+    {
+     "name": "Alex Wolff",
+     "character": "Young Spencer",
+     "popularity": 2.1
+    },
+    {
+     "name": "Ser'Darius Blain",
+     "character": "Young Fridge",
+     "popularity": 1.2
+    },
+    {
+     "name": "Madison Iseman",
+     "character": "Young Bethany",
+     "popularity": 3.2
+    },
+    {
+     "name": "Morgan Turner",
+     "character": "Young Martha",
+     "popularity": 1.3
+    },
+    {
+     "name": "Sean Buxton",
+     "character": "Jogger",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mason Guccione",
+     "character": "Gamer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Marin Hinkle",
+     "character": "Spencer's Mom",
+     "popularity": 1.7
+    },
+    {
+     "name": "Tracey Bonner",
+     "character": "Fridge's Mom",
+     "popularity": 0.7
+    },
+    {
+     "name": "Najah Jackson",
+     "character": "Girl in Car",
+     "popularity": 0.3
+    },
+    {
+     "name": "Natasha Charles Parker",
+     "character": "Bethany's Mom",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kat Altman",
+     "character": "Lucinda",
+     "popularity": 0.2
+    },
+    {
+     "name": "Maribeth Monroe",
+     "character": "Teacher",
+     "popularity": 0.7
+    },
+    {
+     "name": "Missi Pyle",
+     "character": "Coach Web",
+     "popularity": 2.6
+    },
+    {
+     "name": "Michael Shacket",
+     "character": "Fussfeld",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jamie Renell",
+     "character": "Male Gym Teacher",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marc Evan Jackson",
+     "character": "Principal Bentley",
+     "popularity": 1.6
+    },
+    {
+     "name": "Carlease Burke",
+     "character": "Miss Mathers",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jason New",
+     "character": "Bivouac Biker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rohan Chand",
+     "character": "Kid at Bazaar",
+     "popularity": 0.6
+    },
+    {
+     "name": "William Tokarsky",
+     "character": "Bread Vendor",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tait Fletcher",
+     "character": "Scorpion Recipient",
+     "popularity": 0.9
+    },
+    {
+     "name": "Stephen Dunlevy",
+     "character": "Transportation Shed Guard",
+     "popularity": 0.8
+    },
+    {
+     "name": "Rob Mars",
+     "character": "Transportation Shed Guard",
+     "popularity": 0.7
+    },
+    {
+     "name": "Colin Hanks",
+     "character": "Alex Vreeke",
+     "popularity": 3.4
+    },
+    {
+     "name": "Virginia Newcomb",
+     "character": "Alex's Wife",
+     "popularity": 0.4
+    },
+    {
+     "name": "Sylvia Jefferies",
+     "character": "Jogger's Wife",
+     "popularity": 0.6
+    },
+    {
+     "name": "Daniel Salyers",
+     "character": "High School Student",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tim Matheson",
+     "character": "Old Man Vreeke",
+     "popularity": 2.8
+    },
+    {
+     "name": "Tad Sallee",
+     "character": "Skater Punk",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ryan Baughman",
+     "character": "Boy #1",
+     "popularity": 0.2
+    },
+    {
+     "name": "Maddie Nichols",
+     "character": "Kid #2",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ashley Lonardo",
+     "character": "Kid #3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Friday Chamberlain",
+     "character": "Amazon Warrior",
+     "popularity": 0.5
+    },
+    {
+     "name": "Ted Williams",
+     "character": "Gypsy Cowboy",
+     "popularity": 0.2
+    },
+    {
+     "name": "Juan Gaspard",
+     "character": "The Spy",
+     "popularity": 0.3
+    },
+    {
+     "name": "Scott Hunter",
+     "character": "Van Pelt's Henchman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Maiya Boyd",
+     "character": "Cute Bazaar Kid",
+     "popularity": 0.1
+    },
+    {
+     "name": "Natasha Mayet",
+     "character": "Berber Lady",
+     "popularity": 0.1
+    },
+    {
+     "name": "Danny Pardo",
+     "character": "Bazaar Vendor",
+     "popularity": 0.5
+    },
+    {
+     "name": "Crichton Uale",
+     "character": "Turtle Dragoon",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Archer Lundgren",
+     "character": "Knife Vendor",
+     "popularity": 0.1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 62835,
+   "imdb_id": "tt1657507",
+   "title": "Colombiana",
+   "year": 2011,
+   "imdb": 6.4,
+   "poster": "https://image.tmdb.org/t/p/w342/rEdGDgRB3gducezNSIyx2lbKQy4.jpg",
+   "cast": [
+    {
+     "name": "Zoe Saldaña",
+     "character": "Cataleya Restrepo",
+     "popularity": 6.4
+    },
+    {
+     "name": "Cliff Curtis",
+     "character": "Emilio",
+     "popularity": 2.2
+    },
+    {
+     "name": "Callum Blue",
+     "character": "Richard",
+     "popularity": 1
+    },
+    {
+     "name": "Michael Vartan",
+     "character": "Danny Delanay",
+     "popularity": 1.3
+    },
+    {
+     "name": "Lennie James",
+     "character": "Special Agent Ross",
+     "popularity": 2.1
+    },
+    {
+     "name": "Amandla Stenberg",
+     "character": "Cataleya Restrepo",
+     "popularity": 2.2
+    },
+    {
+     "name": "Graham McTavish",
+     "character": "Head Marshall Warren",
+     "popularity": 2
+    },
+    {
+     "name": "Jesse Borrego",
+     "character": "Fabio",
+     "popularity": 0.8
+    },
+    {
+     "name": "Cynthia Addai-Robinson",
+     "character": "Alicia",
+     "popularity": 4.2
+    },
+    {
+     "name": "Ofelia Medina",
+     "character": "Mama",
+     "popularity": 0.8
+    },
+    {
+     "name": "Jordi Mollà",
+     "character": "Marco",
+     "popularity": 2
+    },
+    {
+     "name": "Affif Ben Badra",
+     "character": "Genarro Rizzo",
+     "popularity": 1.2
+    },
+    {
+     "name": "Max Martini",
+     "character": "Agent Robert Williams",
+     "popularity": 2.9
+    },
+    {
+     "name": "Charles Maquignon",
+     "character": "Sergeant Bill Attwood",
+     "popularity": 0.3
+    },
+    {
+     "name": "Beto Benitez",
+     "character": "Don Luis",
+     "popularity": 0.3
+    },
+    {
+     "name": "Sam Douglas",
+     "character": "William Woodgard",
+     "popularity": 0.9
+    },
+    {
+     "name": "Angel Garnica",
+     "character": "Pepe",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mark De Alessandro",
+     "character": "SWAT",
+     "popularity": 0.6
+    },
+    {
+     "name": "Reem Kherici",
+     "character": "Nymphette",
+     "popularity": 0.6
+    },
+    {
+     "name": "Guillermo Ríos",
+     "character": "Emilio's Man",
+     "popularity": 0.5
+    },
+    {
+     "name": "Silas Cooper",
+     "character": "Customs Officer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mylène Pilutik",
+     "character": "CIA Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "Tony Dalton",
+     "character": "American Embassy 1",
+     "popularity": 2.6
+    },
+    {
+     "name": "David Clark",
+     "character": "Marshall",
+     "popularity": 0.2
+    },
+    {
+     "name": "Billy Slaughter",
+     "character": "Ryan",
+     "popularity": 0.7
+    },
+    {
+     "name": "Nikea Gamby-Turner",
+     "character": "Shari",
+     "popularity": 0.4
+    },
+    {
+     "name": "Andrea Helene",
+     "character": "Principal",
+     "popularity": 0.2
+    },
+    {
+     "name": "John McConnell",
+     "character": "Smith",
+     "popularity": 0.5
+    },
+    {
+     "name": "Sébastien Peres",
+     "character": "SWAT",
+     "popularity": 0.2
+    },
+    {
+     "name": "Pablo Vinós",
+     "character": "SWAT",
+     "popularity": 0.1
+    },
+    {
+     "name": "Julian Sedgwick",
+     "character": "American Embassy 2",
+     "popularity": 0.3
+    },
+    {
+     "name": "Julien Muller",
+     "character": "Doyle",
+     "popularity": 0.1
+    },
+    {
+     "name": "Luis Toscano",
+     "character": "Fabio's Man",
+     "popularity": 0
+    },
+    {
+     "name": "Javier Escobar",
+     "character": "Marco's Gun Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Michael Showers",
+     "character": "Cop",
+     "popularity": 0.3
+    },
+    {
+     "name": "Wes Cannon",
+     "character": "Cop",
+     "popularity": 0.1
+    },
+    {
+     "name": "Doug Rao",
+     "character": "Michael Shino",
+     "popularity": 0.2
+    },
+    {
+     "name": "Julie Nicolet",
+     "character": "Nymphette",
+     "popularity": 0.2
+    },
+    {
+     "name": "Stéphane Orsolani",
+     "character": "Guy",
+     "popularity": 0.3
+    },
+    {
+     "name": "Steve Herson",
+     "character": "Ticket Agent",
+     "popularity": 0.1
+    },
+    {
+     "name": "Richard Zeringue",
+     "character": "Bureaucrat",
+     "popularity": 0.2
+    },
+    {
+     "name": "Stephan Brodziak",
+     "character": "Tech FBI",
+     "popularity": 0
+    },
+    {
+     "name": "William Raymond",
+     "character": "FBI Operator",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alfredo Gonzáles",
+     "character": "Old Man",
+     "popularity": 0
+    },
+    {
+     "name": "Alejandro Peraza",
+     "character": "Head Bodyguard",
+     "popularity": 0.1
+    },
+    {
+     "name": "Donald Marshall",
+     "character": "William's Servant",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ariane Brodier",
+     "character": "Alexa",
+     "popularity": 0.3
+    },
+    {
+     "name": "Donagh Gordon",
+     "character": "FBI Mailman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Benoit Lavelatte",
+     "character": "Thug",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ricardo Vargas",
+     "character": "Customer",
+     "popularity": 0.2
+    }
+   ]
+  }
+ ]
+}

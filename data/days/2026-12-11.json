@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-11",
+ "movies": [
+  {
+   "tmdb_id": 210479,
+   "imdb_id": "tt2692904",
+   "title": "Locke",
+   "year": 2014,
+   "imdb": 7.1,
+   "poster": "https://image.tmdb.org/t/p/w342/tTREq5tTyYwmSLDRMhybJ82zXcX.jpg",
+   "cast": [
+    {
+     "name": "Tom Hardy",
+     "character": "Ivan Locke",
+     "popularity": 9.5
+    },
+    {
+     "name": "Ruth Wilson",
+     "character": "Katrina",
+     "popularity": 2.1
+    },
+    {
+     "name": "Andrew Scott",
+     "character": "Donal",
+     "popularity": 3.2
+    },
+    {
+     "name": "Olivia Colman",
+     "character": "Bethan",
+     "popularity": 6.3
+    },
+    {
+     "name": "Tom Holland",
+     "character": "Eddie",
+     "popularity": 15.8
+    },
+    {
+     "name": "Ben Daniels",
+     "character": "Gareth",
+     "popularity": 2
+    },
+    {
+     "name": "Bill Milner",
+     "character": "Sean",
+     "popularity": 0.7
+    },
+    {
+     "name": "Alice Lowe",
+     "character": "Sister Margaret",
+     "popularity": 1
+    },
+    {
+     "name": "Danny Webb",
+     "character": "Cassidy",
+     "popularity": 1.5
+    },
+    {
+     "name": "Lee Ross",
+     "character": "PC Davids",
+     "popularity": 1.2
+    },
+    {
+     "name": "Silas Carson",
+     "character": "Dr. Gullu",
+     "popularity": 0.8
+    },
+    {
+     "name": "Kirsty Dillon",
+     "character": "Gareth's Wife",
+     "popularity": 0.8
+    }
+   ]
+  },
+  {
+   "tmdb_id": 68728,
+   "imdb_id": "tt1623205",
+   "title": "Oz the Great and Powerful",
+   "year": 2013,
+   "imdb": 6.3,
+   "poster": "https://image.tmdb.org/t/p/w342/nr0deOZ4h7HkCzfc09fIgK7cxTG.jpg",
+   "cast": [
+    {
+     "name": "James Franco",
+     "character": "Oz",
+     "popularity": 4.5
+    },
+    {
+     "name": "Mila Kunis",
+     "character": "Theodora / Wicked Witch of the West",
+     "popularity": 4.9
+    },
+    {
+     "name": "Rachel Weisz",
+     "character": "Evanora",
+     "popularity": 5
+    },
+    {
+     "name": "Michelle Williams",
+     "character": "Annie / Glinda",
+     "popularity": 3.2
+    },
+    {
+     "name": "Zach Braff",
+     "character": "Frank / Finley",
+     "popularity": 2.2
+    },
+    {
+     "name": "Bill Cobbs",
+     "character": "Master Tinker",
+     "popularity": 1.2
+    },
+    {
+     "name": "Joey King",
+     "character": "Girl in Wheelchair / China Girl",
+     "popularity": 5.6
+    },
+    {
+     "name": "Tony Cox",
+     "character": "Knuck",
+     "popularity": 1
+    },
+    {
+     "name": "Stephen R. Hart",
+     "character": "Winkie General",
+     "popularity": 0.5
+    },
+    {
+     "name": "Abigail Spencer",
+     "character": "May",
+     "popularity": 3.7
+    },
+    {
+     "name": "Bruce Campbell",
+     "character": "Winkie Gate Keeper",
+     "popularity": 3.2
+    },
+    {
+     "name": "Ted Raimi",
+     "character": "Skeptic in Audience",
+     "popularity": 1.4
+    },
+    {
+     "name": "Tim Holmes",
+     "character": "Strongman",
+     "popularity": 0.3
+    },
+    {
+     "name": "Toni Wynne",
+     "character": "Strong Man's Wife",
+     "popularity": 0.5
+    },
+    {
+     "name": "Rob Crites",
+     "character": "Firebreather",
+     "popularity": 0.1
+    },
+    {
+     "name": "William Dick",
+     "character": "Front Gate Barker",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gene Jones",
+     "character": "Wild West Barker",
+     "popularity": 0.6
+    },
+    {
+     "name": "John Lord Booth III",
+     "character": "Oz's Tent Barker",
+     "popularity": 0.3
+    },
+    {
+     "name": "Suzanne Keilly",
+     "character": "Concessioneer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Shannon Murray",
+     "character": "Girl in Wheelchair's Mother",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ralph Lister",
+     "character": "Girl in Wheelchair's Father",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Manfredi",
+     "character": "Disgruntled Kansas Man",
+     "popularity": 0.1
+    },
+    {
+     "name": "Robert Stromberg",
+     "character": "Disgruntled Kansas Man",
+     "popularity": 0.7
+    },
+    {
+     "name": "Channing Pierce",
+     "character": "Coochie Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brian Searle",
+     "character": "Clown",
+     "popularity": 0.2
+    },
+    {
+     "name": "Russell Bobbitt",
+     "character": "Mr. Baum",
+     "popularity": 0.4
+    },
+    {
+     "name": "Julie Gershenson",
+     "character": "Quadling Greeter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dan Nelson",
+     "character": "Quadling Man with Flowers",
+     "popularity": 0
+    },
+    {
+     "name": "T.J. Jagodowski",
+     "character": "Quadling Mayor",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Paxton",
+     "character": "Elder Tinker",
+     "popularity": 0.5
+    },
+    {
+     "name": "Melissa Exelberth",
+     "character": "Quadling Woman with Broom",
+     "popularity": 0
+    },
+    {
+     "name": "Steve Forbes",
+     "character": "Quadling Farmer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Arnold Agee",
+     "character": "Quadling Blacksmith",
+     "popularity": 0.1
+    },
+    {
+     "name": "Deborah Puette",
+     "character": "Quadling Baker",
+     "popularity": 0.3
+    },
+    {
+     "name": "Julius Kline III",
+     "character": "Quadling Scarecrow Maker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Theresa Tilly",
+     "character": "Quadling Seamstress",
+     "popularity": 0.4
+    },
+    {
+     "name": "Betsy Baker",
+     "character": "Quadling Woman",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ellen Sandweiss",
+     "character": "Quadling Woman",
+     "popularity": 0.6
+    },
+    {
+     "name": "Bella Shepard",
+     "character": "Quadling Child",
+     "popularity": 0.9
+    },
+    {
+     "name": "Sasha Kida Reynolds",
+     "character": "Quadling Child",
+     "popularity": 0
+    },
+    {
+     "name": "Ja'Vonne Cousins",
+     "character": "Quadling Child",
+     "popularity": 0.1
+    },
+    {
+     "name": "Victoria Lurz",
+     "character": "Quadling Child",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dashiell Raimi",
+     "character": "Quadling Bugle Boy",
+     "popularity": 0.1
+    },
+    {
+     "name": "Oliver Raimi",
+     "character": "Quadling Drummer Boy",
+     "popularity": 0
+    },
+    {
+     "name": "Brandon Hamilton",
+     "character": "Singing & Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Stevie Lee",
+     "character": "Munchkin Carriage Driver",
+     "popularity": 0.2
+    },
+    {
+     "name": "Martin Klebba",
+     "character": "Munchkin Rebel",
+     "popularity": 1.1
+    },
+    {
+     "name": "Danielle Ragland",
+     "character": "Female Munchkin Rebel",
+     "popularity": 0.1
+    },
+    {
+     "name": "Bart McCarthy",
+     "character": "Emerald City Man",
+     "popularity": 0.6
+    },
+    {
+     "name": "Timothy Patrick Quill",
+     "character": "Emerald City Man",
+     "popularity": 0.5
+    },
+    {
+     "name": "Nicholas Lindsay-Abaire",
+     "character": "Emerald City Boy",
+     "popularity": 0.1
+    },
+    {
+     "name": "Bill E. Rogers",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dan Hicks",
+     "character": "Emerald City Citizen",
+     "popularity": 0.5
+    },
+    {
+     "name": "Mia Serafino",
+     "character": "Emerald City Citizen",
+     "popularity": 0.8
+    },
+    {
+     "name": "La Nika Wise",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mikayla Bouchard",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Nellie Ann Prestine-Lowery",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Emma Raimi",
+     "character": "Emerald City Citizen",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jayne Violassi",
+     "character": "Emerald City Citizen",
+     "popularity": 0
+    },
+    {
+     "name": "Jay Schwalm",
+     "character": "Emerald City Citizen",
+     "popularity": 0
+    },
+    {
+     "name": "Wendy Cutler",
+     "character": "Emerald City Citizen",
+     "popularity": 0.5
+    },
+    {
+     "name": "James Bird",
+     "character": "Emerald City Citizen",
+     "popularity": 0
+    },
+    {
+     "name": "Kenneth D. Ciszewski",
+     "character": "Emerald City Citizen",
+     "popularity": 0
+    },
+    {
+     "name": "Chester F. Guilmet",
+     "character": "Emerald City Citizen",
+     "popularity": 0
+    },
+    {
+     "name": "Robert Buck",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jim Moll",
+     "character": "Emerald City Citizen",
+     "popularity": 0.1
+    },
+    {
+     "name": "Phillip Huber",
+     "character": "China Girl Marionette",
+     "popularity": 0
+    },
+    {
+     "name": "Bernie Allemon",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Dan Cota",
+     "character": "Dancing Munchkin",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dale Drew",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Spencer Frost",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Jon Overgaauw",
+     "character": "Dancing Munchkin",
+     "popularity": 0.1
+    },
+    {
+     "name": "Eduardo Piedra",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Eric Potts",
+     "character": "Dancing Munchkin",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jordan Rafael",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Adam Romano",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "David Spradlin",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Mani Love",
+     "character": "Dancing Munchkin",
+     "popularity": 0
+    },
+    {
+     "name": "Michael Witous",
+     "character": "Dancing Munchkin",
+     "popularity": 0.1
+    },
+    {
+     "name": "Christophe Zajac-Denek",
+     "character": "Dancing Munchkin",
+     "popularity": 0.2
+    },
+    {
+     "name": "Chidi Ajufo",
+     "character": "Winkie Guard",
+     "popularity": 0.7
+    },
+    {
+     "name": "Talia Akiva",
+     "character": "Kansas Girl",
+     "popularity": 0
+    },
+    {
+     "name": "Apollo Bacala",
+     "character": "Emerald City Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kelly Bacon",
+     "character": "Emerald City Woman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Cameron Barnett",
+     "character": "Mayor's Assistant",
+     "popularity": 0.2
+    },
+    {
+     "name": "Robert T. Barrett",
+     "character": "Quadling #10",
+     "popularity": 0.2
+    },
+    {
+     "name": "Colin Bryant",
+     "character": "Winkie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ron Causey",
+     "character": "Tinker",
+     "popularity": 0.2
+    },
+    {
+     "name": "Grady Chambless",
+     "character": "Quadling Man",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael Clossin",
+     "character": "Tinker",
+     "popularity": 0.2
+    },
+    {
+     "name": "Neil Ellice",
+     "character": "Theodora's Guard",
+     "popularity": 0.6
+    },
+    {
+     "name": "John C. Epperson",
+     "character": "Winkie",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mike Estes",
+     "character": "Mayor of Emerald City",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jessee Foudray",
+     "character": "Quadling Woman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Logan Fry",
+     "character": "Tinker",
+     "popularity": 0.3
+    },
+    {
+     "name": "Nesti Gee",
+     "character": "Emerald City Citizen",
+     "popularity": 0.2
+    },
+    {
+     "name": "Derrick Gilliam",
+     "character": "Winkie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ryan Groves",
+     "character": "Quadling Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Brice Harris",
+     "character": "Winkie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Niki Haze",
+     "character": "Quadling Woman",
+     "popularity": 0.1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 1443,
+   "imdb_id": "tt0159097",
+   "title": "The Virgin Suicides",
+   "year": 2000,
+   "imdb": 7.2,
+   "poster": "https://image.tmdb.org/t/p/w342/1NCQtXPQnaHRjOZVmktA9BSM35F.jpg",
+   "cast": [
+    {
+     "name": "Kirsten Dunst",
+     "character": "Lux Lisbon",
+     "popularity": 6.7
+    },
+    {
+     "name": "Josh Hartnett",
+     "character": "Trip Fontaine",
+     "popularity": 4.1
+    },
+    {
+     "name": "James Woods",
+     "character": "Mr. Lisbon",
+     "popularity": 3.4
+    },
+    {
+     "name": "Kathleen Turner",
+     "character": "Mrs. Lisbon",
+     "popularity": 2.6
+    },
+    {
+     "name": "Michael Paré",
+     "character": "Adult Trip Fontaine",
+     "popularity": 2.1
+    },
+    {
+     "name": "A.J. Cook",
+     "character": "Mary Lisbon",
+     "popularity": 2.2
+    },
+    {
+     "name": "Hanna Hall",
+     "character": "Cecilia Lisbon",
+     "popularity": 0.9
+    },
+    {
+     "name": "Leslie Hayman",
+     "character": "Therese Lisbon",
+     "popularity": 0.5
+    },
+    {
+     "name": "Chelse Swain",
+     "character": "Bonnie Lisbon",
+     "popularity": 0.5
+    },
+    {
+     "name": "Giovanni Ribisi",
+     "character": "Narrator",
+     "popularity": 3.5
+    },
+    {
+     "name": "Anthony DeSimone",
+     "character": "Chase Buell",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lee Kagan",
+     "character": "David Barker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Robert Schwartzman",
+     "character": "Paul Baldino",
+     "popularity": 0.8
+    },
+    {
+     "name": "FourTee",
+     "character": "Parkie Denton",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jonathan Tucker",
+     "character": "Tim Weiner",
+     "popularity": 1.8
+    },
+    {
+     "name": "Scott Glenn",
+     "character": "Father Moody",
+     "popularity": 4.5
+    },
+    {
+     "name": "Danny DeVito",
+     "character": "Dr. Horniker",
+     "popularity": 3.5
+    },
+    {
+     "name": "Hayden Christensen",
+     "character": "Jake Hill Conley",
+     "popularity": 2.6
+    },
+    {
+     "name": "Joe Roncetti",
+     "character": "Kevin Head",
+     "popularity": 0.2
+    },
+    {
+     "name": "Chris Hale",
+     "character": "Peter Sisten",
+     "popularity": 0
+    },
+    {
+     "name": "Joe Dinicol",
+     "character": "Dominic Palazzolo",
+     "popularity": 0.9
+    },
+    {
+     "name": "Suki Kaiser",
+     "character": "Lydia Perl",
+     "popularity": 0.7
+    },
+    {
+     "name": "Dawn Greenhalgh",
+     "character": "Mrs. Scheer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Allen Stewart-Coates",
+     "character": "Mr. Scheer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sherry Miller",
+     "character": "Mrs. Buell",
+     "popularity": 1.3
+    },
+    {
+     "name": "Jonathan Whittaker",
+     "character": "Mr. Buell",
+     "popularity": 0.6
+    },
+    {
+     "name": "Michèle Duquet",
+     "character": "Mrs. Denton",
+     "popularity": 0.4
+    },
+    {
+     "name": "Murray McRae",
+     "character": "Mr. Denton",
+     "popularity": 0.1
+    },
+    {
+     "name": "Roberta Hanley",
+     "character": "Mrs. Weiner",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paul Sybersma",
+     "character": "Joe Larson",
+     "popularity": 0.1
+    },
+    {
+     "name": "Susan Sybersma",
+     "character": "Mrs. Larson",
+     "popularity": 0
+    },
+    {
+     "name": "Peter Snider",
+     "character": "Trip's Dad",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gary Brennan",
+     "character": "Donald",
+     "popularity": 0.3
+    },
+    {
+     "name": "Charles Boyland",
+     "character": "Curt Van Osdol",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dustin Ladd",
+     "character": "Chip Willard",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kristin Fairlie",
+     "character": "Amy Schraff",
+     "popularity": 0.7
+    },
+    {
+     "name": "Melody Johnson",
+     "character": "Julie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Sheyla Molho",
+     "character": "Danielle",
+     "popularity": 0
+    },
+    {
+     "name": "Ashley Ainsworth",
+     "character": "Sheila Davis",
+     "popularity": 0
+    },
+    {
+     "name": "Courtney Hawkrigg",
+     "character": "Grace",
+     "popularity": 0.2
+    },
+    {
+     "name": "François Klanfer",
+     "character": "Doctor",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mackenzie Lawrenz",
+     "character": "Jim Czeslawski",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tim Hall",
+     "character": "Kurt Siles",
+     "popularity": 0.1
+    },
+    {
+     "name": "Amos Crawley",
+     "character": "John",
+     "popularity": 0.8
+    },
+    {
+     "name": "Andrew Gillies",
+     "character": "Principal Woodhouse",
+     "popularity": 0.6
+    },
+    {
+     "name": "Mairlyn Smith",
+     "character": "Mrs. Woodhouse",
+     "popularity": 0.3
+    },
+    {
+     "name": "Sally Cahill",
+     "character": "Mrs. Hedlie",
+     "popularity": 0.4
+    },
+    {
+     "name": "Tracey Ferencz",
+     "character": "Nurse",
+     "popularity": 0.1
+    },
+    {
+     "name": "Scot Denton",
+     "character": "Mr. O'Conner",
+     "popularity": 0.2
+    },
+    {
+     "name": "Catherine Swing",
+     "character": "Mrs. O'Conner",
+     "popularity": 0.1
+    },
+    {
+     "name": "Timothy Adams",
+     "character": "Buzz Romano",
+     "popularity": 0.8
+    },
+    {
+     "name": "Michael Michaelessi",
+     "character": "Parks Department Foreman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sarah Minhas",
+     "character": "Wanda Brown",
+     "popularity": 0
+    },
+    {
+     "name": "Megan Kennedy",
+     "character": "Cheerleader",
+     "popularity": 0
+    },
+    {
+     "name": "Sandi Stahlbrand",
+     "character": "Meredith Thompson",
+     "popularity": 0.2
+    },
+    {
+     "name": "Neil Girvan",
+     "character": "Drunk Man in Pool",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jaya Karsemeyer",
+     "character": "Gloria",
+     "popularity": 0
+    },
+    {
+     "name": "Leah Straatsma",
+     "character": "Rannie",
+     "popularity": 0
+    },
+    {
+     "name": "Mark Polley",
+     "character": "Cemetery Worker #1",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kirk Gonnsen",
+     "character": "Cemetery Worker #2",
+     "popularity": 0
+    },
+    {
+     "name": "Marianne Moroney",
+     "character": "Teacher",
+     "popularity": 0.1
+    },
+    {
+     "name": "Anne Wessels",
+     "character": "Woman in Chiffon",
+     "popularity": 0
+    },
+    {
+     "name": "Derek Boyes",
+     "character": "Football \"Grieving Teacher\"",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Buchan",
+     "character": "John",
+     "popularity": 0.4
+    },
+    {
+     "name": "Thomas Mars",
+     "character": "Prom Night Guest",
+     "popularity": 0.4
+    }
+   ]
+  }
+ ]
+}
