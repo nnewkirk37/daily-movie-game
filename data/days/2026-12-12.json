@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-12",
+ "movies": [
+  {
+   "tmdb_id": 340666,
+   "imdb_id": "tt4550098",
+   "title": "Nocturnal Animals",
+   "year": 2016,
+   "imdb": 7.4,
+   "poster": "https://image.tmdb.org/t/p/w342/mdLDgQBD0va09npSQX5Zgo2evXM.jpg",
+   "cast": [
+    {
+     "name": "Amy Adams",
+     "character": "Susan Morrow",
+     "popularity": 4.8
+    },
+    {
+     "name": "Jake Gyllenhaal",
+     "character": "Tony Hastings / Edward Sheffield",
+     "popularity": 6.7
+    },
+    {
+     "name": "Michael Shannon",
+     "character": "Bobby Andes",
+     "popularity": 3.3
+    },
+    {
+     "name": "Aaron Taylor-Johnson",
+     "character": "Ray Marcus",
+     "popularity": 3.6
+    },
+    {
+     "name": "Isla Fisher",
+     "character": "Laura Hastings",
+     "popularity": 3.4
+    },
+    {
+     "name": "Ellie Bamber",
+     "character": "India Hastings",
+     "popularity": 1.8
+    },
+    {
+     "name": "Armie Hammer",
+     "character": "Hutton Morrow",
+     "popularity": 2.3
+    },
+    {
+     "name": "Karl Glusman",
+     "character": "Lou",
+     "popularity": 1.9
+    },
+    {
+     "name": "Robert Aramayo",
+     "character": "Turk",
+     "popularity": 3.6
+    },
+    {
+     "name": "Laura Linney",
+     "character": "Anne Sutton",
+     "popularity": 3.4
+    },
+    {
+     "name": "Andrea Riseborough",
+     "character": "Alessia",
+     "popularity": 3.6
+    },
+    {
+     "name": "Michael Sheen",
+     "character": "Carlos",
+     "popularity": 3
+    },
+    {
+     "name": "Bobbi Salvör Menuez",
+     "character": "Samantha Morrow",
+     "popularity": 0.7
+    },
+    {
+     "name": "Imogen Waterhouse",
+     "character": "Chloe",
+     "popularity": 0.8
+    },
+    {
+     "name": "Franco Vega",
+     "character": "Driver",
+     "popularity": 0.4
+    },
+    {
+     "name": "Zawe Ashton",
+     "character": "Alex",
+     "popularity": 1.9
+    },
+    {
+     "name": "Evie Pree",
+     "character": "TV Woman #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Beth Ditto",
+     "character": "TV Woman #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Graham Beckel",
+     "character": "Lieutenant Graves",
+     "popularity": 1
+    },
+    {
+     "name": "Neil Jackson",
+     "character": "Christopher",
+     "popularity": 1
+    },
+    {
+     "name": "Jena Malone",
+     "character": "Sage Ross",
+     "popularity": 5.7
+    },
+    {
+     "name": "Lee Benton",
+     "character": "Office Executive",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kristin Bauer",
+     "character": "Samantha Van Helsing",
+     "popularity": 1.1
+    },
+    {
+     "name": "Sydney Schafer",
+     "character": "Hostess",
+     "popularity": 0.5
+    },
+    {
+     "name": "Evan Bittencourt",
+     "character": "Elevator Operator",
+     "popularity": 0.3
+    },
+    {
+     "name": "Janet Song",
+     "character": "Nurse",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michele Dunn",
+     "character": "Video Woman #1",
+     "popularity": 0
+    },
+    {
+     "name": "Lori Jean Wilson",
+     "character": "Video Woman #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Peggy Fields Richardson",
+     "character": "Video Woman #3",
+     "popularity": 0
+    },
+    {
+     "name": "Piper Major",
+     "character": "Video Woman #4",
+     "popularity": 0.4
+    },
+    {
+     "name": "Moose Ali Khan",
+     "character": "Oscar - Diner Guest",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brianna Barnes",
+     "character": "Restaurant Patron",
+     "popularity": 0.4
+    },
+    {
+     "name": "Amanda Fields",
+     "character": "Art Gallery Guest",
+     "popularity": 0.2
+    },
+    {
+     "name": "Joshua D. Eads",
+     "character": "Businessman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jonathan Fredrick",
+     "character": "UPS Man",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alizee Gaillard",
+     "character": "Restaurant Patron",
+     "popularity": 0.2
+    },
+    {
+     "name": "Nick Hounslow",
+     "character": "Party Attendee",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kerstin Lechner",
+     "character": "Kerstin - Restaurant Guest",
+     "popularity": 0.2
+    },
+    {
+     "name": "Carson Nicely",
+     "character": "Dinner Party Valet",
+     "popularity": 0.4
+    },
+    {
+     "name": "Christopher Pinkalla",
+     "character": "Art Gallery Waiter",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tonia Marie Rosée",
+     "character": "Art Gallery Guest",
+     "popularity": 0.1
+    },
+    {
+     "name": "Errol Sack",
+     "character": "Trucker",
+     "popularity": 0.4
+    },
+    {
+     "name": "Brian Stivale",
+     "character": "Art Gallery Guest",
+     "popularity": 0.2
+    },
+    {
+     "name": "Chelsea Taylor",
+     "character": "Young Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jack Wallace",
+     "character": "Old Man",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jackie Zane",
+     "character": "Red Solo Cup Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "Maria Zyrianova",
+     "character": "Blonde Woman",
+     "popularity": 0.5
+    }
+   ]
+  },
+  {
+   "tmdb_id": 9362,
+   "imdb_id": "tt0100814",
+   "title": "Tremors",
+   "year": 1990,
+   "imdb": 7.2,
+   "poster": "https://image.tmdb.org/t/p/w342/cA4ggkZ3r1d5r9hOAUWC8x5ul2i.jpg",
+   "cast": [
+    {
+     "name": "Kevin Bacon",
+     "character": "Valentine McKee",
+     "popularity": 5.8
+    },
+    {
+     "name": "Fred Ward",
+     "character": "Earl Bassett",
+     "popularity": 2.1
+    },
+    {
+     "name": "Finn Carter",
+     "character": "Rhonda LeBeck",
+     "popularity": 1.2
+    },
+    {
+     "name": "Michael Gross",
+     "character": "Burt Gummer",
+     "popularity": 1.7
+    },
+    {
+     "name": "Reba McEntire",
+     "character": "Heather Gummer",
+     "popularity": 1.5
+    },
+    {
+     "name": "Victor Wong",
+     "character": "Walter Chang",
+     "popularity": 1.6
+    },
+    {
+     "name": "Robert Jayne",
+     "character": "Melvin Plug",
+     "popularity": 1.1
+    },
+    {
+     "name": "Ariana Richards",
+     "character": "Mindy Sterngood",
+     "popularity": 1.4
+    },
+    {
+     "name": "Charlotte Stewart",
+     "character": "Nancy Sterngood",
+     "popularity": 0.9
+    },
+    {
+     "name": "Tony Genaro",
+     "character": "Miguel",
+     "popularity": 0.7
+    },
+    {
+     "name": "Richard Marcus",
+     "character": "Nestor",
+     "popularity": 1.1
+    },
+    {
+     "name": "Bibi Besch",
+     "character": "Megan - The Doctor's Wife",
+     "popularity": 1.1
+    },
+    {
+     "name": "Conrad Bachmann",
+     "character": "Jim - The Doctor",
+     "popularity": 0.5
+    },
+    {
+     "name": "Sunshine Parker",
+     "character": "Edgar",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michael Dan Wagner",
+     "character": "Old Fred",
+     "popularity": 0.3
+    },
+    {
+     "name": "John Goodwin",
+     "character": "Howard - Roadworker",
+     "popularity": 0.4
+    },
+    {
+     "name": "John Pappas",
+     "character": "Carmine - Roadworker",
+     "popularity": 0.4
+    },
+    {
+     "name": "Frank Welker",
+     "character": "Graboids",
+     "popularity": 3.7
+    },
+    {
+     "name": "Tom Woodruff Jr.",
+     "character": "Graboids",
+     "popularity": 0.6
+    }
+   ]
+  },
+  {
+   "tmdb_id": 8681,
+   "imdb_id": "tt0936501",
+   "title": "Taken",
+   "year": 2009,
+   "imdb": 7.7,
+   "poster": "https://image.tmdb.org/t/p/w342/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+   "cast": [
+    {
+     "name": "Liam Neeson",
+     "character": "Bryan Mills",
+     "popularity": 8.6
+    },
+    {
+     "name": "Maggie Grace",
+     "character": "Kim Mills",
+     "popularity": 3.3
+    },
+    {
+     "name": "Famke Janssen",
+     "character": "Lenore St. John",
+     "popularity": 5.6
+    },
+    {
+     "name": "Olivier Rabourdin",
+     "character": "Jean-Claude Pitrel",
+     "popularity": 1
+    },
+    {
+     "name": "Katie Cassidy",
+     "character": "Amanda",
+     "popularity": 2.3
+    },
+    {
+     "name": "Nicolas Giraud",
+     "character": "Peter",
+     "popularity": 0.9
+    },
+    {
+     "name": "Leland Orser",
+     "character": "Sam Gilroy",
+     "popularity": 1.3
+    },
+    {
+     "name": "Jon Gries",
+     "character": "Mark Casey",
+     "popularity": 2.3
+    },
+    {
+     "name": "Holly Valance",
+     "character": "Sheerah",
+     "popularity": 1.6
+    },
+    {
+     "name": "David Warshofsky",
+     "character": "Bernie Harris",
+     "popularity": 1.2
+    },
+    {
+     "name": "Gérard Watkins",
+     "character": "Patrice Saint-Clair",
+     "popularity": 0.7
+    },
+    {
+     "name": "Arben Bajraktaraj",
+     "character": "Marko Hoxha",
+     "popularity": 0.8
+    },
+    {
+     "name": "Xander Berkeley",
+     "character": "Stuart St. John",
+     "popularity": 2.5
+    },
+    {
+     "name": "Radivoje Bukvić",
+     "character": "Anton",
+     "popularity": 0.9
+    },
+    {
+     "name": "Jalil Naciri",
+     "character": "Ali",
+     "popularity": 0.3
+    },
+    {
+     "name": "Goran Kostić",
+     "character": "Gregor",
+     "popularity": 0.7
+    },
+    {
+     "name": "Camille Japy",
+     "character": "Isabelle Pitrel",
+     "popularity": 0.6
+    },
+    {
+     "name": "Héléna Soubeyrand",
+     "character": "Girl with the Jacket",
+     "popularity": 0.5
+    },
+    {
+     "name": "Opender Singh",
+     "character": "Singh",
+     "popularity": 0.3
+    },
+    {
+     "name": "Nabil Massad",
+     "character": "Sheik Raman",
+     "popularity": 0.3
+    },
+    {
+     "name": "Michel Flash",
+     "character": "Gio",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rubens Hyka",
+     "character": "Leka",
+     "popularity": 0
+    },
+    {
+     "name": "Valentin Kalaj",
+     "character": "Vinz",
+     "popularity": 0.1
+    },
+    {
+     "name": "Christophe Kourotchkine",
+     "character": "Gilles",
+     "popularity": 0.2
+    },
+    {
+     "name": "Anca Radici",
+     "character": "Ingrid",
+     "popularity": 0.4
+    },
+    {
+     "name": "Nathan Rippy",
+     "character": "Victor",
+     "popularity": 0.2
+    },
+    {
+     "name": "Tommy Spahija",
+     "character": "Nezir",
+     "popularity": 0.1
+    },
+    {
+     "name": "Anatole Taubman",
+     "character": "Dardan",
+     "popularity": 0.8
+    },
+    {
+     "name": "Mathieu Busson",
+     "character": "Undercover Agent",
+     "popularity": 0.2
+    },
+    {
+     "name": "Edwin Krüger",
+     "character": "Jean-Claude's Assistant",
+     "popularity": 0.4
+    },
+    {
+     "name": "Fani Kolarova",
+     "character": "Prostitute",
+     "popularity": 0.4
+    },
+    {
+     "name": "Bertrand Treuil",
+     "character": "Taxi Driver",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marc Amyot",
+     "character": "Pharmacist",
+     "popularity": 0.2
+    },
+    {
+     "name": "Christy Reese",
+     "character": "Paper Shop Clerk",
+     "popularity": 0.2
+    },
+    {
+     "name": "George Hertzberg",
+     "character": "Security, Stuart's Mansion",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ivette González",
+     "character": "Maid",
+     "popularity": 0.3
+    },
+    {
+     "name": "Thierry Stein",
+     "character": "Physionomiste",
+     "popularity": 0
+    },
+    {
+     "name": "Don Abernathy",
+     "character": "Airport Traveler",
+     "popularity": 0.2
+    },
+    {
+     "name": "Michael Finn",
+     "character": "Airport Pilot",
+     "popularity": 0.2
+    }
+   ]
+  }
+ ]
+}
