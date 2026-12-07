@@ -1,0 +1,700 @@
+{
+ "date": "2026-12-13",
+ "movies": [
+  {
+   "tmdb_id": 50619,
+   "imdb_id": "tt1324999",
+   "title": "The Twilight Saga: Breaking Dawn - Part 1",
+   "year": 2011,
+   "imdb": 5,
+   "poster": "https://image.tmdb.org/t/p/w342/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+   "cast": [
+    {
+     "name": "Kristen Stewart",
+     "character": "Bella Swan",
+     "popularity": 4.5
+    },
+    {
+     "name": "Robert Pattinson",
+     "character": "Edward Cullen",
+     "popularity": 14.1
+    },
+    {
+     "name": "Taylor Lautner",
+     "character": "Jacob Black",
+     "popularity": 2.2
+    },
+    {
+     "name": "Billy Burke",
+     "character": "Charlie Swan",
+     "popularity": 3
+    },
+    {
+     "name": "Peter Facinelli",
+     "character": "Dr. Carlisle Cullen",
+     "popularity": 2.6
+    },
+    {
+     "name": "Michael Sheen",
+     "character": "Aro",
+     "popularity": 2.9
+    },
+    {
+     "name": "Elizabeth Reaser",
+     "character": "Esme Cullen",
+     "popularity": 2
+    },
+    {
+     "name": "Kellan Lutz",
+     "character": "Emmett Cullen",
+     "popularity": 3.3
+    },
+    {
+     "name": "Nikki Reed",
+     "character": "Rosalie Hale",
+     "popularity": 2.3
+    },
+    {
+     "name": "Jackson Rathbone",
+     "character": "Jasper Hale",
+     "popularity": 1.6
+    },
+    {
+     "name": "Ashley Greene",
+     "character": "Alice Cullen",
+     "popularity": 2.8
+    },
+    {
+     "name": "Anna Kendrick",
+     "character": "Jessica",
+     "popularity": 3.2
+    },
+    {
+     "name": "Sarah Clarke",
+     "character": "Renée",
+     "popularity": 1.7
+    },
+    {
+     "name": "Christian Camargo",
+     "character": "Eleazar Denali",
+     "popularity": 2.1
+    },
+    {
+     "name": "Gil Birmingham",
+     "character": "Billy",
+     "popularity": 2.1
+    },
+    {
+     "name": "Julia Jones",
+     "character": "Leah",
+     "popularity": 1.8
+    },
+    {
+     "name": "Booboo Stewart",
+     "character": "Seth",
+     "popularity": 1.6
+    },
+    {
+     "name": "Mía Maestro",
+     "character": "Carmen Denali",
+     "popularity": 1.3
+    },
+    {
+     "name": "Casey LaBow",
+     "character": "Kate Denali",
+     "popularity": 0.9
+    },
+    {
+     "name": "Maggie Grace",
+     "character": "Irina Denali",
+     "popularity": 3.4
+    },
+    {
+     "name": "MyAnna Buring",
+     "character": "Tanya Denali",
+     "popularity": 5.7
+    },
+    {
+     "name": "Ty Olsson",
+     "character": "Phil",
+     "popularity": 1.8
+    },
+    {
+     "name": "Christian Sloan",
+     "character": "Unsavory Man",
+     "popularity": 0.6
+    },
+    {
+     "name": "James Pizzinato",
+     "character": "Unsavory Man",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ian Harmon",
+     "character": "Unsavory Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gabriel Carter",
+     "character": "Unsavory Man",
+     "popularity": 0.3
+    },
+    {
+     "name": "Christian Serratos",
+     "character": "Angela",
+     "popularity": 2.2
+    },
+    {
+     "name": "Michael Welch",
+     "character": "Mike",
+     "popularity": 1.6
+    },
+    {
+     "name": "Justin Chon",
+     "character": "Eric",
+     "popularity": 1.1
+    },
+    {
+     "name": "Christopher Heyerdahl",
+     "character": "Marcus",
+     "popularity": 2
+    },
+    {
+     "name": "Jamie Campbell Bower",
+     "character": "Caius",
+     "popularity": 5.3
+    },
+    {
+     "name": "Andy Rukes",
+     "character": "Minister Webber",
+     "popularity": 0.6
+    },
+    {
+     "name": "Alex Rice",
+     "character": "Sue Clearwater",
+     "popularity": 0.4
+    },
+    {
+     "name": "Paul Becker",
+     "character": "Dancer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Stephanie Moseley",
+     "character": "Dancer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kiowa Gordon",
+     "character": "Embry",
+     "popularity": 1.1
+    },
+    {
+     "name": "Tyson Houseman",
+     "character": "Quil",
+     "popularity": 0.5
+    },
+    {
+     "name": "Chaske Spencer",
+     "character": "Sam Uley",
+     "popularity": 1.7
+    },
+    {
+     "name": "Bronson Pelletier",
+     "character": "Jared",
+     "popularity": 0.5
+    },
+    {
+     "name": "Alex Meraz",
+     "character": "Paul",
+     "popularity": 1.1
+    },
+    {
+     "name": "Tinsel Korey",
+     "character": "Emily",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tanaya Beatty",
+     "character": "Rachel",
+     "popularity": 2.3
+    },
+    {
+     "name": "Sienna Joseph",
+     "character": "Claire",
+     "popularity": 0.1
+    },
+    {
+     "name": "Carolina Virguez",
+     "character": "Kaure",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sebastião Lemos",
+     "character": "Gustavo",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kimani Ray Smith",
+     "character": "Near-Miss Husband",
+     "popularity": 0.4
+    },
+    {
+     "name": "Tora Hylands",
+     "character": "Near-Miss Wife",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mackenzie Foy",
+     "character": "Renesmee",
+     "popularity": 3.5
+    },
+    {
+     "name": "Ali Faulkner",
+     "character": "Bianca",
+     "popularity": 0.5
+    },
+    {
+     "name": "Charlie Bewley",
+     "character": "Demetri",
+     "popularity": 0.9
+    },
+    {
+     "name": "Daniel Cudmore",
+     "character": "Felix",
+     "popularity": 1.1
+    },
+    {
+     "name": "Stephenie Meyer",
+     "character": "Wedding Guest",
+     "popularity": 0.8
+    },
+    {
+     "name": "Melissa Rosenberg",
+     "character": "Wedding Guest",
+     "popularity": 1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 7485,
+   "imdb_id": "tt0822854",
+   "title": "Shooter",
+   "year": 2007,
+   "imdb": 7.2,
+   "poster": "https://image.tmdb.org/t/p/w342/2aWGxo1E5polpBjPvtBRkWp7qaS.jpg",
+   "cast": [
+    {
+     "name": "Mark Wahlberg",
+     "character": "Bob Lee Swagger",
+     "popularity": 6.5
+    },
+    {
+     "name": "Michael Peña",
+     "character": "Nick Memphis",
+     "popularity": 4
+    },
+    {
+     "name": "Danny Glover",
+     "character": "Colonel Isaac Johnson",
+     "popularity": 3
+    },
+    {
+     "name": "Kate Mara",
+     "character": "Sarah Fenn",
+     "popularity": 3.8
+    },
+    {
+     "name": "Elias Koteas",
+     "character": "Jack Payne",
+     "popularity": 2.8
+    },
+    {
+     "name": "Rhona Mitra",
+     "character": "Alourdes Galindo",
+     "popularity": 4.1
+    },
+    {
+     "name": "Jonathan Walker",
+     "character": "Louis Dobbler",
+     "popularity": 0.9
+    },
+    {
+     "name": "Louis Ferreira",
+     "character": "Howard Purnell",
+     "popularity": 1.8
+    },
+    {
+     "name": "Rade Šerbedžija",
+     "character": "Michael Sandor",
+     "popularity": 3.2
+    },
+    {
+     "name": "Tate Donovan",
+     "character": "Russ Turner",
+     "popularity": 2.5
+    },
+    {
+     "name": "A.C. Peterson",
+     "character": "Officer Stanley Timmons",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ned Beatty",
+     "character": "Senator Charles F. Meachum",
+     "popularity": 1.7
+    },
+    {
+     "name": "Lane Garrison",
+     "character": "Donnie Fenn",
+     "popularity": 1.2
+    },
+    {
+     "name": "Zak Santiago",
+     "character": "Senior Agent",
+     "popularity": 1.2
+    },
+    {
+     "name": "Michael-Ann Connor",
+     "character": "Junior Agent",
+     "popularity": 0.3
+    },
+    {
+     "name": "Shawn Reis",
+     "character": "Underling",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brian Markinson",
+     "character": "Attorney General Russert",
+     "popularity": 1.7
+    },
+    {
+     "name": "Michael St. John Smith",
+     "character": "FBI Director Brandt",
+     "popularity": 0.9
+    },
+    {
+     "name": "Dean Mckenzie",
+     "character": "Archbishop Desmond Mutumbo",
+     "popularity": 0.9
+    },
+    {
+     "name": "Tom Butler",
+     "character": "President",
+     "popularity": 1.3
+    },
+    {
+     "name": "Adrian G. Griffiths",
+     "character": "Ben Davis",
+     "popularity": 0.8
+    },
+    {
+     "name": "Darrin Massey",
+     "character": "Frank Russo",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mackenzie Gray",
+     "character": "Dave Simmons",
+     "popularity": 0.9
+    },
+    {
+     "name": "Levon Helm",
+     "character": "Mr. Rate",
+     "popularity": 1.3
+    },
+    {
+     "name": "Rebecca Toolan",
+     "character": "Mrs. Rate",
+     "popularity": 0.5
+    },
+    {
+     "name": "Trish Allen",
+     "character": "Katy",
+     "popularity": 0.7
+    },
+    {
+     "name": "John Tench",
+     "character": "Motel Owner",
+     "popularity": 0.9
+    },
+    {
+     "name": "David Bloom",
+     "character": "Meachum's Valet",
+     "popularity": 0.5
+    },
+    {
+     "name": "Brad Kelly",
+     "character": "Sorenson",
+     "popularity": 0.6
+    },
+    {
+     "name": "David Neale",
+     "character": "Spook",
+     "popularity": 0.6
+    },
+    {
+     "name": "Ukee Washington",
+     "character": "TV News Anchor",
+     "popularity": 0.5
+    },
+    {
+     "name": "Dagmar Midcap",
+     "character": "TV News Anchor",
+     "popularity": 0.3
+    },
+    {
+     "name": "Darrin Maharaj",
+     "character": "TV News Anchor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Anthony McCrae",
+     "character": "Jefe",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mike Dopud",
+     "character": "Lead Mercenary",
+     "popularity": 1.4
+    },
+    {
+     "name": "Chic Gibson",
+     "character": "Mayor of Philadelphia",
+     "popularity": 0.1
+    },
+    {
+     "name": "Danny Hernandez",
+     "character": "K-9 Cop",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jonathan Eusebio",
+     "character": "K-9 Cop #2",
+     "popularity": 0.6
+    },
+    {
+     "name": "Roberto Lombardi",
+     "character": "Assassination Witness",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jeffrey Mowery",
+     "character": "FBI Agent",
+     "popularity": 0.4
+    }
+   ]
+  },
+  {
+   "tmdb_id": 204082,
+   "imdb_id": "tt2312718",
+   "title": "Homefront",
+   "year": 2013,
+   "imdb": 6.5,
+   "poster": "https://image.tmdb.org/t/p/w342/v55tfjL3QGeabkXAMXPb4olwjL0.jpg",
+   "cast": [
+    {
+     "name": "Jason Statham",
+     "character": "Phil Broker",
+     "popularity": 12.6
+    },
+    {
+     "name": "James Franco",
+     "character": "Morgan 'Gator' Bodine",
+     "popularity": 4.7
+    },
+    {
+     "name": "Izabela Vidovic",
+     "character": "Maddy Broker",
+     "popularity": 2
+    },
+    {
+     "name": "Kate Bosworth",
+     "character": "Cassie Bodine Klum",
+     "popularity": 2.6
+    },
+    {
+     "name": "Marcus Hester",
+     "character": "Jimmy Klum",
+     "popularity": 0.7
+    },
+    {
+     "name": "Clancy Brown",
+     "character": "Sheriff Keith Rodriguez",
+     "popularity": 5
+    },
+    {
+     "name": "Winona Ryder",
+     "character": "Sheryl Marie Mott",
+     "popularity": 4.4
+    },
+    {
+     "name": "Omar Benson Miller",
+     "character": "Teedo",
+     "popularity": 1.9
+    },
+    {
+     "name": "Rachelle Lefevre",
+     "character": "Susan Hetch",
+     "popularity": 3.4
+    },
+    {
+     "name": "Frank Grillo",
+     "character": "Cyrus Hanks",
+     "popularity": 6.9
+    },
+    {
+     "name": "Chuck Zito",
+     "character": "'Danny T' Turrie",
+     "popularity": 0.8
+    },
+    {
+     "name": "Pruitt Taylor Vince",
+     "character": "Werks",
+     "popularity": 2.5
+    },
+    {
+     "name": "Linds Edwards",
+     "character": "Jojo Turrie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Austin Craig",
+     "character": "Teddy Klum",
+     "popularity": 0.3
+    },
+    {
+     "name": "Owen Harn",
+     "character": "Clay",
+     "popularity": 0.6
+    },
+    {
+     "name": "Stuart Greer",
+     "character": "Lewis",
+     "popularity": 0.5
+    },
+    {
+     "name": "Christa Campbell",
+     "character": "Lydia",
+     "popularity": 1.2
+    },
+    {
+     "name": "Amin Joseph",
+     "character": "Lead DEA Agent",
+     "popularity": 1.4
+    },
+    {
+     "name": "Lance E. Nichols",
+     "character": "Senior DEA Agent",
+     "popularity": 1
+    },
+    {
+     "name": "Michael Traynor",
+     "character": "Junior DEA Agent",
+     "popularity": 0.7
+    },
+    {
+     "name": "Joe Chrest",
+     "character": "DEA Agent #1",
+     "popularity": 1.4
+    },
+    {
+     "name": "Billy Slaughter",
+     "character": "DEA Agent #2",
+     "popularity": 0.9
+    },
+    {
+     "name": "Christopher Alan Weaver",
+     "character": "Terry",
+     "popularity": 0.1
+    },
+    {
+     "name": "Craig Stark",
+     "character": "Cook",
+     "popularity": 0.6
+    },
+    {
+     "name": "Ritchie Montgomery",
+     "character": "Mechanic",
+     "popularity": 0.9
+    },
+    {
+     "name": "Karen Kaia Livers",
+     "character": "Waitress",
+     "popularity": 0.6
+    },
+    {
+     "name": "Raeden Greer",
+     "character": "Young Girl",
+     "popularity": 0.4
+    },
+    {
+     "name": "Amber Dawn Landrum",
+     "character": "Young Girl #2",
+     "popularity": 0.3
+    },
+    {
+     "name": "Eddie Matthews",
+     "character": "Gator's Goon",
+     "popularity": 0.4
+    },
+    {
+     "name": "Greg Sproles",
+     "character": "Hitman #1",
+     "popularity": 0.6
+    },
+    {
+     "name": "Oren Hawxhurst",
+     "character": "Hitman #2",
+     "popularity": 0.5
+    },
+    {
+     "name": "Willie Weber",
+     "character": "Hitman #3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael Papajohn",
+     "character": "Hitman #4",
+     "popularity": 1
+    },
+    {
+     "name": "Ronn Surels",
+     "character": "Hitman #5",
+     "popularity": 0.5
+    },
+    {
+     "name": "Carlos Navarro",
+     "character": "Trooper",
+     "popularity": 0.3
+    },
+    {
+     "name": "Marjorie Parker",
+     "character": "Bridge Operator",
+     "popularity": 0.2
+    },
+    {
+     "name": "Nicole Andrews",
+     "character": "Ms. Etherby",
+     "popularity": 0.8
+    },
+    {
+     "name": "Kenny Cook",
+     "character": "Mechanic #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Joshua Brady",
+     "character": "Tweaker",
+     "popularity": 0.2
+    },
+    {
+     "name": "Robert Fortner",
+     "character": "Bouncer",
+     "popularity": 0.1
+    }
+   ]
+  }
+ ]
+}
