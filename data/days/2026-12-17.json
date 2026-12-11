@@ -1,0 +1,635 @@
+{
+ "date": "2026-12-17",
+ "movies": [
+  {
+   "tmdb_id": 7445,
+   "imdb_id": "tt0765010",
+   "title": "Brothers",
+   "year": 2009,
+   "imdb": 7.1,
+   "poster": "https://image.tmdb.org/t/p/w342/skHqceAFYee0JZuYd9MVk2IQggi.jpg",
+   "cast": [
+    {
+     "name": "Tobey Maguire",
+     "character": "Capt. Sam Cahill",
+     "popularity": 4.9
+    },
+    {
+     "name": "Jake Gyllenhaal",
+     "character": "Tommy Cahill",
+     "popularity": 8.6
+    },
+    {
+     "name": "Natalie Portman",
+     "character": "Grace Cahill",
+     "popularity": 8.6
+    },
+    {
+     "name": "Sam Shepard",
+     "character": "Hank Cahill",
+     "popularity": 2.4
+    },
+    {
+     "name": "Mare Winningham",
+     "character": "Elsie Cahill",
+     "popularity": 1.9
+    },
+    {
+     "name": "Bailee Madison",
+     "character": "Isabelle Cahill",
+     "popularity": 3.3
+    },
+    {
+     "name": "Taylor Geare",
+     "character": "Maggie Cahill",
+     "popularity": 1
+    },
+    {
+     "name": "Patrick John Flueger",
+     "character": "Private Joe Willis",
+     "popularity": 2.7
+    },
+    {
+     "name": "Clifton Collins Jr.",
+     "character": "Major Cavazos",
+     "popularity": 2.2
+    },
+    {
+     "name": "Carey Mulligan",
+     "character": "Cassie Willis",
+     "popularity": 4.4
+    },
+    {
+     "name": "Omid Abtahi",
+     "character": "Yusuf",
+     "popularity": 1.8
+    },
+    {
+     "name": "Navid Negahban",
+     "character": "Murad",
+     "popularity": 1.7
+    },
+    {
+     "name": "Ethan Suplee",
+     "character": "Sweeney",
+     "popularity": 1.5
+    },
+    {
+     "name": "Arron Shiver",
+     "character": "A.J.",
+     "popularity": 0.5
+    },
+    {
+     "name": "Ray Prewitt",
+     "character": "Owen",
+     "popularity": 0.3
+    },
+    {
+     "name": "Rebekah Wiggins",
+     "character": "Marine Wife #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "Carrie Fleming",
+     "character": "Marine Wife #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jenny Wade",
+     "character": "Tina",
+     "popularity": 0.9
+    },
+    {
+     "name": "Sheila Ivy Traister",
+     "character": "Pilot",
+     "popularity": 0.6
+    },
+    {
+     "name": "Chad Brummett",
+     "character": "Co-Pilot",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jason E. Hill",
+     "character": "Lt. Sanderson",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kevin Wiggins",
+     "character": "Navy Chaplain",
+     "popularity": 0.7
+    },
+    {
+     "name": "Yousuf Azami",
+     "character": "Taliban Leader",
+     "popularity": 0.6
+    },
+    {
+     "name": "James D. Dever",
+     "character": "Sgt. Major Dever",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kevin Adkins",
+     "character": "Flag Detail Commander",
+     "popularity": 0
+    },
+    {
+     "name": "Johnnie Hector",
+     "character": "Cop #1",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jeremiah Bitsui",
+     "character": "Cop #2",
+     "popularity": 1
+    },
+    {
+     "name": "Bill Allen",
+     "character": "Cop #3",
+     "popularity": 0.6
+    },
+    {
+     "name": "Benjamin D. Baldwin",
+     "character": "Cop #4",
+     "popularity": 0
+    },
+    {
+     "name": "Richard Wade",
+     "character": "Crew Chief",
+     "popularity": 0.1
+    },
+    {
+     "name": "Luce Rains",
+     "character": "The Nose",
+     "popularity": 1.1
+    },
+    {
+     "name": "Enayat Delawary",
+     "character": "Ahmed",
+     "popularity": 0.2
+    },
+    {
+     "name": "Rick La Monda",
+     "character": "Elvis",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paul Ramos",
+     "character": "Sentry",
+     "popularity": 0.1
+    },
+    {
+     "name": "Shawn Bryant",
+     "character": "Marine Cadence",
+     "popularity": 0.1
+    },
+    {
+     "name": "Oscar Mejia",
+     "character": "Uniform In Helicopter",
+     "popularity": 0.1
+    },
+    {
+     "name": "David Bachelor",
+     "character": "U.S. Navy Chaplain",
+     "popularity": 0.1
+    },
+    {
+     "name": "Zachary Grand",
+     "character": "Afghanistan Boy",
+     "popularity": 0
+    },
+    {
+     "name": "Michael-David Aragon",
+     "character": "Terrorist",
+     "popularity": 0.2
+    },
+    {
+     "name": "Iris Dunbar",
+     "character": "Burka Woman",
+     "popularity": 0.2
+    },
+    {
+     "name": "J.D. Marmion",
+     "character": "Marine Hostage",
+     "popularity": 0.2
+    },
+    {
+     "name": "Robert Mitchell",
+     "character": "Marine Rescuer #1",
+     "popularity": 0
+    },
+    {
+     "name": "Collin D. Barry",
+     "character": "Marine Rescuer #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Janet Sanford",
+     "character": "Mourner at Church #1",
+     "popularity": 0
+    },
+    {
+     "name": "Casey Sanford",
+     "character": "Mourner at Church #2",
+     "popularity": 0
+    },
+    {
+     "name": "Gary Moore",
+     "character": "Marine Mourner #1",
+     "popularity": 0
+    },
+    {
+     "name": "Eric Steinig",
+     "character": "Marine Mourner #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Colleen Frye",
+     "character": "Woman in Church",
+     "popularity": 0
+    },
+    {
+     "name": "James Duffy",
+     "character": "Man in Church",
+     "popularity": 0.1
+    },
+    {
+     "name": "David Manzanares",
+     "character": "Bartender 'Dave'",
+     "popularity": 0.4
+    },
+    {
+     "name": "Michael Castellano",
+     "character": "Afghan Fighter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Carol A. Salazar",
+     "character": "Woman on Bridge",
+     "popularity": 0
+    },
+    {
+     "name": "Wendell Sweet",
+     "character": "Orderly",
+     "popularity": 0.1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 1669,
+   "imdb_id": "tt0099810",
+   "title": "The Hunt for Red October",
+   "year": 1990,
+   "imdb": 7.5,
+   "poster": "https://image.tmdb.org/t/p/w342/yVl7zidse4KiWtGMqHFtZCx4X3N.jpg",
+   "cast": [
+    {
+     "name": "Alec Baldwin",
+     "character": "Dr. Jack Ryan",
+     "popularity": 4.2
+    },
+    {
+     "name": "Sean Connery",
+     "character": "Capt. 1st Marko Ramius",
+     "popularity": 3.6
+    },
+    {
+     "name": "Scott Glenn",
+     "character": "CDR Bart Mancuso",
+     "popularity": 5.4
+    },
+    {
+     "name": "Sam Neill",
+     "character": "Capt. 2nd Vasily Borodin",
+     "popularity": 5.8
+    },
+    {
+     "name": "James Earl Jones",
+     "character": "Vice ADM James Greer",
+     "popularity": 2.4
+    },
+    {
+     "name": "Joss Ackland",
+     "character": "Ambassador Andrei Lysenko",
+     "popularity": 1.6
+    },
+    {
+     "name": "Richard Jordan",
+     "character": "Dr. Jeffrey Pelt, National Security Advisor",
+     "popularity": 1.3
+    },
+    {
+     "name": "Peter Firth",
+     "character": "Capt. 2nd Ivan Putin",
+     "popularity": 1.6
+    },
+    {
+     "name": "Tim Curry",
+     "character": "Dr. Yevgeni Petrov",
+     "popularity": 4.1
+    },
+    {
+     "name": "Courtney B. Vance",
+     "character": "Petty Officer Ronald 'Jonesy' Jones",
+     "popularity": 1.9
+    },
+    {
+     "name": "Stellan Skarsgård",
+     "character": "Capt. 2nd Viktor Tupolev",
+     "popularity": 5
+    },
+    {
+     "name": "Jeffrey Jones",
+     "character": "Skip Tyler",
+     "popularity": 1.9
+    },
+    {
+     "name": "Fred Thompson",
+     "character": "Rear ADM Joshua Painter",
+     "popularity": 1.3
+    },
+    {
+     "name": "Timothy Carhart",
+     "character": "Bill Steiner",
+     "popularity": 1.3
+    },
+    {
+     "name": "Larry Ferguson",
+     "character": "Chief of the Boat",
+     "popularity": 1
+    },
+    {
+     "name": "Daniel Davis",
+     "character": "CPT Charlie Davenport",
+     "popularity": 1.7
+    },
+    {
+     "name": "Tomas Arana",
+     "character": "Igor Loginov",
+     "popularity": 1.1
+    },
+    {
+     "name": "Anatoli Davydov",
+     "character": "Officer #1",
+     "popularity": 0.7
+    },
+    {
+     "name": "Rick Ducommun",
+     "character": "Navigator C-2A",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ronald Guttman",
+     "character": "Lt. Alexander Melekhin",
+     "popularity": 0.9
+    },
+    {
+     "name": "Krzysztof Janczar",
+     "character": "Andrei Bonovia",
+     "popularity": 0.5
+    },
+    {
+     "name": "Anthony Peck",
+     "character": "Lt. CDR Philip Thompson",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ned Vaughn",
+     "character": "Seaman Beaumont",
+     "popularity": 0.9
+    },
+    {
+     "name": "Mark Draxton",
+     "character": "Seaman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Tom Fisher",
+     "character": "Seaman",
+     "popularity": 0.8
+    },
+    {
+     "name": "Pete Antico",
+     "character": "Seaman",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michael George Benko",
+     "character": "Ivan",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ivan G'Vera",
+     "character": "Officer #2",
+     "popularity": 0.5
+    },
+    {
+     "name": "Artur Cybulski",
+     "character": "Diving Officer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Sven-Ole Thorsen",
+     "character": "Russian COB",
+     "popularity": 0.9
+    },
+    {
+     "name": "Michael Welden",
+     "character": "Gregoriy Kamarov",
+     "popularity": 0.5
+    },
+    {
+     "name": "Boris Lee Krutonog",
+     "character": "Viktor Slavin",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kenton Kovell",
+     "character": "Seaman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Radu Gavor",
+     "character": "Seaman",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ivan Ivanov",
+     "character": "Seaman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Ping Wu",
+     "character": "Seaman",
+     "popularity": 0.9
+    },
+    {
+     "name": "Herman Sinitzyn",
+     "character": "Seaman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Vlado Benden",
+     "character": "Seaman",
+     "popularity": 0.2
+    },
+    {
+     "name": "George Saunders",
+     "character": "Seaman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Don Oscar Smith",
+     "character": "Helicopter Pilot",
+     "popularity": 0.3
+    },
+    {
+     "name": "George H. Billy",
+     "character": "DSRV Officer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Reed Popovich",
+     "character": "Lt. Jim Curry",
+     "popularity": 0.2
+    },
+    {
+     "name": "Andrew Divoff",
+     "character": "Officer Andrei Amalric",
+     "popularity": 1.8
+    },
+    {
+     "name": "Peter Zinner",
+     "character": "ADM Yuri Padorin, Chief Political Officer, Soviet Navy",
+     "popularity": 0.8
+    },
+    {
+     "name": "Tony Veneto",
+     "character": "Padorin's Orderly",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ben Hartigan",
+     "character": "Admiral",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ray Reinhardt",
+     "character": "Judge Moore",
+     "popularity": 0.7
+    },
+    {
+     "name": "F.J. O'Neil",
+     "character": "General",
+     "popularity": 0.6
+    },
+    {
+     "name": "Robert Buckingham",
+     "character": "Admiral #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "A.C. Lyles",
+     "character": "Advisor #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "John McTiernan Sr.",
+     "character": "Advisor #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "David Sederholm",
+     "character": "Sunglasses",
+     "popularity": 0.8
+    },
+    {
+     "name": "John Shepherd",
+     "character": "Russian Foxtrot Pilot",
+     "popularity": 0.8
+    },
+    {
+     "name": "William Bell Sullivan",
+     "character": "Lt. CDR Mike Hewitt",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gates McFadden",
+     "character": "Caroline Ryan",
+     "popularity": 1.7
+    },
+    {
+     "name": "Louise Borras",
+     "character": "Sally Ryan",
+     "popularity": 0.4
+    },
+    {
+     "name": "Denise E. James",
+     "character": "Stewardess",
+     "popularity": 0.2
+    },
+    {
+     "name": "Peter Jason",
+     "character": "Commander, USS Reuben James",
+     "popularity": 1.3
+    },
+    {
+     "name": "Shane Black",
+     "character": "Crewman, USS Reuben James",
+     "popularity": 1.8
+    },
+    {
+     "name": "Mark Rodney",
+     "character": "Assistant Joint Chief of Staff",
+     "popularity": 0.1
+    }
+   ]
+  },
+  {
+   "tmdb_id": 447332,
+   "imdb_id": "tt6644200",
+   "title": "A Quiet Place",
+   "year": 2018,
+   "imdb": 7.5,
+   "poster": "https://image.tmdb.org/t/p/w342/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+   "cast": [
+    {
+     "name": "Emily Blunt",
+     "character": "Evelyn Abbott",
+     "popularity": 7.6
+    },
+    {
+     "name": "John Krasinski",
+     "character": "Lee Abbott",
+     "popularity": 4.8
+    },
+    {
+     "name": "Millicent Simmonds",
+     "character": "Regan Abbott",
+     "popularity": 1.6
+    },
+    {
+     "name": "Noah Jupe",
+     "character": "Marcus Abbott",
+     "popularity": 3.6
+    },
+    {
+     "name": "Cade Woodward",
+     "character": "Beau Abbott",
+     "popularity": 0.8
+    },
+    {
+     "name": "Leon Russom",
+     "character": "Man in the Woods",
+     "popularity": 1.3
+    },
+    {
+     "name": "Rhoda Pell",
+     "character": "Old Man's Dead Wife",
+     "popularity": 0.5
+    }
+   ]
+  }
+ ]
+}
