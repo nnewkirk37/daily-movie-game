@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-19",
+ "movies": [
+  {
+   "tmdb_id": 840,
+   "imdb_id": "tt0075860",
+   "title": "Close Encounters of the Third Kind",
+   "year": 1977,
+   "imdb": 7.6,
+   "poster": "https://image.tmdb.org/t/p/w342/dTWvLWur0XM7YezSTSoZxZ7gDfM.jpg",
+   "cast": [
+    {
+     "name": "Richard Dreyfuss",
+     "character": "Roy Neary",
+     "popularity": 2.6
+    },
+    {
+     "name": "François Truffaut",
+     "character": "Claude Lacombe",
+     "popularity": 1.2
+    },
+    {
+     "name": "Teri Garr",
+     "character": "Ronnie Neary",
+     "popularity": 2
+    },
+    {
+     "name": "Melinda Dillon",
+     "character": "Jillian Guiler",
+     "popularity": 2.1
+    },
+    {
+     "name": "Bob Balaban",
+     "character": "David Laughlin",
+     "popularity": 2.1
+    },
+    {
+     "name": "J. Patrick McNamara",
+     "character": "Project Leader",
+     "popularity": 0.7
+    },
+    {
+     "name": "Warren J. Kemmerling",
+     "character": "Wild Bill",
+     "popularity": 1
+    },
+    {
+     "name": "Roberts Blossom",
+     "character": "Farmer",
+     "popularity": 2.6
+    },
+    {
+     "name": "Phil Dodds",
+     "character": "ARP Musician",
+     "popularity": 0.3
+    },
+    {
+     "name": "Cary Guffey",
+     "character": "Barry Guiler",
+     "popularity": 6.3
+    },
+    {
+     "name": "Shawn Bishop",
+     "character": "Brad Neary",
+     "popularity": 0.1
+    },
+    {
+     "name": "Adrienne Campbell",
+     "character": "Sylvia Neary",
+     "popularity": 0.1
+    },
+    {
+     "name": "Justin Dreyfuss",
+     "character": "Toby Neary",
+     "popularity": 0.3
+    },
+    {
+     "name": "Lance Henriksen",
+     "character": "Robert",
+     "popularity": 2.6
+    },
+    {
+     "name": "Merrill Connally",
+     "character": "Team Leader",
+     "popularity": 0.3
+    },
+    {
+     "name": "Amy Douglass",
+     "character": "Implantee",
+     "popularity": 0.6
+    },
+    {
+     "name": "Gene Dynarski",
+     "character": "Ike",
+     "popularity": 0.8
+    },
+    {
+     "name": "Carl Weathers",
+     "character": "Military Policeman",
+     "popularity": 2.4
+    },
+    {
+     "name": "Norman Bartold",
+     "character": "Norman Bartold",
+     "popularity": 0.5
+    },
+    {
+     "name": "F.J. O'Neil",
+     "character": "ARP Project Member",
+     "popularity": 0.4
+    },
+    {
+     "name": "Hal Barwood",
+     "character": "Returnee #2 Flt. 19",
+     "popularity": 0.8
+    },
+    {
+     "name": "Matthew Robbins",
+     "character": "Returnee #3 Flt. 19",
+     "popularity": 0.8
+    },
+    {
+     "name": "Gene Rader",
+     "character": "Hawker",
+     "popularity": 0.2
+    },
+    {
+     "name": "Daniel Nunez",
+     "character": "Federale",
+     "popularity": 0.3
+    },
+    {
+     "name": "Chuy Franco",
+     "character": "Federale",
+     "popularity": 0.2
+    },
+    {
+     "name": "Luis Contreras",
+     "character": "Federale",
+     "popularity": 0.6
+    },
+    {
+     "name": "Galen Thompson",
+     "character": "Special Forces",
+     "popularity": 0.5
+    },
+    {
+     "name": "John Dennis Johnston",
+     "character": "Special Forces",
+     "popularity": 0.9
+    },
+    {
+     "name": "Robert Broyles",
+     "character": "Dirty Tricks #3",
+     "popularity": 0.3
+    },
+    {
+     "name": "George DiCenzo",
+     "character": "Major Benchley",
+     "popularity": 1.1
+    },
+    {
+     "name": "Alexander Lockwood",
+     "character": "Implantee",
+     "popularity": 0.5
+    },
+    {
+     "name": "Josef Sommer",
+     "character": "Larry Butler",
+     "popularity": 2.5
+    },
+    {
+     "name": "Bill Thurman",
+     "character": "Air Traffic",
+     "popularity": 0.6
+    },
+    {
+     "name": "James Keane",
+     "character": "Radio Telescope Team",
+     "popularity": 0.7
+    },
+    {
+     "name": "Philip Dodds",
+     "character": "Jean Claude",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mary Gafrey",
+     "character": "Mrs. Harris",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael J. Dyer",
+     "character": "Himself",
+     "popularity": 0.1
+    },
+    {
+     "name": "Roger Ernest",
+     "character": "Highway Patrolman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Randy Herman",
+     "character": "Returnee #1 Flt. 19",
+     "popularity": 0.2
+    },
+    {
+     "name": "David Anderson",
+     "character": "Air Traffic Controller",
+     "popularity": 0.5
+    },
+    {
+     "name": "Richard L. Hawkins",
+     "character": "Air Traffic Controller",
+     "popularity": 0.4
+    },
+    {
+     "name": "Craig Shreeve",
+     "character": "Air Traffic",
+     "popularity": 0.3
+    },
+    {
+     "name": "Roy E. Richards",
+     "character": "Air East Pilot",
+     "popularity": 0.1
+    },
+    {
+     "name": "Eumenio Blanco",
+     "character": "Federale",
+     "popularity": 0.7
+    },
+    {
+     "name": "Dennis McMullen",
+     "character": "Radio Telescope Team",
+     "popularity": 0.3
+    },
+    {
+     "name": "Cy Young",
+     "character": "Radio Telescope Team",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tom Howard",
+     "character": "Radio Telescope Team",
+     "popularity": 0.4
+    },
+    {
+     "name": "Richard Stuart",
+     "character": "Truck Dispatcher",
+     "popularity": 0.2
+    },
+    {
+     "name": "Bob Westmoreland",
+     "character": "Load Dispatcher",
+     "popularity": 0.3
+    },
+    {
+     "name": "Matt Emery",
+     "character": "Support Leader",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Ewing",
+     "character": "Dirty Tricks #1",
+     "popularity": 0
+    },
+    {
+     "name": "Kirk Raymond",
+     "character": "Dirty Tricks #4",
+     "popularity": 0.1
+    },
+    {
+     "name": "Keith Atkinson",
+     "character": "Dirty Tricks #2",
+     "popularity": 0.3
+    },
+    {
+     "name": "Monty Jordan",
+     "character": "Special Forces Commander / Helicopter Pilot",
+     "popularity": 0.6
+    },
+    {
+     "name": "Basil Hoffman",
+     "character": "Longly",
+     "popularity": 0.6
+    },
+    {
+     "name": "Stephen Powers",
+     "character": "UN Observer",
+     "popularity": 0.2
+    },
+    {
+     "name": "J. Allen Hynek",
+     "character": "Man Smoking Pipe at Landing Site",
+     "popularity": 0.3
+    },
+    {
+     "name": "Howard K. Smith",
+     "character": "Howard K. Smith",
+     "popularity": 0.5
+    }
+   ]
+  },
+  {
+   "tmdb_id": 75612,
+   "imdb_id": "tt1483013",
+   "title": "Oblivion",
+   "year": 2013,
+   "imdb": 7,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "cast": [
+    {
+     "name": "Tom Cruise",
+     "character": "Jack",
+     "popularity": 11.8
+    },
+    {
+     "name": "Morgan Freeman",
+     "character": "Beech",
+     "popularity": 8.7
+    },
+    {
+     "name": "Olga Kurylenko",
+     "character": "Julia",
+     "popularity": 8.7
+    },
+    {
+     "name": "Andrea Riseborough",
+     "character": "Victoria",
+     "popularity": 3.5
+    },
+    {
+     "name": "Nikolaj Coster-Waldau",
+     "character": "Sykes",
+     "popularity": 4.9
+    },
+    {
+     "name": "Melissa Leo",
+     "character": "Sally",
+     "popularity": 3.2
+    },
+    {
+     "name": "Zoë Bell",
+     "character": "Kara",
+     "popularity": 1.4
+    },
+    {
+     "name": "Abigail Lowe",
+     "character": "Julia's Child",
+     "popularity": 0.6
+    },
+    {
+     "name": "Isabelle Lowe",
+     "character": "Julia's Child",
+     "popularity": 0.6
+    },
+    {
+     "name": "Booch O'Connell",
+     "character": "Tourist",
+     "popularity": 0.4
+    }
+   ]
+  },
+  {
+   "tmdb_id": 214756,
+   "imdb_id": "tt2637276",
+   "title": "Ted 2",
+   "year": 2015,
+   "imdb": 6.3,
+   "poster": "https://image.tmdb.org/t/p/w342/38C91I7Xft0gyY7BITm8i4yvuRb.jpg",
+   "cast": [
+    {
+     "name": "Mark Wahlberg",
+     "character": "John",
+     "popularity": 6.7
+    },
+    {
+     "name": "Seth MacFarlane",
+     "character": "Ted",
+     "popularity": 3.7
+    },
+    {
+     "name": "Amanda Seyfried",
+     "character": "Samantha",
+     "popularity": 8.8
+    },
+    {
+     "name": "Jessica Barth",
+     "character": "Tami-Lynn",
+     "popularity": 1.8
+    },
+    {
+     "name": "Giovanni Ribisi",
+     "character": "Donny",
+     "popularity": 3.2
+    },
+    {
+     "name": "Morgan Freeman",
+     "character": "Patrick Meighan",
+     "popularity": 8.7
+    },
+    {
+     "name": "Sam J. Jones",
+     "character": "Sam J. Jones",
+     "popularity": 1.7
+    },
+    {
+     "name": "Patrick Warburton",
+     "character": "Guy",
+     "popularity": 3.5
+    },
+    {
+     "name": "Michael Dorn",
+     "character": "Rick",
+     "popularity": 1.8
+    },
+    {
+     "name": "Bill Smitrovich",
+     "character": "Frank",
+     "popularity": 1.2
+    },
+    {
+     "name": "John Slattery",
+     "character": "Shep Wild",
+     "popularity": 3.2
+    },
+    {
+     "name": "Cocoa Brown",
+     "character": "Joy",
+     "popularity": 0.7
+    },
+    {
+     "name": "John Carroll Lynch",
+     "character": "Tom Jessup",
+     "popularity": 2.2
+    },
+    {
+     "name": "Ron Canada",
+     "character": "Judge",
+     "popularity": 1.3
+    },
+    {
+     "name": "Liam Neeson",
+     "character": "Customer",
+     "popularity": 8
+    },
+    {
+     "name": "Dennis Haysbert",
+     "character": "Fertility Doctor",
+     "popularity": 6.9
+    },
+    {
+     "name": "Patrick Stewart",
+     "character": "Narrator",
+     "popularity": 5.6
+    },
+    {
+     "name": "Tom Brady",
+     "character": "Tom Brady",
+     "popularity": 1.1
+    },
+    {
+     "name": "Jay Leno",
+     "character": "Jay Leno",
+     "popularity": 2
+    },
+    {
+     "name": "Jimmy Kimmel",
+     "character": "Jimmy Kimmel",
+     "popularity": 1.8
+    },
+    {
+     "name": "Kate McKinnon",
+     "character": "Kate McKinnon",
+     "popularity": 3.4
+    },
+    {
+     "name": "Bobby Moynihan",
+     "character": "Bobby Moynihan",
+     "popularity": 1.8
+    },
+    {
+     "name": "Taran Killam",
+     "character": "Taran Killam",
+     "popularity": 1.5
+    },
+    {
+     "name": "Sebastian Arcelus",
+     "character": "Dr. Ed Danzer",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jay Patterson",
+     "character": "Karl Jackson",
+     "popularity": 1
+    },
+    {
+     "name": "Steve Callaghan",
+     "character": "Comic",
+     "popularity": 0.9
+    },
+    {
+     "name": "Nana Visitor",
+     "character": "Adoption Agent",
+     "popularity": 2.3
+    },
+    {
+     "name": "Maggie Geha",
+     "character": "Female Nurse",
+     "popularity": 0.8
+    },
+    {
+     "name": "Jessica Szohr",
+     "character": "Allison",
+     "popularity": 1.8
+    },
+    {
+     "name": "Craig Ricci Shaynak",
+     "character": "Blind Guy",
+     "popularity": 0.3
+    },
+    {
+     "name": "Lexi Atkins",
+     "character": "Waitress",
+     "popularity": 1.2
+    },
+    {
+     "name": "Jack Knight",
+     "character": "Todd Kidder",
+     "popularity": 0.9
+    },
+    {
+     "name": "Lauren Sánchez Bezos",
+     "character": "Boston Newscaster",
+     "popularity": 1.2
+    },
+    {
+     "name": "William Xifaras",
+     "character": "Boston Neighbor",
+     "popularity": 0.5
+    },
+    {
+     "name": "Curtis Stigers",
+     "character": "Wedding Singer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Julius Sharpe",
+     "character": "NYC Doctor",
+     "popularity": 0.8
+    },
+    {
+     "name": "Liz Morgan",
+     "character": "NYC Nurse",
+     "popularity": 0
+    },
+    {
+     "name": "Alec Sulkin",
+     "character": "Obi-Wan",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ralph Garman",
+     "character": "Stormtrooper",
+     "popularity": 1.2
+    },
+    {
+     "name": "Michael Steven Costello",
+     "character": "Jury Foreman",
+     "popularity": 0.1
+    },
+    {
+     "name": "J. Mark Donaldson",
+     "character": "Juror",
+     "popularity": 0.4
+    },
+    {
+     "name": "Frank Lloyd",
+     "character": "Juror",
+     "popularity": 0.1
+    },
+    {
+     "name": "Bart A. Piscitello Jr.",
+     "character": "Bailiff",
+     "popularity": 0.1
+    },
+    {
+     "name": "Becki Dennis",
+     "character": "Receptionist",
+     "popularity": 0.5
+    },
+    {
+     "name": "Robert Holfelder",
+     "character": "Band Leader",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael Trisler",
+     "character": "Cyclist",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ryan Hanna",
+     "character": "Jogger",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kate Gustafson",
+     "character": "Hasbro CEO Assistant",
+     "popularity": 0
+    },
+    {
+     "name": "David Goldman",
+     "character": "Pundit",
+     "popularity": 0.5
+    },
+    {
+     "name": "Ted Jessup",
+     "character": "Pundit",
+     "popularity": 0.4
+    },
+    {
+     "name": "Ronobir Lahiri",
+     "character": "Pundit",
+     "popularity": 0.6
+    },
+    {
+     "name": "Barry Ratcliffe",
+     "character": "Pundit",
+     "popularity": 0.6
+    },
+    {
+     "name": "Chris Regan",
+     "character": "Pundit",
+     "popularity": 0.4
+    },
+    {
+     "name": "Nefetari Spencer",
+     "character": "Pundit",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jeffrey Stubblefield",
+     "character": "Pundit",
+     "popularity": 0.4
+    },
+    {
+     "name": "Wellesley Wild",
+     "character": "Pundit",
+     "popularity": 1
+    },
+    {
+     "name": "Lenny Clarke",
+     "character": "Cop",
+     "popularity": 0.8
+    },
+    {
+     "name": "Chris Neville",
+     "character": "Cop",
+     "popularity": 0.4
+    },
+    {
+     "name": "Rachael MacFarlane",
+     "character": "Meighan Assistant",
+     "popularity": 1.3
+    },
+    {
+     "name": "Christy Scott Cashman",
+     "character": "Reporter",
+     "popularity": 0.3
+    },
+    {
+     "name": "Joseph J. Micucci",
+     "character": "Nerd",
+     "popularity": 0.3
+    },
+    {
+     "name": "Josiah Blount",
+     "character": "Comic Con Fan",
+     "popularity": 0.3
+    },
+    {
+     "name": "Johnny Alves",
+     "character": "Security Guard",
+     "popularity": 0.3
+    },
+    {
+     "name": "Silvio Cuadra",
+     "character": "Security Guard",
+     "popularity": 0.3
+    },
+    {
+     "name": "Dustin Ybarra",
+     "character": "Borg",
+     "popularity": 0.8
+    },
+    {
+     "name": "Matthew J. Walters",
+     "character": "Hellboy",
+     "popularity": 0.1
+    },
+    {
+     "name": "Aaron Zell",
+     "character": "Vendor",
+     "popularity": 0
+    },
+    {
+     "name": "Scott Wahle",
+     "character": "Film Executive",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Viener",
+     "character": "Police Dispatcher",
+     "popularity": 1.7
+    },
+    {
+     "name": "Kate B. O'Brien",
+     "character": "Diner Waitress",
+     "popularity": 0.3
+    },
+    {
+     "name": "Billy Concha",
+     "character": "Bachelor Party Guest",
+     "popularity": 0.4
+    },
+    {
+     "name": "Andrew Torres",
+     "character": "Jump Rope Guy",
+     "popularity": 0.1
+    },
+    {
+     "name": "Luke Adams",
+     "character": "Wedding Announcer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tara Strong",
+     "character": "Ted Toy",
+     "popularity": 3.3
+    },
+    {
+     "name": "Tiffany",
+     "character": "Tiffany",
+     "popularity": 0.8
+    },
+    {
+     "name": "Brittany O'Connor",
+     "character": "Cake Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "Julie Schmid",
+     "character": "Piano / Ginger Girl",
+     "popularity": 0.4
+    },
+    {
+     "name": "Rose Wakesho",
+     "character": "Comic Con Attendee",
+     "popularity": 0.3
+    },
+    {
+     "name": "Katie McCabe",
+     "character": "Hot Comic Con Girl",
+     "popularity": 0.3
+    },
+    {
+     "name": "Stanis Krista Ames",
+     "character": "Courthouse Spectator",
+     "popularity": 0
+    },
+    {
+     "name": "Claudia Zielke",
+     "character": "Baroness Girl",
+     "popularity": 0.3
+    },
+    {
+     "name": "Alexandra Creteau",
+     "character": "Wedding Guest",
+     "popularity": 0.3
+    },
+    {
+     "name": "Vincent M. Biscione",
+     "character": "Ted's Court Gallery",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kt Baldassaro",
+     "character": "Wedding Guest",
+     "popularity": 0.4
+    },
+    {
+     "name": "Laura-Elise Barrett",
+     "character": "Booth Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Anissa Borrego",
+     "character": "Flash Girl",
+     "popularity": 0.6
+    },
+    {
+     "name": "Roseny Carrero",
+     "character": "My Little Pony Booth Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Franchi",
+     "character": "Bar Patron",
+     "popularity": 0.6
+    },
+    {
+     "name": "Chia Chen",
+     "character": "Comic Con Attendee",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lexie Contursi",
+     "character": "Piano / Ginger Girl",
+     "popularity": 0.7
+    },
+    {
+     "name": "Chassidy Cox",
+     "character": "Comic Con Attendee",
+     "popularity": 0.2
+    },
+    {
+     "name": "Nea Dune",
+     "character": "Comic Con Attendee",
+     "popularity": 0.4
+    },
+    {
+     "name": "Diana Emuge",
+     "character": "Comic Con Attendee",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michelle Fonseca",
+     "character": "Courtroom Observer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Enku Gubaie",
+     "character": "Wedding Guest",
+     "popularity": 0.3
+    },
+    {
+     "name": "London Hall",
+     "character": "Reporter",
+     "popularity": 0.4
+    },
+    {
+     "name": "Isabel Wagner",
+     "character": "Comic Con Attendee",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sandra Yap",
+     "character": "Comic Con Attendee",
+     "popularity": 0.2
+    },
+    {
+     "name": "Isabella Sanchez",
+     "character": "Comic Con Booth Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "Sagan Rose",
+     "character": "Ginger Girl",
+     "popularity": 0.1
+    }
+   ]
+  }
+ ]
+}
