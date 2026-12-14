@@ -1,0 +1,635 @@
+{
+ "date": "2026-12-20",
+ "movies": [
+  {
+   "tmdb_id": 335984,
+   "imdb_id": "tt1856101",
+   "title": "Blade Runner 2049",
+   "year": 2017,
+   "imdb": 8,
+   "poster": "https://image.tmdb.org/t/p/w342/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+   "cast": [
+    {
+     "name": "Ryan Gosling",
+     "character": "'K'",
+     "popularity": 8.9
+    },
+    {
+     "name": "Harrison Ford",
+     "character": "Rick Deckard",
+     "popularity": 6.5
+    },
+    {
+     "name": "Ana de Armas",
+     "character": "Joi",
+     "popularity": 8.1
+    },
+    {
+     "name": "Dave Bautista",
+     "character": "Sapper Morton",
+     "popularity": 5.6
+    },
+    {
+     "name": "Robin Wright",
+     "character": "Lieutenant Joshi",
+     "popularity": 3.2
+    },
+    {
+     "name": "Sylvia Hoeks",
+     "character": "Luv",
+     "popularity": 3.5
+    },
+    {
+     "name": "Mackenzie Davis",
+     "character": "Mariette",
+     "popularity": 3.7
+    },
+    {
+     "name": "Jared Leto",
+     "character": "Niander Wallace",
+     "popularity": 3.7
+    },
+    {
+     "name": "Carla Juri",
+     "character": "Dr. Ana Stelline",
+     "popularity": 1.3
+    },
+    {
+     "name": "Hiam Abbass",
+     "character": "Freysa",
+     "popularity": 1.5
+    },
+    {
+     "name": "Lennie James",
+     "character": "Mister Cotton",
+     "popularity": 2.5
+    },
+    {
+     "name": "David Dastmalchian",
+     "character": "Coco",
+     "popularity": 3.5
+    },
+    {
+     "name": "Sean Young",
+     "character": "Rachael",
+     "popularity": 3.5
+    },
+    {
+     "name": "Edward James Olmos",
+     "character": "Gaff",
+     "popularity": 2.4
+    },
+    {
+     "name": "Barkhad Abdi",
+     "character": "Doc Badger",
+     "popularity": 1.4
+    },
+    {
+     "name": "Wood Harris",
+     "character": "Nandez",
+     "popularity": 1.8
+    },
+    {
+     "name": "Tómas Lemarquis",
+     "character": "File Clerk",
+     "popularity": 1
+    },
+    {
+     "name": "Sallie Harmsen",
+     "character": "Replicant",
+     "popularity": 1.4
+    },
+    {
+     "name": "Loren Peta",
+     "character": "Rachael Double",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mark Arnold",
+     "character": "Interviewer",
+     "popularity": 1.1
+    },
+    {
+     "name": "Krista Kosonen",
+     "character": "Doxie #2",
+     "popularity": 1.8
+    },
+    {
+     "name": "Elarica Johnson",
+     "character": "Doxie #3",
+     "popularity": 2.3
+    },
+    {
+     "name": "David Benson",
+     "character": "Liberace Look-A-Like",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kingston Taylor",
+     "character": "Boy with One Ear",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ben Thompson",
+     "character": "Elvis Look-A-Like",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ellie Wright",
+     "character": "Little Ellie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Suzie Kennedy",
+     "character": "Marilyn Look-A-Like",
+     "popularity": 0.5
+    },
+    {
+     "name": "Stephen Triffitt",
+     "character": "Sinatra Look-A-Like",
+     "popularity": 0.1
+    },
+    {
+     "name": "Vilma Szécsi",
+     "character": "Angry Old Lady",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kincsö Sánta",
+     "character": "Birthday Girl",
+     "popularity": 0.1
+    },
+    {
+     "name": "André Lukács Molnár",
+     "character": "Memory Child",
+     "popularity": 0.2
+    },
+    {
+     "name": "István Göz",
+     "character": "Scavenger #1",
+     "popularity": 0.4
+    },
+    {
+     "name": "Pál Nyári",
+     "character": "Scavenger #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Joshua Tersoo Allagh",
+     "character": "Scavenger #3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Zoltán Béres",
+     "character": "Scavenger #4",
+     "popularity": 0.1
+    },
+    {
+     "name": "Konstantin Pál",
+     "character": "Scavenger #5",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ferenc Györgyi",
+     "character": "Scavenger #6",
+     "popularity": 0
+    },
+    {
+     "name": "Samuel Brown",
+     "character": "Orphanage Boy",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mary Lukasiewicz",
+     "character": "Hologram Joi",
+     "popularity": 0.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 244786,
+   "imdb_id": "tt2582802",
+   "title": "Whiplash",
+   "year": 2014,
+   "imdb": 8.5,
+   "poster": "https://image.tmdb.org/t/p/w342/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+   "cast": [
+    {
+     "name": "Miles Teller",
+     "character": "Andrew",
+     "popularity": 4.1
+    },
+    {
+     "name": "J.K. Simmons",
+     "character": "Fletcher",
+     "popularity": 8.2
+    },
+    {
+     "name": "Paul Reiser",
+     "character": "Jim",
+     "popularity": 2.1
+    },
+    {
+     "name": "Melissa Benoist",
+     "character": "Nicole",
+     "popularity": 4
+    },
+    {
+     "name": "Austin Stowell",
+     "character": "Ryan",
+     "popularity": 2
+    },
+    {
+     "name": "Nate Lang",
+     "character": "Carl",
+     "popularity": 0.8
+    },
+    {
+     "name": "Chris Mulkey",
+     "character": "Uncle Frank",
+     "popularity": 2
+    },
+    {
+     "name": "Damon Gupton",
+     "character": "Mr. Kramer",
+     "popularity": 1.1
+    },
+    {
+     "name": "Suanne Spoke",
+     "character": "Aunt Emma",
+     "popularity": 0.6
+    },
+    {
+     "name": "Max Kasch",
+     "character": "Dorm Neighbor",
+     "popularity": 0.6
+    },
+    {
+     "name": "Charlie Ian",
+     "character": "Dustin",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jayson Blair",
+     "character": "Travis",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kofi Siriboe",
+     "character": "Bassist",
+     "popularity": 1.2
+    },
+    {
+     "name": "Kavita Patil",
+     "character": "Assistant - Sophie",
+     "popularity": 1
+    },
+    {
+     "name": "C.J. Vana",
+     "character": "Metz",
+     "popularity": 0.4
+    },
+    {
+     "name": "Tarik Lowe",
+     "character": "Pianist",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tyler Kimball",
+     "character": "Saxophonist #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Rogelio Douglas Jr.",
+     "character": "Trumpeter #1",
+     "popularity": 0.3
+    },
+    {
+     "name": "Adrian Burks",
+     "character": "Trumpeter #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Calvin C. Winbush",
+     "character": "Saxophonist",
+     "popularity": 0.3
+    },
+    {
+     "name": "Joseph Bruno",
+     "character": "Technician - Mike",
+     "popularity": 0.2
+    },
+    {
+     "name": "Michael D. Cohen",
+     "character": "Stage Hand",
+     "popularity": 1.7
+    },
+    {
+     "name": "Jocelyn Ayanna",
+     "character": "Passerby",
+     "popularity": 0.6
+    },
+    {
+     "name": "Keenan Henson",
+     "character": "Truck Driver",
+     "popularity": 0.6
+    },
+    {
+     "name": "Janet Hoskins",
+     "character": "Passerby",
+     "popularity": 0.4
+    },
+    {
+     "name": "April Grace",
+     "character": "Rachel Bornholdt",
+     "popularity": 1.1
+    },
+    {
+     "name": "Clifton 'Fou Fou' Eddie",
+     "character": "Drummer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Marcus Henderson",
+     "character": "Bassist",
+     "popularity": 1.2
+    },
+    {
+     "name": "Tony Baker",
+     "character": "Stage Hand",
+     "popularity": 0.7
+    },
+    {
+     "name": "Henry G. Sanders",
+     "character": "Red Henderson",
+     "popularity": 1.2
+    },
+    {
+     "name": "Sam Campisi",
+     "character": "Andrew",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jimmie Kirkpatrick",
+     "character": "Nassau Trumpeter #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Keenan Allen",
+     "character": "Studio Core Member #1",
+     "popularity": 0.2
+    },
+    {
+     "name": "Ayinde Vaughan",
+     "character": "Studio Core Member #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Shai Golan",
+     "character": "Studio Core Member #3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Yancey Wells",
+     "character": "Studio Core Member #4",
+     "popularity": 0.3
+    },
+    {
+     "name": "Candace Roberge",
+     "character": "Student #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Krista Kilber",
+     "character": "Student #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Joseph Oliveira",
+     "character": "Bartender",
+     "popularity": 0.5
+    }
+   ]
+  },
+  {
+   "tmdb_id": 585083,
+   "imdb_id": "tt9848626",
+   "title": "Hotel Transylvania: Transformania",
+   "year": 2022,
+   "imdb": 6,
+   "poster": "https://image.tmdb.org/t/p/w342/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
+   "cast": [
+    {
+     "name": "Andy Samberg",
+     "character": "Johnny",
+     "popularity": 5.7
+    },
+    {
+     "name": "Selena Gomez",
+     "character": "Mavis",
+     "popularity": 5.3
+    },
+    {
+     "name": "Kathryn Hahn",
+     "character": "Ericka",
+     "popularity": 4.5
+    },
+    {
+     "name": "Jim Gaffigan",
+     "character": "Van Helsing",
+     "popularity": 1.3
+    },
+    {
+     "name": "Steve Buscemi",
+     "character": "Wayne",
+     "popularity": 7.5
+    },
+    {
+     "name": "Molly Shannon",
+     "character": "Wanda",
+     "popularity": 2.3
+    },
+    {
+     "name": "David Spade",
+     "character": "Griffin",
+     "popularity": 2.3
+    },
+    {
+     "name": "Keegan-Michael Key",
+     "character": "Murray",
+     "popularity": 3.6
+    },
+    {
+     "name": "Brian Hull",
+     "character": "Dracula",
+     "popularity": 0.6
+    },
+    {
+     "name": "Fran Drescher",
+     "character": "Eunice",
+     "popularity": 2
+    },
+    {
+     "name": "Brad Abrell",
+     "character": "Frankenstein",
+     "popularity": 0.6
+    },
+    {
+     "name": "Asher Blinkoff",
+     "character": "Dennis",
+     "popularity": 0.9
+    },
+    {
+     "name": "Tyler Blevins",
+     "character": "Party Monster",
+     "popularity": 0.6
+    },
+    {
+     "name": "Zoe Berri",
+     "character": "Winnie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Genndy Tartakovsky",
+     "character": "Blobby",
+     "popularity": 1.1
+    },
+    {
+     "name": "Asher Bishop",
+     "character": "Wesley",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jennifer Kluska",
+     "character": "Wendy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Victoria Gomez",
+     "character": "Young Mavis / Wilma",
+     "popularity": 0.1
+    },
+    {
+     "name": "Derek Drymon",
+     "character": "Human Zombie",
+     "popularity": 0.7
+    },
+    {
+     "name": "Aaron LaPlante",
+     "character": "Gremlin Pilot / Gremlin Stewardess",
+     "popularity": 0.7
+    },
+    {
+     "name": "Melissa Sturm",
+     "character": "Airbag Monster / Phone Voice",
+     "popularity": 0.7
+    },
+    {
+     "name": "Chloé Malaisé",
+     "character": "Female Newscaster",
+     "popularity": 0.1
+    },
+    {
+     "name": "Scott Underwood",
+     "character": "Male Newscaster",
+     "popularity": 0.4
+    },
+    {
+     "name": "Michelle Murdocca",
+     "character": "Witch",
+     "popularity": 0.4
+    },
+    {
+     "name": "William Townsend",
+     "character": "Zombie",
+     "popularity": 0.4
+    },
+    {
+     "name": "David Berón",
+     "character": "Additional Voices",
+     "popularity": 0.3
+    },
+    {
+     "name": "Natalia Castellanos",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Todd Haberkorn",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jess Harnell",
+     "character": "Additional Voices",
+     "popularity": 1.2
+    },
+    {
+     "name": "Marabina Jaimes",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Lex Lang",
+     "character": "Additional Voices",
+     "popularity": 0.8
+    },
+    {
+     "name": "Caitlin McKenna",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "David Michie",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Diego Osorio",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Juan Pacheco",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jacqueline Pinol",
+     "character": "Additional Voices",
+     "popularity": 0.9
+    },
+    {
+     "name": "Ben Pronsky",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Michelle Ruff",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Fred Tatasciore",
+     "character": "Additional Voices",
+     "popularity": 1.8
+    },
+    {
+     "name": "Amanda Troop",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Debra Wilson",
+     "character": "Additional Voices",
+     "popularity": 2.4
+    },
+    {
+     "name": "Michael-Leon Wooley",
+     "character": "Additional Voices",
+     "popularity": 1
+    }
+   ]
+  }
+ ]
+}
