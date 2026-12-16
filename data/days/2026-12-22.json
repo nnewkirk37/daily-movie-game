@@ -1,0 +1,790 @@
+{
+ "date": "2026-12-22",
+ "movies": [
+  {
+   "tmdb_id": 453405,
+   "imdb_id": "tt1025100",
+   "title": "Gemini Man",
+   "year": 2019,
+   "imdb": 5.7,
+   "poster": "https://image.tmdb.org/t/p/w342/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+   "cast": [
+    {
+     "name": "Will Smith",
+     "character": "Henry Brogen / Junior",
+     "popularity": 6.4
+    },
+    {
+     "name": "Mary Elizabeth Winstead",
+     "character": "Danny Zakarweski",
+     "popularity": 6.1
+    },
+    {
+     "name": "Clive Owen",
+     "character": "Clay Verris",
+     "popularity": 8.4
+    },
+    {
+     "name": "Benedict Wong",
+     "character": "Baron",
+     "popularity": 3.8
+    },
+    {
+     "name": "Douglas Hodge",
+     "character": "Jack Willis",
+     "popularity": 1.2
+    },
+    {
+     "name": "Ralph Brown",
+     "character": "Del Patterson",
+     "popularity": 0.9
+    },
+    {
+     "name": "Linda Emond",
+     "character": "Janet Lassiter",
+     "popularity": 1
+    },
+    {
+     "name": "Ilia Volok",
+     "character": "Yuri Kovacs",
+     "popularity": 1.3
+    },
+    {
+     "name": "E.J. Bonilla",
+     "character": "Marino",
+     "popularity": 0.7
+    },
+    {
+     "name": "Victor Hugo",
+     "character": "Junior",
+     "popularity": 0.2
+    },
+    {
+     "name": "David Shae",
+     "character": "Bicycle Messenger",
+     "popularity": 0.5
+    },
+    {
+     "name": "Theodora Miranne",
+     "character": "Kitty",
+     "popularity": 0.5
+    },
+    {
+     "name": "Diego Adonye",
+     "character": "Henry's Dad",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lilla Banak",
+     "character": "Henry's Mom",
+     "popularity": 0.1
+    },
+    {
+     "name": "Igor Szasz",
+     "character": "Valery Dormov",
+     "popularity": 0.4
+    },
+    {
+     "name": "Alexa GyÖrgy",
+     "character": "Young Girl on Train",
+     "popularity": 0.1
+    },
+    {
+     "name": "Fernanda Dorogi",
+     "character": "Mother on Train",
+     "popularity": 0.6
+    },
+    {
+     "name": "Alexandra Szüczs",
+     "character": "Aniko",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tim Connolly",
+     "character": "Key Shack Agent",
+     "popularity": 0.5
+    },
+    {
+     "name": "Daniel Salyers",
+     "character": "Patterson's Son",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jordan Sherley",
+     "character": "High School Girl",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tony J. Scott",
+     "character": "High School Principal",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jeff J.J. Authors",
+     "character": "Man at Marina",
+     "popularity": 0.6
+    },
+    {
+     "name": "Justin James Boykin",
+     "character": "Connor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Karis Wymbs",
+     "character": "School Kid",
+     "popularity": 0
+    },
+    {
+     "name": "Frankie Verroca",
+     "character": "Budapestian at Sauna",
+     "popularity": 0.4
+    },
+    {
+     "name": "Balázs Veres",
+     "character": "Hungarian Student",
+     "popularity": 0.3
+    },
+    {
+     "name": "Adrian Valle Torres",
+     "character": "Junior's Friend",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ashton Tatum",
+     "character": "Cop",
+     "popularity": 0
+    },
+    {
+     "name": "Ferenc Iván Szabó",
+     "character": "Training Officer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dillon John Swanson",
+     "character": "College Student",
+     "popularity": 0
+    },
+    {
+     "name": "Saskia Slaaf",
+     "character": "Flemish Train Announcer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kenny Sheard",
+     "character": "Scuba Killer #1",
+     "popularity": 0.4
+    },
+    {
+     "name": "Carl Salonen",
+     "character": "Budapest Bathhouse Patron",
+     "popularity": 0.2
+    },
+    {
+     "name": "Brianna Robinson",
+     "character": "College Student",
+     "popularity": 0.1
+    },
+    {
+     "name": "Hannah Pniewski",
+     "character": "Barista #1",
+     "popularity": 0.4
+    },
+    {
+     "name": "Thanh-Huy Phan",
+     "character": "Tourist",
+     "popularity": 0
+    },
+    {
+     "name": "Zach Mellado",
+     "character": "College Kid",
+     "popularity": 0
+    },
+    {
+     "name": "Samantha Kudler",
+     "character": "College Student",
+     "popularity": 0.1
+    },
+    {
+     "name": "Frankie Justin",
+     "character": "College Student",
+     "popularity": 0
+    },
+    {
+     "name": "Douglas Rizzo Johnson",
+     "character": "Student",
+     "popularity": 0.1
+    },
+    {
+     "name": "Dawit Gulilat",
+     "character": "Pedestrian",
+     "popularity": 0
+    },
+    {
+     "name": "Samantha Goldman",
+     "character": "College Student",
+     "popularity": 0
+    },
+    {
+     "name": "Chris Goad",
+     "character": "DIA Agent",
+     "popularity": 0.1
+    },
+    {
+     "name": "Björn Freiberg",
+     "character": "Training Officer",
+     "popularity": 0.6
+    },
+    {
+     "name": "Christopher T. Elliott",
+     "character": "John",
+     "popularity": 0
+    },
+    {
+     "name": "Marc Demeter",
+     "character": "Agent Demeter",
+     "popularity": 0.4
+    },
+    {
+     "name": "William Caraballo",
+     "character": "College student",
+     "popularity": 0
+    },
+    {
+     "name": "Olivia Bailey",
+     "character": "Coffee House Hipster",
+     "popularity": 0
+    },
+    {
+     "name": "Daniel Annone",
+     "character": "Barista #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Christon Andell",
+     "character": "College Student",
+     "popularity": 0
+    }
+   ]
+  },
+  {
+   "tmdb_id": 948,
+   "imdb_id": "tt0077651",
+   "title": "Halloween",
+   "year": 1978,
+   "imdb": 7.7,
+   "poster": "https://image.tmdb.org/t/p/w342/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
+   "cast": [
+    {
+     "name": "Donald Pleasence",
+     "character": "Loomis",
+     "popularity": 1.8
+    },
+    {
+     "name": "Jamie Lee Curtis",
+     "character": "Laurie",
+     "popularity": 5.6
+    },
+    {
+     "name": "Nancy Kyes",
+     "character": "Annie",
+     "popularity": 1
+    },
+    {
+     "name": "P. J. Soles",
+     "character": "Lynda",
+     "popularity": 0.9
+    },
+    {
+     "name": "Charles Cyphers",
+     "character": "Brackett",
+     "popularity": 0.7
+    },
+    {
+     "name": "Kyle Richards",
+     "character": "Lindsey",
+     "popularity": 1.3
+    },
+    {
+     "name": "Brian Andrews",
+     "character": "Tommy",
+     "popularity": 0.6
+    },
+    {
+     "name": "John Michael Graham",
+     "character": "Bob",
+     "popularity": 0.3
+    },
+    {
+     "name": "Nancy Stephens",
+     "character": "Marion",
+     "popularity": 0.4
+    },
+    {
+     "name": "Arthur Malet",
+     "character": "Graveyard Keeper",
+     "popularity": 1.2
+    },
+    {
+     "name": "Mickey Yablans",
+     "character": "Richie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brent Le Page",
+     "character": "Lonnie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Adam Hollander",
+     "character": "Keith",
+     "popularity": 0.2
+    },
+    {
+     "name": "Robert Phalen",
+     "character": "Dr.  Wynn",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tony Moran",
+     "character": "Michael Myers age 23",
+     "popularity": 0.6
+    },
+    {
+     "name": "Will Sandin",
+     "character": "Michael Myers age 6",
+     "popularity": 0.3
+    },
+    {
+     "name": "Sandy Johnson",
+     "character": "Judith Myers",
+     "popularity": 0.4
+    },
+    {
+     "name": "David Kyle",
+     "character": "Boyfriend",
+     "popularity": 0.2
+    },
+    {
+     "name": "Peter Griffith",
+     "character": "Laurie's Father",
+     "popularity": 0.1
+    },
+    {
+     "name": "Nick Castle",
+     "character": "The Shape",
+     "popularity": 1.1
+    },
+    {
+     "name": "Barry Bernardi",
+     "character": "Dead Mechanic",
+     "popularity": 0.6
+    },
+    {
+     "name": "Joseph Cornelius",
+     "character": "Classmate",
+     "popularity": 0.1
+    },
+    {
+     "name": "George O'Hanlon, Jr.",
+     "character": "Mr. Peter Myers",
+     "popularity": 0.6
+    },
+    {
+     "name": "Darla Rae",
+     "character": "Student",
+     "popularity": 0.3
+    },
+    {
+     "name": "John Carpenter",
+     "character": "Paul / Michael Myers",
+     "popularity": 2
+    },
+    {
+     "name": "Tommy Lee Wallace",
+     "character": "Michael Myers",
+     "popularity": 0.6
+    }
+   ]
+  },
+  {
+   "tmdb_id": 27576,
+   "imdb_id": "tt0944835",
+   "title": "Salt",
+   "year": 2010,
+   "imdb": 6.5,
+   "poster": "https://image.tmdb.org/t/p/w342/ppXyhOe8UCEOrBRSYqE3SkHwrcR.jpg",
+   "cast": [
+    {
+     "name": "Angelina Jolie",
+     "character": "Evelyn Salt",
+     "popularity": 10.2
+    },
+    {
+     "name": "Liev Schreiber",
+     "character": "Theodore Winter",
+     "popularity": 4.8
+    },
+    {
+     "name": "Chiwetel Ejiofor",
+     "character": "Darryl Peabody",
+     "popularity": 3.3
+    },
+    {
+     "name": "Daniel Olbrychski",
+     "character": "Oleg Vasilyevich Orlov",
+     "popularity": 0.9
+    },
+    {
+     "name": "August Diehl",
+     "character": "Mike Krause",
+     "popularity": 1.6
+    },
+    {
+     "name": "Daniel Pearce",
+     "character": "Young Orlov",
+     "popularity": 0.5
+    },
+    {
+     "name": "Hunt Block",
+     "character": "US President Howard Lewis",
+     "popularity": 1.9
+    },
+    {
+     "name": "Andre Braugher",
+     "character": "Secretary of Defense",
+     "popularity": 2.1
+    },
+    {
+     "name": "Olek Krupa",
+     "character": "Russian President Matveyev",
+     "popularity": 1.2
+    },
+    {
+     "name": "Cassidy Hinkle",
+     "character": "Young Salt",
+     "popularity": 0.4
+    },
+    {
+     "name": "Corey Stoll",
+     "character": "Shnaider",
+     "popularity": 1.7
+    },
+    {
+     "name": "Vladislav Kulikov",
+     "character": "Chenkov's Father",
+     "popularity": 0.2
+    },
+    {
+     "name": "Olya Zueva",
+     "character": "Chenkov's Mother",
+     "popularity": 0.6
+    },
+    {
+     "name": "Kevin O'Donnell",
+     "character": "Francis",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gaius Charles",
+     "character": "Todd Bottoms",
+     "popularity": 1
+    },
+    {
+     "name": "Zach Shaffer",
+     "character": "CIA Security Officer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Albert Jones",
+     "character": "CIA Technician",
+     "popularity": 0.7
+    },
+    {
+     "name": "Zoe Lister-Jones",
+     "character": "CIA Security Hub Tech",
+     "popularity": 1
+    },
+    {
+     "name": "Paul Juhn",
+     "character": "North Korean Torturer",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tika Sumpter",
+     "character": "Front Deskwoman",
+     "popularity": 2.5
+    },
+    {
+     "name": "David Bishins",
+     "character": "Security Supervisor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Yara Shahidi",
+     "character": "Salt's Young Neighbor",
+     "popularity": 2.1
+    },
+    {
+     "name": "Gary Wilmes",
+     "character": "Paul Tracey",
+     "popularity": 0.8
+    },
+    {
+     "name": "Jordan Lage",
+     "character": "National Security Advisor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jeremy Davidson",
+     "character": "President's Secret Service Agent",
+     "popularity": 0.9
+    },
+    {
+     "name": "Michelle Ray Smith",
+     "character": "Lead Technician",
+     "popularity": 0.4
+    },
+    {
+     "name": "Marion McCorry",
+     "character": "CIA Director Medford",
+     "popularity": 0.4
+    },
+    {
+     "name": "Vladimir Tevlovski",
+     "character": "KA Executioner",
+     "popularity": 0.3
+    },
+    {
+     "name": "Steve Cirbus",
+     "character": "FBI Agent",
+     "popularity": 0.5
+    },
+    {
+     "name": "Roslyn Ruff",
+     "character": "Neural Tech",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jeb Brown",
+     "character": "Bunker Technician",
+     "popularity": 0.6
+    },
+    {
+     "name": "Lara Apponyi",
+     "character": "BBC Newscaster",
+     "popularity": 0.1
+    },
+    {
+     "name": "Vitali Baganov",
+     "character": "New Russian President",
+     "popularity": 1.2
+    },
+    {
+     "name": "Peter Weireter",
+     "character": "Security Officer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ryan Shams",
+     "character": "Interrogation Tech",
+     "popularity": 0.3
+    },
+    {
+     "name": "Colleen Werthmann",
+     "character": "Secret Service Tactical Officer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Liam Joynt",
+     "character": "White House Gate Officer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Victoria Cartagena",
+     "character": "Portico Checkpoint Agent",
+     "popularity": 0.9
+    },
+    {
+     "name": "Armand Schultz",
+     "character": "Martin Crenshaw",
+     "popularity": 0.6
+    },
+    {
+     "name": "Ivo Velon",
+     "character": "Basayev",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kamar de los Reyes",
+     "character": "Secret Service Agent",
+     "popularity": 0.5
+    },
+    {
+     "name": "Victor Slezak",
+     "character": "One-Star General",
+     "popularity": 0.9
+    },
+    {
+     "name": "Dionne Audain",
+     "character": "Coms Agent / Radio Op",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jalil Jay Lynch",
+     "character": "DC Taxi Driver",
+     "popularity": 0.5
+    },
+    {
+     "name": "Mike Colter",
+     "character": "CIA Tactical Leader",
+     "popularity": 3
+    },
+    {
+     "name": "Beverly Kirk",
+     "character": "White House Reporter",
+     "popularity": 0.2
+    },
+    {
+     "name": "Barbara Harrison",
+     "character": "DC Reporter",
+     "popularity": 0
+    },
+    {
+     "name": "Lynn C. Sanders",
+     "character": "Bishop",
+     "popularity": 0
+    },
+    {
+     "name": "Theresa Caggiano",
+     "character": "Subway Cop",
+     "popularity": 0
+    },
+    {
+     "name": "Nick Poltoranin",
+     "character": "Russian KA Agent",
+     "popularity": 0.3
+    },
+    {
+     "name": "Vladimir Troitsky",
+     "character": "Russian KA Agent",
+     "popularity": 0.2
+    },
+    {
+     "name": "Hristo Hristov",
+     "character": "Russian KA Agent",
+     "popularity": 0.1
+    },
+    {
+     "name": "James Nuciforo",
+     "character": "Military Aide",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jose L. Rodriguez",
+     "character": "North Korean Border MP",
+     "popularity": 0.3
+    },
+    {
+     "name": "Avis Boone",
+     "character": "Rink Petroleum Security",
+     "popularity": 0.2
+    },
+    {
+     "name": "Scott Dillin",
+     "character": "Presidential Bunker Tech",
+     "popularity": 0.2
+    },
+    {
+     "name": "Alexander Martin Jones",
+     "character": "Presidential Bunker Tech",
+     "popularity": 0.1
+    },
+    {
+     "name": "Angelo Lopez",
+     "character": "Presidential Bunker Tech",
+     "popularity": 0.1
+    },
+    {
+     "name": "Stephen Beach",
+     "character": "Police Captain",
+     "popularity": 0.5
+    },
+    {
+     "name": "Mike Conneen",
+     "character": "Washington Reporter",
+     "popularity": 0.2
+    },
+    {
+     "name": "Greg Kelly",
+     "character": "News Anchor",
+     "popularity": 0.1
+    },
+    {
+     "name": "Elizabeth Kaledin",
+     "character": "NY1 Reporter",
+     "popularity": 0.2
+    },
+    {
+     "name": "Angel David",
+     "character": "Burly Agent",
+     "popularity": 0.9
+    },
+    {
+     "name": "Frank Harts",
+     "character": "2nd Floor Secret Service Agent",
+     "popularity": 0.3
+    },
+    {
+     "name": "David Agranov",
+     "character": "Orlov Lieutenant",
+     "popularity": 0.3
+    },
+    {
+     "name": "Frosty Lawson",
+     "character": "CIA Agent",
+     "popularity": 0.1
+    },
+    {
+     "name": "Cecilia Foss",
+     "character": "The Ritual Matchmaker",
+     "popularity": 0.2
+    },
+    {
+     "name": "James Schram",
+     "character": "U.S. Military - Corporal Davis",
+     "popularity": 0.2
+    },
+    {
+     "name": "Eddy Shalita",
+     "character": "Street Witness",
+     "popularity": 0.4
+    },
+    {
+     "name": "Luke Trevisan",
+     "character": "Young Shneider",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alex Garfin",
+     "character": "Youngest Chenkov",
+     "popularity": 0.5
+    },
+    {
+     "name": "Frank Anello",
+     "character": "Secret Service Officer",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jonathan Bender",
+     "character": "Security Guard",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dannielle Rose",
+     "character": "Highway Driver",
+     "popularity": 0.3
+    }
+   ]
+  }
+ ]
+}
