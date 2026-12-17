@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-23",
+ "movies": [
+  {
+   "tmdb_id": 404368,
+   "imdb_id": "tt5848272",
+   "title": "Ralph Breaks the Internet",
+   "year": 2018,
+   "imdb": 7,
+   "poster": "https://image.tmdb.org/t/p/w342/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg",
+   "cast": [
+    {
+     "name": "John C. Reilly",
+     "character": "Ralph",
+     "popularity": 3.3
+    },
+    {
+     "name": "Sarah Silverman",
+     "character": "Vanellope",
+     "popularity": 2.4
+    },
+    {
+     "name": "Gal Gadot",
+     "character": "Shank",
+     "popularity": 6.9
+    },
+    {
+     "name": "Taraji P. Henson",
+     "character": "Yesss",
+     "popularity": 3.8
+    },
+    {
+     "name": "Jack McBrayer",
+     "character": "Felix",
+     "popularity": 1.5
+    },
+    {
+     "name": "Timothy Simons",
+     "character": "Butcher Boy",
+     "popularity": 2.7
+    },
+    {
+     "name": "Phil Johnston",
+     "character": "eBay Bidder / Surge Protector",
+     "popularity": 0.8
+    },
+    {
+     "name": "Mandy Moore",
+     "character": "Rapunzel",
+     "popularity": 3
+    },
+    {
+     "name": "Anika Noni Rose",
+     "character": "Tiana",
+     "popularity": 1.9
+    },
+    {
+     "name": "Irene Bedard",
+     "character": "Pocahontas",
+     "popularity": 1.4
+    },
+    {
+     "name": "Kristen Bell",
+     "character": "Anna",
+     "popularity": 4.8
+    },
+    {
+     "name": "Ali Wong",
+     "character": "Felony",
+     "popularity": 1.7
+    },
+    {
+     "name": "Alan Tudyk",
+     "character": "KnowsMore",
+     "popularity": 3.6
+    },
+    {
+     "name": "Idina Menzel",
+     "character": "Elsa",
+     "popularity": 1.8
+    },
+    {
+     "name": "Glozell Green",
+     "character": "Little Debbie",
+     "popularity": 0.3
+    },
+    {
+     "name": "Hamish Blake",
+     "character": "Pyro",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jane Lynch",
+     "character": "Calhoun",
+     "popularity": 2.8
+    },
+    {
+     "name": "Flula Borg",
+     "character": "Maybe",
+     "popularity": 7.5
+    },
+    {
+     "name": "Auliʻi Cravalho",
+     "character": "Moana",
+     "popularity": 2.3
+    },
+    {
+     "name": "Ed O'Neill",
+     "character": "Mr. Litwak",
+     "popularity": 6.6
+    },
+    {
+     "name": "Melissa Villaseñor",
+     "character": "Taffyta Muttonfudge",
+     "popularity": 1.4
+    },
+    {
+     "name": "Jennifer Hale",
+     "character": "Cinderella",
+     "popularity": 1.6
+    },
+    {
+     "name": "Jodi Benson",
+     "character": "Ariel",
+     "popularity": 1.8
+    },
+    {
+     "name": "Alfred Molina",
+     "character": "Double Dan",
+     "popularity": 3.6
+    },
+    {
+     "name": "Ming-Na Wen",
+     "character": "Mulan",
+     "popularity": 3.7
+    },
+    {
+     "name": "Della Saba",
+     "character": "Swatti",
+     "popularity": 0.7
+    },
+    {
+     "name": "Katie Lowes",
+     "character": "Candlehead",
+     "popularity": 3.2
+    },
+    {
+     "name": "John DiMaggio",
+     "character": "Arthur",
+     "popularity": 2.7
+    },
+    {
+     "name": "Pamela Ribon",
+     "character": "Snow White",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jamie Elman",
+     "character": "Rancis Fluggerbutter",
+     "popularity": 0.6
+    },
+    {
+     "name": "Rich Moore",
+     "character": "Zangief / eBay Bidder / Sour Bill / Stormtrooper",
+     "popularity": 1
+    },
+    {
+     "name": "Kelly Macdonald",
+     "character": "Merida",
+     "popularity": 3.8
+    },
+    {
+     "name": "Paige O'Hara",
+     "character": "Belle",
+     "popularity": 0.9
+    },
+    {
+     "name": "Kate Higgins",
+     "character": "Aurora",
+     "popularity": 1
+    },
+    {
+     "name": "Linda Larkin",
+     "character": "Jasmine",
+     "popularity": 0.7
+    },
+    {
+     "name": "Roger Craig Smith",
+     "character": "Sonic the Hedgehog",
+     "popularity": 1.7
+    },
+    {
+     "name": "Raymond S. Persi",
+     "character": "Gene",
+     "popularity": 0.7
+    },
+    {
+     "name": "Sean Giambrone",
+     "character": "The eBoy",
+     "popularity": 1.1
+    },
+    {
+     "name": "Rebecca Wisocky",
+     "character": "eBay Elayne",
+     "popularity": 2.7
+    },
+    {
+     "name": "Sam Richardson",
+     "character": "Lee the Office Nerd",
+     "popularity": 2.1
+    },
+    {
+     "name": "Jaboukie Young-White",
+     "character": "McNeely",
+     "popularity": 0.8
+    },
+    {
+     "name": "Maurice LaMarche",
+     "character": "Tapper",
+     "popularity": 1.6
+    },
+    {
+     "name": "Brad Garrett",
+     "character": "Eeyore",
+     "popularity": 3.2
+    },
+    {
+     "name": "Anthony Daniels",
+     "character": "C-3PO",
+     "popularity": 1.3
+    },
+    {
+     "name": "Tim Allen",
+     "character": "Buzz Lightyear",
+     "popularity": 3.3
+    },
+    {
+     "name": "Vin Diesel",
+     "character": "Baby Groot",
+     "popularity": 7.8
+    },
+    {
+     "name": "Colleen Ballinger",
+     "character": "Miranda Sings",
+     "popularity": 0.5
+    },
+    {
+     "name": "Dani Fernandez",
+     "character": "Show Host",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tiffany Herrera",
+     "character": "Tiffany",
+     "popularity": 0.1
+    },
+    {
+     "name": "Horatio Sanz",
+     "character": "Duncan",
+     "popularity": 0.7
+    },
+    {
+     "name": "Alex Moffat",
+     "character": "Jimmy",
+     "popularity": 1
+    },
+    {
+     "name": "June Squibb",
+     "character": "Jimmy's Grandma",
+     "popularity": 2.1
+    },
+    {
+     "name": "Michaela Zee",
+     "character": "Nafisa",
+     "popularity": 0.4
+    },
+    {
+     "name": "Ana Ortiz",
+     "character": "Ballet Mom",
+     "popularity": 1.5
+    },
+    {
+     "name": "Dianna Agron",
+     "character": "News Anchor",
+     "popularity": 1.7
+    },
+    {
+     "name": "Jason Mantzoukas",
+     "character": "Hey Nongman",
+     "popularity": 3.1
+    },
+    {
+     "name": "Fuschia!",
+     "character": "Instagram Pop-Up",
+     "popularity": 0.5
+    },
+    {
+     "name": "Corey Burton",
+     "character": "Grumpy",
+     "popularity": 1.6
+    },
+    {
+     "name": "Jason Hightower",
+     "character": "Auctioneer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brian Curless",
+     "character": "Auctioneer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ann Barry Colgin",
+     "character": "Auctioneer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Viveca Paulin",
+     "character": "Auctioneer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Michael Giacchino",
+     "character": "FN-3181",
+     "popularity": 1.7
+    },
+    {
+     "name": "Kevin Deters",
+     "character": "Stormtrooper",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jeremy Milton",
+     "character": "Stormtrooper",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jesse Averna",
+     "character": "Stormtrooper",
+     "popularity": 0.1
+    },
+    {
+     "name": "Nicole Scherzinger",
+     "character": "Mo's Mom",
+     "popularity": 2.2
+    },
+    {
+     "name": "Brittany Kikuchi",
+     "character": "Baby Mo",
+     "popularity": 0
+    },
+    {
+     "name": "Olivier Bénard",
+     "character": "Goat",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ben McKee",
+     "character": "Ben",
+     "popularity": 0.7
+    },
+    {
+     "name": "Daniel Platzman",
+     "character": "Daniel",
+     "popularity": 0.7
+    },
+    {
+     "name": "Dan Reynolds",
+     "character": "Dan",
+     "popularity": 1.3
+    },
+    {
+     "name": "Wayne Sermon",
+     "character": "Wayne",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Lavelle",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Josie Trinidad",
+     "character": "Additional Voices",
+     "popularity": 1.5
+    },
+    {
+     "name": "Ruth Strother",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Elise Aliberti",
+     "character": "Additional Voices",
+     "popularity": 0.1
+    },
+    {
+     "name": "Maddix Robinson",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Bradford Simonsen",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Daniel Middleton",
+     "character": "eBoy",
+     "popularity": 0.6
+    },
+    {
+     "name": "Bill Hader",
+     "character": "J.P. Spamley",
+     "popularity": 4.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 299537,
+   "imdb_id": "tt4154664",
+   "title": "Captain Marvel",
+   "year": 2019,
+   "imdb": 6.7,
+   "poster": "https://image.tmdb.org/t/p/w342/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+   "cast": [
+    {
+     "name": "Brie Larson",
+     "character": "Carol Danvers / Vers / Captain Marvel",
+     "popularity": 4.4
+    },
+    {
+     "name": "Samuel L. Jackson",
+     "character": "Nick Fury",
+     "popularity": 7.1
+    },
+    {
+     "name": "Ben Mendelsohn",
+     "character": "Talos / Keller",
+     "popularity": 3.5
+    },
+    {
+     "name": "Jude Law",
+     "character": "Yon-Rogg",
+     "popularity": 7
+    },
+    {
+     "name": "Annette Bening",
+     "character": "Supreme Intelligence / Dr. Wendy Lawson",
+     "popularity": 4.2
+    },
+    {
+     "name": "Djimon Hounsou",
+     "character": "Korath",
+     "popularity": 4
+    },
+    {
+     "name": "Lee Pace",
+     "character": "Ronan",
+     "popularity": 6.3
+    },
+    {
+     "name": "Lashana Lynch",
+     "character": "Maria Rambeau",
+     "popularity": 1.9
+    },
+    {
+     "name": "Gemma Chan",
+     "character": "Minn-Erva",
+     "popularity": 3
+    },
+    {
+     "name": "Clark Gregg",
+     "character": "Agent Coulson",
+     "popularity": 2.9
+    },
+    {
+     "name": "Rune Temte",
+     "character": "Bron-Charr",
+     "popularity": 0.8
+    },
+    {
+     "name": "Algenis Perez Soto",
+     "character": "Att-Lass",
+     "popularity": 0.4
+    },
+    {
+     "name": "Mckenna Grace",
+     "character": "Young Carol",
+     "popularity": 13.6
+    },
+    {
+     "name": "Akira Akbar",
+     "character": "Monica Rambeau",
+     "popularity": 1
+    },
+    {
+     "name": "Matthew Maher",
+     "character": "Norex",
+     "popularity": 1.3
+    },
+    {
+     "name": "Chuku Modu",
+     "character": "Soh-Larr",
+     "popularity": 1.3
+    },
+    {
+     "name": "Vik Sahay",
+     "character": "Hero Torfan",
+     "popularity": 0.9
+    },
+    {
+     "name": "Colin Ford",
+     "character": "Steve Danvers",
+     "popularity": 1.4
+    },
+    {
+     "name": "Kenneth Mitchell",
+     "character": "Joseph Danvers",
+     "popularity": 0.7
+    },
+    {
+     "name": "Stephen A. Chang",
+     "character": "Cadet Officer",
+     "popularity": 0.8
+    },
+    {
+     "name": "Pete Ploszek",
+     "character": "Bret Johnson",
+     "popularity": 0.9
+    },
+    {
+     "name": "Matthew 'Spider' Kimmel",
+     "character": "Spider",
+     "popularity": 0
+    },
+    {
+     "name": "Stephen 'Cajun' Del Bagno",
+     "character": "Cajun",
+     "popularity": 0
+    },
+    {
+     "name": "London Fuller",
+     "character": "Young Carol",
+     "popularity": 0.3
+    },
+    {
+     "name": "Azari Akbar",
+     "character": "Monica Rambeau",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mark Daugherty",
+     "character": "Skrull Main Tech",
+     "popularity": 0.6
+    },
+    {
+     "name": "Diana Toshiko",
+     "character": "Skrull Tech #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "Barry Curtis",
+     "character": "Mall Security Guard",
+     "popularity": 0.2
+    },
+    {
+     "name": "Emily Ozrey",
+     "character": "Surfer Girl Talos #1",
+     "popularity": 0.2
+    },
+    {
+     "name": "Abigaille Ozrey",
+     "character": "Surfer Girl Talos #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marilyn Brett",
+     "character": "Older Lady on Train",
+     "popularity": 0.5
+    },
+    {
+     "name": "Stan Lee",
+     "character": "Stan Lee",
+     "popularity": 5.1
+    },
+    {
+     "name": "Robert Kazinsky",
+     "character": "Biker",
+     "popularity": 0.9
+    },
+    {
+     "name": "Nelson Franklin",
+     "character": "Medical Examiner",
+     "popularity": 1
+    },
+    {
+     "name": "Patrick Brennan",
+     "character": "Bartender",
+     "popularity": 0.5
+    },
+    {
+     "name": "Patrick Gallagher",
+     "character": "Security Chief",
+     "popularity": 1.1
+    },
+    {
+     "name": "Ana Ayora",
+     "character": "Agent Whitcher",
+     "popularity": 0.9
+    },
+    {
+     "name": "Lyonetta Flowers",
+     "character": "Monica's Grandmother",
+     "popularity": 0
+    },
+    {
+     "name": "Rufus Flowers",
+     "character": "Monica's Grandfather",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sharon Blynn",
+     "character": "Soren",
+     "popularity": 0.3
+    },
+    {
+     "name": "Auden L. Ophuls",
+     "character": "Talos' Daughter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Harriet L. Ophuls",
+     "character": "Talos' Daughter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Matthew Bellows",
+     "character": "Accuser #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "Richard Zeringue",
+     "character": "Tom the Neighbor",
+     "popularity": 0.3
+    },
+    {
+     "name": "Duane Henry",
+     "character": "Talos-Kree Soldier",
+     "popularity": 0.4
+    },
+    {
+     "name": "Chris Evans",
+     "character": "Steve Rogers / Captain America",
+     "popularity": 11.7
+    },
+    {
+     "name": "Scarlett Johansson",
+     "character": "Natasha Romanoff / Black Widow",
+     "popularity": 12.7
+    },
+    {
+     "name": "Don Cheadle",
+     "character": "James 'Rhodey' Rhodes / War Machine",
+     "popularity": 3.6
+    },
+    {
+     "name": "Mark Ruffalo",
+     "character": "Bruce Banner / The Hulk",
+     "popularity": 6.8
+    },
+    {
+     "name": "Kelly Sue DeConnick",
+     "character": "Lady in Subway Station",
+     "popularity": 0.2
+    },
+    {
+     "name": "Vinny O'Brien",
+     "character": "Skrull Spy 2",
+     "popularity": 0.5
+    },
+    {
+     "name": "Anthony Molinari",
+     "character": "S.H.I.E.L.D. Agent",
+     "popularity": 1.3
+    }
+   ]
+  },
+  {
+   "tmdb_id": 505948,
+   "imdb_id": "tt6292852",
+   "title": "I Am Mother",
+   "year": 2019,
+   "imdb": 6.7,
+   "poster": "https://image.tmdb.org/t/p/w342/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
+   "cast": [
+    {
+     "name": "Clara Rugaard",
+     "character": "Daughter",
+     "popularity": 1
+    },
+    {
+     "name": "Rose Byrne",
+     "character": "Mother",
+     "popularity": 4.7
+    },
+    {
+     "name": "Hilary Swank",
+     "character": "Woman",
+     "popularity": 3.9
+    },
+    {
+     "name": "Luke Hawker",
+     "character": "Mother",
+     "popularity": 0.5
+    },
+    {
+     "name": "Tahlia Sturzaker",
+     "character": "Child",
+     "popularity": 0.3
+    },
+    {
+     "name": "Maddie Lenton",
+     "character": "Infant",
+     "popularity": 0.2
+    },
+    {
+     "name": "Hazel Sandery",
+     "character": "Toddler",
+     "popularity": 0.2
+    },
+    {
+     "name": "Summer Lenton",
+     "character": "Toddler",
+     "popularity": 0.1
+    },
+    {
+     "name": "Jacob Nolan",
+     "character": "Brother",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tracy Britton",
+     "character": "Teacher",
+     "popularity": 0.2
+    }
+   ]
+  }
+ ]
+}
