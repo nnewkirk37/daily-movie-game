@@ -1,0 +1,885 @@
+{
+ "date": "2026-12-24",
+ "movies": [
+  {
+   "tmdb_id": 631843,
+   "imdb_id": "tt10954652",
+   "title": "Old",
+   "year": 2021,
+   "imdb": 5.8,
+   "poster": "https://image.tmdb.org/t/p/w342/vclShucpUmPhdAOmKgf3B3Z4POD.jpg",
+   "cast": [
+    {
+     "name": "Gael García Bernal",
+     "character": "Guy",
+     "popularity": 3.2
+    },
+    {
+     "name": "Vicky Krieps",
+     "character": "Prisca",
+     "popularity": 2
+    },
+    {
+     "name": "Rufus Sewell",
+     "character": "Charles",
+     "popularity": 6.1
+    },
+    {
+     "name": "Alex Wolff",
+     "character": "Trent Aged 15",
+     "popularity": 3.1
+    },
+    {
+     "name": "Thomasin McKenzie",
+     "character": "Maddox Aged 16",
+     "popularity": 3.2
+    },
+    {
+     "name": "Abbey Lee",
+     "character": "Chrystal",
+     "popularity": 1.9
+    },
+    {
+     "name": "Nikki Amuka-Bird",
+     "character": "Patricia",
+     "popularity": 1.4
+    },
+    {
+     "name": "Ken Leung",
+     "character": "Jarin",
+     "popularity": 3
+    },
+    {
+     "name": "Eliza Scanlen",
+     "character": "Kara Aged 15",
+     "popularity": 1.4
+    },
+    {
+     "name": "Aaron Pierre",
+     "character": "Mid-Sized Sedan",
+     "popularity": 3.2
+    },
+    {
+     "name": "Embeth Davidtz",
+     "character": "Adult Maddox",
+     "popularity": 2.3
+    },
+    {
+     "name": "Emun Elliott",
+     "character": "Adult Trent",
+     "popularity": 1
+    },
+    {
+     "name": "Alexa Swinton",
+     "character": "Maddox Aged 11",
+     "popularity": 1.5
+    },
+    {
+     "name": "Gustaf Hammarsten",
+     "character": "Resort Manager",
+     "popularity": 0.9
+    },
+    {
+     "name": "Kathleen Chalfant",
+     "character": "Agnes",
+     "popularity": 0.8
+    },
+    {
+     "name": "Francesca Eastwood",
+     "character": "Madrid",
+     "popularity": 1.8
+    },
+    {
+     "name": "Nolan River",
+     "character": "Trent Aged 6",
+     "popularity": 0.3
+    },
+    {
+     "name": "Luca Faustino Rodriguez",
+     "character": "Trent Aged 11",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kylie Begley",
+     "character": "Kara Aged 6",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mikaya Fisher",
+     "character": "Kara Aged 11",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kailen Jude",
+     "character": "Idlib",
+     "popularity": 0.2
+    },
+    {
+     "name": "M. Night Shyamalan",
+     "character": "Hotel Van Driver",
+     "popularity": 2.6
+    },
+    {
+     "name": "Matthew Shear",
+     "character": "Sidney",
+     "popularity": 0.6
+    },
+    {
+     "name": "Daniel Ison",
+     "character": "Greg Mitchell",
+     "popularity": 0.1
+    },
+    {
+     "name": "Julietta Rodríguez",
+     "character": "Malin Mitchell",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jeffrey Holsman",
+     "character": "Mr. Brody",
+     "popularity": 0.2
+    },
+    {
+     "name": "Deidra Ciolko",
+     "character": "Mrs. Brody",
+     "popularity": 0.1
+    },
+    {
+     "name": "Margaux Da Silva",
+     "character": "Scientist",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Twohy",
+     "character": "CIA Agent",
+     "popularity": 0.1
+    },
+    {
+     "name": "Alejandra Useche",
+     "character": "Blonde Woman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Louise Walter",
+     "character": "Sophia Watson",
+     "popularity": 0.1
+    },
+    {
+     "name": "Arturo A. Baez",
+     "character": "Waiter",
+     "popularity": 0
+    }
+   ]
+  },
+  {
+   "tmdb_id": 12,
+   "imdb_id": "tt0266543",
+   "title": "Finding Nemo",
+   "year": 2003,
+   "imdb": 8.2,
+   "poster": "https://image.tmdb.org/t/p/w342/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+   "cast": [
+    {
+     "name": "Albert Brooks",
+     "character": "Marlin",
+     "popularity": 13.4
+    },
+    {
+     "name": "Ellen DeGeneres",
+     "character": "Dory",
+     "popularity": 1.7
+    },
+    {
+     "name": "Alexander Gould",
+     "character": "Nemo",
+     "popularity": 1.6
+    },
+    {
+     "name": "Willem Dafoe",
+     "character": "Gill",
+     "popularity": 7.2
+    },
+    {
+     "name": "Geoffrey Rush",
+     "character": "Nigel",
+     "popularity": 2.9
+    },
+    {
+     "name": "Brad Garrett",
+     "character": "Bloat",
+     "popularity": 2.7
+    },
+    {
+     "name": "Allison Janney",
+     "character": "Peach",
+     "popularity": 3.9
+    },
+    {
+     "name": "Austin Pendleton",
+     "character": "Gurgle",
+     "popularity": 2
+    },
+    {
+     "name": "Stephen Root",
+     "character": "Bubbles",
+     "popularity": 3.5
+    },
+    {
+     "name": "Vicki Lewis",
+     "character": "Deb / Flo",
+     "popularity": 1
+    },
+    {
+     "name": "Joe Ranft",
+     "character": "Jacques",
+     "popularity": 1.2
+    },
+    {
+     "name": "Andrew Stanton",
+     "character": "Crush",
+     "popularity": 1.9
+    },
+    {
+     "name": "Elizabeth Perkins",
+     "character": "Coral",
+     "popularity": 3.3
+    },
+    {
+     "name": "Nicholas Bird",
+     "character": "Squirt",
+     "popularity": 0.6
+    },
+    {
+     "name": "Bob Peterson",
+     "character": "Mr. Ray / Additional Voices",
+     "popularity": 1.6
+    },
+    {
+     "name": "Barry Humphries",
+     "character": "Bruce",
+     "popularity": 1.4
+    },
+    {
+     "name": "Eric Bana",
+     "character": "Anchor",
+     "popularity": 4.4
+    },
+    {
+     "name": "Bruce Spence",
+     "character": "Chum",
+     "popularity": 1.4
+    },
+    {
+     "name": "Bill Hunter",
+     "character": "Dentist",
+     "popularity": 0.9
+    },
+    {
+     "name": "LuLu Ebeling",
+     "character": "Darla",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jordan Ranft",
+     "character": "Tad",
+     "popularity": 0.3
+    },
+    {
+     "name": "Erica Beck",
+     "character": "Pearl",
+     "popularity": 0.3
+    },
+    {
+     "name": "Erik Per Sullivan",
+     "character": "Sheldon",
+     "popularity": 1.8
+    },
+    {
+     "name": "John Ratzenberger",
+     "character": "Fish School",
+     "popularity": 1.9
+    },
+    {
+     "name": "Carlos Alazraqui",
+     "character": "Additional Voices",
+     "popularity": 1.8
+    },
+    {
+     "name": "Alec Medlock",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Bob Bergen",
+     "character": "Additional Voices",
+     "popularity": 1.1
+    },
+    {
+     "name": "Nicole Miller",
+     "character": "Additional Voices",
+     "popularity": 0.1
+    },
+    {
+     "name": "Geoff Brooks",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Lisa Peers",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paul Eiding",
+     "character": "Additional Voice",
+     "popularity": 1.1
+    },
+    {
+     "name": "Phil Proctor",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Leland Grossman",
+     "character": "Additional Voices",
+     "popularity": 0.1
+    },
+    {
+     "name": "Daryl Sabara",
+     "character": "Additional Voices",
+     "popularity": 1.7
+    },
+    {
+     "name": "Lili Ishida",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Emmett Shoemaker",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Oliver Kindred",
+     "character": "Additional Voices",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ben Stanton",
+     "character": "Additional Voices",
+     "popularity": 0
+    },
+    {
+     "name": "Danny Mann",
+     "character": "Additional Voices",
+     "popularity": 0.9
+    },
+    {
+     "name": "Kali Whitehurst",
+     "character": "Additional Voices",
+     "popularity": 0
+    },
+    {
+     "name": "Rove McManus",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "James S. Baker",
+     "character": "Additional Voices",
+     "popularity": 0.3
+    },
+    {
+     "name": "Vanessa Marano",
+     "character": "Additional Voices",
+     "popularity": 1.7
+    },
+    {
+     "name": "Susan Blu",
+     "character": "Additional Voices",
+     "popularity": 0.9
+    },
+    {
+     "name": "Annelise Nolting",
+     "character": "Additional Voices",
+     "popularity": 0
+    },
+    {
+     "name": "Jeff Pidgeon",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jennifer Darling",
+     "character": "Additional Voices",
+     "popularity": 1.3
+    },
+    {
+     "name": "Aaron Fors",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Katherine Ringgold",
+     "character": "Additional Voices",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jess Harnell",
+     "character": "Additional Voices",
+     "popularity": 1
+    },
+    {
+     "name": "David Ian Salter",
+     "character": "Additional Voices",
+     "popularity": 0.3
+    },
+    {
+     "name": "Caroline Kindred",
+     "character": "Additional Voices",
+     "popularity": 0
+    },
+    {
+     "name": "Sherry Lynn",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jim Ward",
+     "character": "Additional Voices",
+     "popularity": 1.2
+    },
+    {
+     "name": "Mickie McGowan",
+     "character": "Additional Voices",
+     "popularity": 1.4
+    },
+    {
+     "name": "Jack Angel",
+     "character": "Additional Voices",
+     "popularity": 1.8
+    },
+    {
+     "name": "Laura Marano",
+     "character": "Additional Voices",
+     "popularity": 2
+    },
+    {
+     "name": "Bobby Block",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Laraine Newman",
+     "character": "Additional Voices",
+     "popularity": 1.2
+    },
+    {
+     "name": "Jane Carr",
+     "character": "Additional Voices",
+     "popularity": 0.9
+    },
+    {
+     "name": "Michaela Jill Murphy",
+     "character": "Additional Voices",
+     "popularity": 1.2
+    },
+    {
+     "name": "Jan Rabson",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Bradley Trevor Greive",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Eve Solaris",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Marc John Jefferies",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Eliza Schneider",
+     "character": "Additional Voices",
+     "popularity": 0.8
+    },
+    {
+     "name": "Lee Unkrich",
+     "character": "Additional Voices",
+     "popularity": 1.1
+    },
+    {
+     "name": "Noah Luke",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Matilda Rowler",
+     "character": "Jellyfish",
+     "popularity": 0.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 10200,
+   "imdb_id": "tt0970416",
+   "title": "The Day the Earth Stood Still",
+   "year": 2008,
+   "imdb": 5.5,
+   "poster": "https://image.tmdb.org/t/p/w342/vBgFSYmG5tb7GsZ3tHR0WNaWaxA.jpg",
+   "cast": [
+    {
+     "name": "Keanu Reeves",
+     "character": "Klaatu",
+     "popularity": 7.8
+    },
+    {
+     "name": "Jennifer Connelly",
+     "character": "Helen Benson",
+     "popularity": 7.8
+    },
+    {
+     "name": "Jaden Smith",
+     "character": "Jacob Benson",
+     "popularity": 2.7
+    },
+    {
+     "name": "Jon Hamm",
+     "character": "Michael Granier",
+     "popularity": 6.1
+    },
+    {
+     "name": "Kathy Bates",
+     "character": "Regina Jackson",
+     "popularity": 3.3
+    },
+    {
+     "name": "John Cleese",
+     "character": "Professor Barnhardt",
+     "popularity": 2.2
+    },
+    {
+     "name": "Kyle Chandler",
+     "character": "John Driscoll",
+     "popularity": 3.4
+    },
+    {
+     "name": "Robert Knepper",
+     "character": "Colonel",
+     "popularity": 3.4
+    },
+    {
+     "name": "Brandon T. Jackson",
+     "character": "Target Tech",
+     "popularity": 1.5
+    },
+    {
+     "name": "James Hong",
+     "character": "Mr. Wu",
+     "popularity": 3.9
+    },
+    {
+     "name": "Jake McLaughlin",
+     "character": "Soldier",
+     "popularity": 3.5
+    },
+    {
+     "name": "John Rothman",
+     "character": "Dr. Myron",
+     "popularity": 1.7
+    },
+    {
+     "name": "Sunita Prasad",
+     "character": "Rouhani",
+     "popularity": 0.6
+    },
+    {
+     "name": "Juan Riedinger",
+     "character": "William Kwan",
+     "popularity": 0.9
+    },
+    {
+     "name": "Sam Gilroy",
+     "character": "Tom",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tanya Champoux",
+     "character": "Isabel",
+     "popularity": 0.5
+    },
+    {
+     "name": "Rukiya Bernard",
+     "character": "Student",
+     "popularity": 0.7
+    },
+    {
+     "name": "Mousa Kraish",
+     "character": "Yusef",
+     "popularity": 0.7
+    },
+    {
+     "name": "J.C. MacKenzie",
+     "character": "Grossman",
+     "popularity": 1
+    },
+    {
+     "name": "Kurt Max Runte",
+     "character": "Civil Engineer",
+     "popularity": 0.5
+    },
+    {
+     "name": "Daniel Bacon",
+     "character": "Winslow",
+     "popularity": 0.9
+    },
+    {
+     "name": "Reese Alexander",
+     "character": "Sergeant",
+     "popularity": 0.5
+    },
+    {
+     "name": "Richard Keats",
+     "character": "Helicopter Scientist #1",
+     "popularity": 0.5
+    },
+    {
+     "name": "Bill Mondy",
+     "character": "Helicopter Scientist #2",
+     "popularity": 0.7
+    },
+    {
+     "name": "Judith Maxie",
+     "character": "Helicopter Scientist #3",
+     "popularity": 0.5
+    },
+    {
+     "name": "Serge Houde",
+     "character": "Scientist #1",
+     "popularity": 1.1
+    },
+    {
+     "name": "Lorena Gale",
+     "character": "Scientist #2",
+     "popularity": 0.7
+    },
+    {
+     "name": "Stefanie Samuels",
+     "character": "Guardswoman",
+     "popularity": 0.3
+    },
+    {
+     "name": "Richard Tillman",
+     "character": "Army Sergeant",
+     "popularity": 0.3
+    },
+    {
+     "name": "Camille Atebe",
+     "character": "NYPD #1",
+     "popularity": 0.3
+    },
+    {
+     "name": "Thomas Bradshaw",
+     "character": "NYPD #2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Terence Dament",
+     "character": "NYPD #3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Patrick Sabongui",
+     "character": "Soldier #1",
+     "popularity": 1.6
+    },
+    {
+     "name": "Jacob Blair",
+     "character": "Soldier #2",
+     "popularity": 1
+    },
+    {
+     "name": "Shaine Jones",
+     "character": "Soldier #3",
+     "popularity": 0.5
+    },
+    {
+     "name": "George Sharperson",
+     "character": "Cop",
+     "popularity": 0.4
+    },
+    {
+     "name": "Shaker Paleja",
+     "character": "Medic #1",
+     "popularity": 0.4
+    },
+    {
+     "name": "Doug Chapman",
+     "character": "Medic #2",
+     "popularity": 0.6
+    },
+    {
+     "name": "Marci T. House",
+     "character": "Medic #3",
+     "popularity": 1
+    },
+    {
+     "name": "Aaron Craven",
+     "character": "Technician",
+     "popularity": 0.7
+    },
+    {
+     "name": "Roger Cross",
+     "character": "General Quinn",
+     "popularity": 1.4
+    },
+    {
+     "name": "Heather Doerksen",
+     "character": "Regina's Aide",
+     "popularity": 0.9
+    },
+    {
+     "name": "Hiro Kanagawa",
+     "character": "Dr. Ikegawa",
+     "popularity": 1.1
+    },
+    {
+     "name": "Craig Stanghetta",
+     "character": "Grey Man",
+     "popularity": 0.3
+    },
+    {
+     "name": "Stefan Busse",
+     "character": "Grey Man",
+     "popularity": 0
+    },
+    {
+     "name": "Dean Redman",
+     "character": "Military Policeman",
+     "popularity": 0.6
+    },
+    {
+     "name": "David Richmond-Peck",
+     "character": "Polygraph Operator",
+     "popularity": 0.6
+    },
+    {
+     "name": "Andrew Wheeler",
+     "character": "Guardsman",
+     "popularity": 0.5
+    },
+    {
+     "name": "Darien Provost",
+     "character": "Little Boy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Daniel St. Andrews",
+     "character": "Train Passenger #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brad Dryborough",
+     "character": "Train Passenger #2",
+     "popularity": 0.5
+    },
+    {
+     "name": "Ken Kirzinger",
+     "character": "Arguing Evacuee",
+     "popularity": 1
+    },
+    {
+     "name": "William 'Big Sleeps' Stewart",
+     "character": "Transit Cop",
+     "popularity": 0.4
+    },
+    {
+     "name": "Blair Redford",
+     "character": "Army Fighter Pilot #1",
+     "popularity": 0.8
+    },
+    {
+     "name": "Daniel Wisler",
+     "character": "Army Fighter Pilot #2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mark Kogan",
+     "character": "Air Traffic Controller",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ed Fong",
+     "character": "Wu's Grandson",
+     "popularity": 0.1
+    },
+    {
+     "name": "Sandy Colton",
+     "character": "Army Corps Engineer Captain",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ty Olsson",
+     "character": "Flash Chamber Colonel",
+     "popularity": 1.7
+    },
+    {
+     "name": "Jay-Nicolas Hackleman",
+     "character": "State Trooper",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dawn Chubai",
+     "character": "News Anchor",
+     "popularity": 0.4
+    },
+    {
+     "name": "Joshua Close",
+     "character": "Flash Chamber Engineer",
+     "popularity": 1
+    },
+    {
+     "name": "Leanne Adachi",
+     "character": "Flash Chamber Tech",
+     "popularity": 0.6
+    },
+    {
+     "name": "Geoff Meed",
+     "character": "Field Commander Communications Officer",
+     "popularity": 0.7
+    },
+    {
+     "name": "Michael Hogan",
+     "character": "General",
+     "popularity": 1.4
+    },
+    {
+     "name": "Ben Cotton",
+     "character": "Truck Driver",
+     "popularity": 1.5
+    },
+    {
+     "name": "Kevan Kase",
+     "character": "Pickup Truck Driver",
+     "popularity": 0.6
+    },
+    {
+     "name": "Josue Aguirre",
+     "character": "Humvee Soldier",
+     "popularity": 0.4
+    },
+    {
+     "name": "Matt Adler",
+     "character": "",
+     "popularity": 0.7
+    }
+   ]
+  }
+ ]
+}
