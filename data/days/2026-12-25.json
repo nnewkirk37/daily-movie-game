@@ -1,0 +1,1010 @@
+{
+ "date": "2026-12-25",
+ "movies": [
+  {
+   "tmdb_id": 1640,
+   "imdb_id": "tt0375679",
+   "title": "Crash",
+   "year": 2005,
+   "imdb": 7.7,
+   "poster": "https://image.tmdb.org/t/p/w342/86BdPC6RDX88NC880pLidKn2LCj.jpg",
+   "cast": [
+    {
+     "name": "Don Cheadle",
+     "character": "Det. Graham Waters",
+     "popularity": 3.4
+    },
+    {
+     "name": "Sandra Bullock",
+     "character": "Jean Cabot",
+     "popularity": 7.3
+    },
+    {
+     "name": "Brendan Fraser",
+     "character": "Rick Cabot",
+     "popularity": 2.9
+    },
+    {
+     "name": "Matt Dillon",
+     "character": "Officer John Ryan",
+     "popularity": 3
+    },
+    {
+     "name": "Jennifer Esposito",
+     "character": "Ria",
+     "popularity": 2.2
+    },
+    {
+     "name": "Michael Peña",
+     "character": "Daniel Ruiz",
+     "popularity": 3.8
+    },
+    {
+     "name": "Terrence Howard",
+     "character": "Cameron Thayer",
+     "popularity": 2.4
+    },
+    {
+     "name": "Thandiwe Newton",
+     "character": "Christine Thayer",
+     "popularity": 3.5
+    },
+    {
+     "name": "Ludacris",
+     "character": "Anthony",
+     "popularity": 2.1
+    },
+    {
+     "name": "Larenz Tate",
+     "character": "Peter",
+     "popularity": 1.8
+    },
+    {
+     "name": "Ryan Phillippe",
+     "character": "Officer Tom Hansen",
+     "popularity": 3.3
+    },
+    {
+     "name": "Shaun Toub",
+     "character": "Farhad",
+     "popularity": 2
+    },
+    {
+     "name": "Bahar Soomekh",
+     "character": "Dorri",
+     "popularity": 1.1
+    },
+    {
+     "name": "Ashlyn Sanchez",
+     "character": "Lara Ruiz",
+     "popularity": 0.5
+    },
+    {
+     "name": "Karina Arroyave",
+     "character": "Elizabeth Ruiz",
+     "popularity": 1.5
+    },
+    {
+     "name": "Loretta Devine",
+     "character": "Shaniqua Johnson",
+     "popularity": 2.1
+    },
+    {
+     "name": "Beverly Todd",
+     "character": "Graham's Mother",
+     "popularity": 1.1
+    },
+    {
+     "name": "Keith David",
+     "character": "Lt. Dixon",
+     "popularity": 2.8
+    },
+    {
+     "name": "Kathleen York",
+     "character": "Officer Johnson",
+     "popularity": 1.1
+    },
+    {
+     "name": "Eddie J. Fernandez",
+     "character": "Officer Gomez",
+     "popularity": 0.6
+    },
+    {
+     "name": "Nona Gaye",
+     "character": "Karen",
+     "popularity": 1.2
+    },
+    {
+     "name": "Jack McGee",
+     "character": "Gun Store Owner",
+     "popularity": 2.1
+    },
+    {
+     "name": "Marina Sirtis",
+     "character": "Shereen",
+     "popularity": 1.7
+    },
+    {
+     "name": "William Fichtner",
+     "character": "Flanagan",
+     "popularity": 3.5
+    },
+    {
+     "name": "Daniel Dae Kim",
+     "character": "Park",
+     "popularity": 3.9
+    },
+    {
+     "name": "Dato Bakhtadze",
+     "character": "Lucien",
+     "popularity": 0.8
+    },
+    {
+     "name": "Art Chudabala",
+     "character": "Ken Ho",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tony Danza",
+     "character": "Fred",
+     "popularity": 1.9
+    },
+    {
+     "name": "Ime Etuk",
+     "character": "Georgie",
+     "popularity": 0.1
+    },
+    {
+     "name": "Howard Fong",
+     "character": "Store Owner",
+     "popularity": 0.2
+    },
+    {
+     "name": "Billy Gallo",
+     "character": "Officer Hill",
+     "popularity": 0.7
+    },
+    {
+     "name": "Ken Garito",
+     "character": "Bruce",
+     "popularity": 0.3
+    },
+    {
+     "name": "Octavio Gómez Berríos",
+     "character": "Hispanic Passenger",
+     "popularity": 0.2
+    },
+    {
+     "name": "James Haggis",
+     "character": "Lara's Friend",
+     "popularity": 0
+    },
+    {
+     "name": "Sylva Kelegian",
+     "character": "Nurse Hodges",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jayden Lund",
+     "character": "Security Guard",
+     "popularity": 0.5
+    },
+    {
+     "name": "Amanda Moresco",
+     "character": "First Assistant Director",
+     "popularity": 0.2
+    },
+    {
+     "name": "Martin Norseman",
+     "character": "Conklin",
+     "popularity": 0.1
+    },
+    {
+     "name": "Joe Ordaz",
+     "character": "Hispanic Driver",
+     "popularity": 0.2
+    },
+    {
+     "name": "Greg Joung Paik",
+     "character": "Choi",
+     "popularity": 0.4
+    },
+    {
+     "name": "Yomi Perry",
+     "character": "Maria",
+     "popularity": 0.3
+    },
+    {
+     "name": "Alexis Rhee",
+     "character": "Kim Lee",
+     "popularity": 0.6
+    },
+    {
+     "name": "Molly Schaffer",
+     "character": "Woman at Locksmith's",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paul E. Short",
+     "character": "Officer Stone",
+     "popularity": 0.5
+    },
+    {
+     "name": "Allan Steele",
+     "character": "Paramedic",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kate Super",
+     "character": "Receptionist",
+     "popularity": 0.1
+    },
+    {
+     "name": "Glenn Taranto",
+     "character": "Country DJ",
+     "popularity": 0.4
+    },
+    {
+     "name": "Curt Clendenin",
+     "character": "Carjack Witness",
+     "popularity": 0.7
+    },
+    {
+     "name": "Bruce Kirby",
+     "character": "Pop Ryan",
+     "popularity": 1
+    },
+    {
+     "name": "Sean Cory",
+     "character": "Motorcycle Cop",
+     "popularity": 0.5
+    }
+   ]
+  },
+  {
+   "tmdb_id": 556984,
+   "imdb_id": "tt1070874",
+   "title": "The Trial of the Chicago 7",
+   "year": 2020,
+   "imdb": 7.7,
+   "poster": "https://image.tmdb.org/t/p/w342/ahf5cVdooMAlDRiJOZQNuLqa1Is.jpg",
+   "cast": [
+    {
+     "name": "Eddie Redmayne",
+     "character": "Tom Hayden",
+     "popularity": 3.8
+    },
+    {
+     "name": "Sacha Baron Cohen",
+     "character": "Abbie Hoffman",
+     "popularity": 2.8
+    },
+    {
+     "name": "Mark Rylance",
+     "character": "William Kunstler",
+     "popularity": 2.5
+    },
+    {
+     "name": "Joseph Gordon-Levitt",
+     "character": "Richard Schultz",
+     "popularity": 6.5
+    },
+    {
+     "name": "Frank Langella",
+     "character": "Judge Julius Hoffman",
+     "popularity": 2
+    },
+    {
+     "name": "Jeremy Strong",
+     "character": "Jerry Rubin",
+     "popularity": 1.5
+    },
+    {
+     "name": "John Carroll Lynch",
+     "character": "David Dellinger",
+     "popularity": 2.1
+    },
+    {
+     "name": "Yahya Abdul-Mateen II",
+     "character": "Bobby Seale",
+     "popularity": 2.2
+    },
+    {
+     "name": "Alex Sharp",
+     "character": "Rennie Davis",
+     "popularity": 1.3
+    },
+    {
+     "name": "Noah Robbins",
+     "character": "Lee Weiner",
+     "popularity": 0.6
+    },
+    {
+     "name": "Danny Flaherty",
+     "character": "John Froines",
+     "popularity": 0.6
+    },
+    {
+     "name": "Ben Shenkman",
+     "character": "Leonard Weinglass",
+     "popularity": 1.1
+    },
+    {
+     "name": "Michael Keaton",
+     "character": "Ramsey Clark",
+     "popularity": 5.3
+    },
+    {
+     "name": "Kelvin Harrison Jr.",
+     "character": "Fred Hampton",
+     "popularity": 1.9
+    },
+    {
+     "name": "Caitlin FitzGerald",
+     "character": "Agent Daphne O'Connor",
+     "popularity": 2.5
+    },
+    {
+     "name": "Alice Kremelberg",
+     "character": "Bernadine",
+     "popularity": 2.2
+    },
+    {
+     "name": "J.C. MacKenzie",
+     "character": "Thomas Foran",
+     "popularity": 1
+    },
+    {
+     "name": "John Doman",
+     "character": "John Mitchell",
+     "popularity": 1.8
+    },
+    {
+     "name": "Wayne Duvall",
+     "character": "Detective Deluca",
+     "popularity": 1.3
+    },
+    {
+     "name": "Damian Young",
+     "character": "Howard Ackerman",
+     "popularity": 1
+    },
+    {
+     "name": "C.J. Wilson",
+     "character": "Sergeant Scott Scibelli",
+     "popularity": 0.6
+    },
+    {
+     "name": "Brady Jenness",
+     "character": "David Dellinger's Son",
+     "popularity": 0.3
+    },
+    {
+     "name": "Meghan Rafferty",
+     "character": "Mrs. Dellinger",
+     "popularity": 0.3
+    },
+    {
+     "name": "Juliette Angelo",
+     "character": "Juror 6",
+     "popularity": 0.6
+    },
+    {
+     "name": "Brendan Burke",
+     "character": "Bailiff",
+     "popularity": 0.5
+    },
+    {
+     "name": "Tah von Allmen",
+     "character": "Mrs. Winter",
+     "popularity": 0.2
+    },
+    {
+     "name": "Alan Metoskie",
+     "character": "Allen Ginsberg",
+     "popularity": 0.1
+    },
+    {
+     "name": "John Gawlik",
+     "character": "Policeman That Arrests Jerry",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kevin O'Donnell",
+     "character": "Bar Patron 1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gavin Haag",
+     "character": "Bar Patron 2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Tiffany Denise Hobbs",
+     "character": "Sondra",
+     "popularity": 0.4
+    },
+    {
+     "name": "Steve Routman",
+     "character": "David Stahl",
+     "popularity": 0.5
+    },
+    {
+     "name": "Madison Nichols",
+     "character": "Demonstrator",
+     "popularity": 0
+    },
+    {
+     "name": "John F. Carpenter",
+     "character": "Detective Bell",
+     "popularity": 0.3
+    },
+    {
+     "name": "Larry Mitchell",
+     "character": "Detective Frapoly",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mike Geraghty",
+     "character": "Detective Sam McGiven",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mike Brunlieb",
+     "character": "Eddie",
+     "popularity": 0.4
+    },
+    {
+     "name": "James Pravasilis",
+     "character": "Egg Throwing Crowd Member",
+     "popularity": 0.3
+    },
+    {
+     "name": "Vic Kuligoski",
+     "character": "Frat Boy 1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brandon Fierro",
+     "character": "Frat Boy 2",
+     "popularity": 0.2
+    },
+    {
+     "name": "Calvin Ticknor-Swanson",
+     "character": "Frat Boy 3",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gabrielle Perrea",
+     "character": "Girl in Beret",
+     "popularity": 0
+    },
+    {
+     "name": "Michelle Hurst",
+     "character": "Housekeeper Jane",
+     "popularity": 0.6
+    },
+    {
+     "name": "Tony Lawry",
+     "character": "Man",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kathleen Garrett",
+     "character": "Mitchell's Secretary",
+     "popularity": 0.6
+    },
+    {
+     "name": "Matt LeFevour",
+     "character": "Officer 1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Christian Litke",
+     "character": "Officer 2",
+     "popularity": 0.1
+    },
+    {
+     "name": "Max Adler",
+     "character": "Officer Wojohowski",
+     "popularity": 0.9
+    },
+    {
+     "name": "Michael Bassett",
+     "character": "Officer Quinn",
+     "popularity": 0.1
+    },
+    {
+     "name": "Shawn Parsons",
+     "character": "Policeman in Haymarket",
+     "popularity": 0.4
+    },
+    {
+     "name": "Julian Hester",
+     "character": "Policeman on Bullhorn",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Quilty",
+     "character": "Reporter Jack",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kate Miller",
+     "character": "Reporter Majorie",
+     "popularity": 0.6
+    },
+    {
+     "name": "Edward Fletcher",
+     "character": "Reporter Sy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Blair Lewin",
+     "character": "Woman in Tavern",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jessica Wood",
+     "character": "Bartender",
+     "popularity": 0.2
+    },
+    {
+     "name": "Steven Komito",
+     "character": "Marshal",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marco Lama",
+     "character": "Someone in the Crowd",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ben Kass",
+     "character": "Reporter 7",
+     "popularity": 0.2
+    },
+    {
+     "name": "Gabriel Franken",
+     "character": "Reporter 8",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ed Flynn",
+     "character": "Reporter 9",
+     "popularity": 0.2
+    },
+    {
+     "name": "Alex Henderson",
+     "character": "Young Man",
+     "popularity": 0.2
+    },
+    {
+     "name": "David Fierro",
+     "character": "Bailiff 2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Sam Nelson Harris",
+     "character": "Band Lead Singer",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marlee Mendelson",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Hana Chew",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Ashley Trumbo",
+     "character": "Band Member",
+     "popularity": 0.1
+    },
+    {
+     "name": "Allison Trumbo",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Shane Skidmore",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Jeffrey Yonkus",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Maria Jacobson",
+     "character": "Band Member",
+     "popularity": 0.1
+    },
+    {
+     "name": "Brendan Brown",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Dan MacDonald",
+     "character": "Band Member",
+     "popularity": 0
+    },
+    {
+     "name": "Keeley Morris",
+     "character": "Female Protester",
+     "popularity": 0.1
+    },
+    {
+     "name": "Thomas John Gallagher",
+     "character": "Radio Cop",
+     "popularity": 0
+    },
+    {
+     "name": "Michael A. Dean",
+     "character": "Carl Oglesby",
+     "popularity": 0.2
+    },
+    {
+     "name": "Elizabeth Holder",
+     "character": "Juror 11",
+     "popularity": 0.2
+    },
+    {
+     "name": "Lex Elle",
+     "character": "Riot Cop",
+     "popularity": 0.1
+    },
+    {
+     "name": "Gillian Cooper",
+     "character": "Courtroom Protester",
+     "popularity": 0.1
+    },
+    {
+     "name": "Eden Vernier",
+     "character": "Courtroom Gallery",
+     "popularity": 0
+    }
+   ]
+  },
+  {
+   "tmdb_id": 9614,
+   "imdb_id": "tt0116483",
+   "title": "Happy Gilmore",
+   "year": 1996,
+   "imdb": 7,
+   "poster": "https://image.tmdb.org/t/p/w342/4RnCeRzvI1xk5tuNWjpDKzSnJDk.jpg",
+   "cast": [
+    {
+     "name": "Adam Sandler",
+     "character": "Happy Gilmore",
+     "popularity": 4.5
+    },
+    {
+     "name": "Julie Bowen",
+     "character": "Virginia",
+     "popularity": 3.4
+    },
+    {
+     "name": "Christopher McDonald",
+     "character": "Shooter",
+     "popularity": 3.1
+    },
+    {
+     "name": "Frances Bay",
+     "character": "Grandma",
+     "popularity": 0.9
+    },
+    {
+     "name": "Carl Weathers",
+     "character": "Chubbs",
+     "popularity": 1.9
+    },
+    {
+     "name": "Allen Covert",
+     "character": "Otto",
+     "popularity": 1.1
+    },
+    {
+     "name": "Robert Smigel",
+     "character": "IRS Agent",
+     "popularity": 1
+    },
+    {
+     "name": "Bob Barker",
+     "character": "Bob Barker",
+     "popularity": 0.8
+    },
+    {
+     "name": "Richard Kiel",
+     "character": "Mr. Larson",
+     "popularity": 1.5
+    },
+    {
+     "name": "Dennis Dugan",
+     "character": "Doug Thompson",
+     "popularity": 1.4
+    },
+    {
+     "name": "Joe Flaherty",
+     "character": "Jeering Fan",
+     "popularity": 0.8
+    },
+    {
+     "name": "Lee Trevino",
+     "character": "Lee Trevino",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kevin Nealon",
+     "character": "Potter",
+     "popularity": 1
+    },
+    {
+     "name": "Verne Lundquist",
+     "character": "Announcer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jared Van Snellenberg",
+     "character": "Happy's Waterbury Caddy",
+     "popularity": 0.3
+    },
+    {
+     "name": "Ken Camroux-Taylor",
+     "character": "Coach",
+     "popularity": 0.6
+    },
+    {
+     "name": "Rich Elwood",
+     "character": "Assistant Coach",
+     "popularity": 0.1
+    },
+    {
+     "name": "Nancy Hillis",
+     "character": "Terry",
+     "popularity": 0.1
+    },
+    {
+     "name": "Helena Yea",
+     "character": "Chinese Lady",
+     "popularity": 0.4
+    },
+    {
+     "name": "Will Sasso",
+     "character": "Mover",
+     "popularity": 1.9
+    },
+    {
+     "name": "Dee Jay Jackson",
+     "character": "Mover",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ellie Harvie",
+     "character": "Registrar",
+     "popularity": 0.7
+    },
+    {
+     "name": "Ian Boothby",
+     "character": "Guy on Green",
+     "popularity": 0.2
+    },
+    {
+     "name": "Andrew Johnston",
+     "character": "Crowd Guy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kim Restell",
+     "character": "Crowd Girl",
+     "popularity": 0.3
+    },
+    {
+     "name": "Fred Perron",
+     "character": "Waterbury Heckler",
+     "popularity": 0.3
+    },
+    {
+     "name": "Helen Honeywell",
+     "character": "Crazy Old Lady",
+     "popularity": 0.2
+    },
+    {
+     "name": "Paul Raskin",
+     "character": "Starter #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "William Samples",
+     "character": "Starter #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "John Shaw",
+     "character": "Daniel Lafferty",
+     "popularity": 0.8
+    },
+    {
+     "name": "Ted Deekan",
+     "character": "Auctioneer",
+     "popularity": 0
+    },
+    {
+     "name": "John Destry",
+     "character": "Zamboni Driver",
+     "popularity": 0.8
+    },
+    {
+     "name": "James Crescenzo",
+     "character": "Shooters AT&T Caddy",
+     "popularity": 0.5
+    },
+    {
+     "name": "Brett Armstrong",
+     "character": "Shooters Tournament Caddy",
+     "popularity": 0.6
+    },
+    {
+     "name": "Peter Kelamis",
+     "character": "Potter's Caddy",
+     "popularity": 1.1
+    },
+    {
+     "name": "Stephen Tibbetts",
+     "character": "Pro Golfer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ed Lieberman",
+     "character": "Pro Golfer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Donnie MacMillan",
+     "character": "Young Happy",
+     "popularity": 0.1
+    },
+    {
+     "name": "Louis O'Donoghue",
+     "character": "Happy's Dad",
+     "popularity": 0
+    },
+    {
+     "name": "Lisanne Collett",
+     "character": "Happy's Mom",
+     "popularity": 0
+    },
+    {
+     "name": "Stephen Dimopoulos",
+     "character": "Italian Guy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Douglas Newell",
+     "character": "Starter #4",
+     "popularity": 0.3
+    },
+    {
+     "name": "Frank L. Frazier",
+     "character": "Blue Collar Fan",
+     "popularity": 0
+    },
+    {
+     "name": "David Kaye",
+     "character": "Reporter",
+     "popularity": 1.4
+    },
+    {
+     "name": "Zachary Webb",
+     "character": "Batting Kid",
+     "popularity": 0.1
+    },
+    {
+     "name": "Simon Webb",
+     "character": "Doctor",
+     "popularity": 0.3
+    },
+    {
+     "name": "Mark Lye",
+     "character": "Mark Lye",
+     "popularity": 0
+    },
+    {
+     "name": "Betty Linde",
+     "character": "Elderly Woman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dave Cameron",
+     "character": "Reporter #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Louis Kliman",
+     "character": "Reporter #3",
+     "popularity": 0
+    },
+    {
+     "name": "Brent Chapman",
+     "character": "Official",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jessica Gunn",
+     "character": "Signed Chest Woman",
+     "popularity": 0
+    },
+    {
+     "name": "Phillip Beer",
+     "character": "Cowboy Joe",
+     "popularity": 0.1
+    },
+    {
+     "name": "Fat Jack",
+     "character": "Jack Beard",
+     "popularity": 0
+    },
+    {
+     "name": "Michelle Holdsworth",
+     "character": "Babe on Green",
+     "popularity": 0.1
+    },
+    {
+     "name": "Charles L. Brame",
+     "character": "Abe Lincoln",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ben Stiller",
+     "character": "Hal L.",
+     "popularity": 5.5
+    },
+    {
+     "name": "Elizabeth Duff",
+     "character": "Golf Fan",
+     "popularity": 0.1
+    },
+    {
+     "name": "Carrie Anne Fleming",
+     "character": "Donna",
+     "popularity": 0.5
+    },
+    {
+     "name": "Jack Giarraputo",
+     "character": "Sportscaster",
+     "popularity": 0.6
+    },
+    {
+     "name": "Brennan Kotowich",
+     "character": "Boy",
+     "popularity": 0.2
+    },
+    {
+     "name": "Michael Roberds",
+     "character": "Shirtless 'H' Fan",
+     "popularity": 0.4
+    },
+    {
+     "name": "Joe Sakic",
+     "character": "Player at Hockey Tryouts",
+     "popularity": 0.2
+    },
+    {
+     "name": "Valarie Trapp",
+     "character": "Valarie Trapp",
+     "popularity": 0.2
+    },
+    {
+     "name": "Heath Young",
+     "character": "Golf Fan",
+     "popularity": 0.2
+    }
+   ]
+  }
+ ]
+}
