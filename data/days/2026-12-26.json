@@ -1,0 +1,615 @@
+{
+ "date": "2026-12-26",
+ "movies": [
+  {
+   "tmdb_id": 14160,
+   "imdb_id": "tt1049413",
+   "title": "Up",
+   "year": 2009,
+   "imdb": 8.3,
+   "poster": "https://image.tmdb.org/t/p/w342/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+   "cast": [
+    {
+     "name": "Ed Asner",
+     "character": "Carl Fredricksen",
+     "popularity": 2.3
+    },
+    {
+     "name": "Christopher Plummer",
+     "character": "Charles Muntz",
+     "popularity": 2.9
+    },
+    {
+     "name": "Jordan Nagai",
+     "character": "Russell",
+     "popularity": 0.9
+    },
+    {
+     "name": "Bob Peterson",
+     "character": "Dug / Alpha",
+     "popularity": 1.4
+    },
+    {
+     "name": "Delroy Lindo",
+     "character": "Beta",
+     "popularity": 2
+    },
+    {
+     "name": "Jerome Ranft",
+     "character": "Gamma",
+     "popularity": 0.6
+    },
+    {
+     "name": "John Ratzenberger",
+     "character": "Construction Foreman Tom",
+     "popularity": 2.2
+    },
+    {
+     "name": "David Kaye",
+     "character": "Newsreel Announcer",
+     "popularity": 1.2
+    },
+    {
+     "name": "Elie Docter",
+     "character": "Young Ellie",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jeremy Leary",
+     "character": "Young Carl",
+     "popularity": 0.1
+    },
+    {
+     "name": "Mickie McGowan",
+     "character": "Police Officer Edith",
+     "popularity": 1.4
+    },
+    {
+     "name": "Danny Mann",
+     "character": "Construction Worker Steve",
+     "popularity": 0.8
+    },
+    {
+     "name": "Donald Fullilove",
+     "character": "Nurse George",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jess Harnell",
+     "character": "Nurse AJ",
+     "popularity": 1.1
+    },
+    {
+     "name": "Josh Cooley",
+     "character": "Omega",
+     "popularity": 0.9
+    },
+    {
+     "name": "Pete Docter",
+     "character": "Campmaster Strauch",
+     "popularity": 1.7
+    },
+    {
+     "name": "Mark Andrews",
+     "character": "Additional Voices",
+     "popularity": 0.6
+    },
+    {
+     "name": "Bob Bergen",
+     "character": "Additional Voices",
+     "popularity": 1.1
+    },
+    {
+     "name": "Brenda Chapman",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Emma Coats",
+     "character": "Additional Voices",
+     "popularity": 0
+    },
+    {
+     "name": "John Cygan",
+     "character": "Additional Voices",
+     "popularity": 0.8
+    },
+    {
+     "name": "Paul Eiding",
+     "character": "Additional Voices",
+     "popularity": 0.8
+    },
+    {
+     "name": "Tony Fucile",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Teresa Ganzel",
+     "character": "Additional Voices",
+     "popularity": 1
+    },
+    {
+     "name": "Sherry Lynn",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Laraine Newman",
+     "character": "Additional Voices",
+     "popularity": 1
+    },
+    {
+     "name": "Teddy Newton",
+     "character": "Additional Voices",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jeff Pidgeon",
+     "character": "Additional Voices",
+     "popularity": 0.5
+    },
+    {
+     "name": "Valerie LaPointe",
+     "character": "Additional Voices",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jan Rabson",
+     "character": "Additional Voices",
+     "popularity": 0.7
+    },
+    {
+     "name": "Bob Scott",
+     "character": "Additional Voices",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jeff Bennett",
+     "character": "Dogs",
+     "popularity": 2.1
+    },
+    {
+     "name": "Corey Burton",
+     "character": "Dogs",
+     "popularity": 1.3
+    },
+    {
+     "name": "Robert Clotworthy",
+     "character": "Dogs",
+     "popularity": 0.7
+    },
+    {
+     "name": "David Cowgill",
+     "character": "Dogs",
+     "popularity": 0.5
+    },
+    {
+     "name": "Tom Kenny",
+     "character": "Dogs",
+     "popularity": 4.1
+    },
+    {
+     "name": "Paul Pape",
+     "character": "Dogs",
+     "popularity": 0.7
+    }
+   ]
+  },
+  {
+   "tmdb_id": 1246,
+   "imdb_id": "tt0479143",
+   "title": "Rocky Balboa",
+   "year": 2006,
+   "imdb": 7.1,
+   "poster": "https://image.tmdb.org/t/p/w342/byBlJvZwCqgtIwrZNv0pyE974jC.jpg",
+   "cast": [
+    {
+     "name": "Sylvester Stallone",
+     "character": "Robert 'Rocky' Balboa",
+     "popularity": 10.7
+    },
+    {
+     "name": "Burt Young",
+     "character": "Paulie Pennino",
+     "popularity": 1.8
+    },
+    {
+     "name": "Antonio Tarver",
+     "character": "Mason 'The Line' Dixon",
+     "popularity": 0.4
+    },
+    {
+     "name": "Geraldine Hughes",
+     "character": "Marie",
+     "popularity": 0.9
+    },
+    {
+     "name": "Milo Ventimiglia",
+     "character": "Robert 'Rocky' Balboa Jr.",
+     "popularity": 4.8
+    },
+    {
+     "name": "Tony Burton",
+     "character": "Tony 'Duke' Evers",
+     "popularity": 1
+    },
+    {
+     "name": "A.J. Benza",
+     "character": "L.C.",
+     "popularity": 0.3
+    },
+    {
+     "name": "James Francis Kelly III",
+     "character": "Steps",
+     "popularity": 0.4
+    },
+    {
+     "name": "Lou DiBella",
+     "character": "Lou DiBella",
+     "popularity": 0.2
+    },
+    {
+     "name": "Mike Tyson",
+     "character": "Mike Tyson",
+     "popularity": 1.4
+    },
+    {
+     "name": "Henry G. Sanders",
+     "character": "Martin",
+     "popularity": 1.2
+    },
+    {
+     "name": "Pedro Lovell",
+     "character": "Spider Rico",
+     "popularity": 0.1
+    },
+    {
+     "name": "Ana Gerena",
+     "character": "Isabel",
+     "popularity": 0.3
+    },
+    {
+     "name": "Louis Giansante",
+     "character": "Bar Thug",
+     "popularity": 0.2
+    },
+    {
+     "name": "Maureen Schilling",
+     "character": "Lucky's Bartender",
+     "popularity": 0
+    },
+    {
+     "name": "Lahmard J. Tate",
+     "character": "X-Cell",
+     "popularity": 0.5
+    },
+    {
+     "name": "Woody Paige",
+     "character": "ESPN Commentator",
+     "popularity": 0.1
+    },
+    {
+     "name": "Skip Bayless",
+     "character": "ESPN Commentator",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jay Crawford",
+     "character": "ESPN Commentator",
+     "popularity": 0.3
+    },
+    {
+     "name": "Brian Kenny",
+     "character": "ESPN Host",
+     "popularity": 0.2
+    },
+    {
+     "name": "Dana Jacobson",
+     "character": "ESPN Host",
+     "popularity": 0.1
+    },
+    {
+     "name": "Charles Johnson",
+     "character": "ESPN Host",
+     "popularity": 0.1
+    },
+    {
+     "name": "James Binns",
+     "character": "Commissioner",
+     "popularity": 0
+    },
+    {
+     "name": "Johnnie Hobbs Jr.",
+     "character": "Commissioner",
+     "popularity": 0.1
+    },
+    {
+     "name": "Barney Fitzpatrick",
+     "character": "Commissioner",
+     "popularity": 0.3
+    },
+    {
+     "name": "Jim Lampley",
+     "character": "HBO Commentator",
+     "popularity": 0.5
+    },
+    {
+     "name": "Larry Merchant",
+     "character": "HBO Commentator",
+     "popularity": 0.4
+    },
+    {
+     "name": "Max Kellerman",
+     "character": "HBO Commentator",
+     "popularity": 0.5
+    },
+    {
+     "name": "LeRoy Neiman",
+     "character": "LeRoy Neiman",
+     "popularity": 0.2
+    },
+    {
+     "name": "Bert Sugar",
+     "character": "Ring Magazine Reporter",
+     "popularity": 0.2
+    },
+    {
+     "name": "Bernardo Fernández",
+     "character": "Boxing Association of America Writer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Gunnar Peterson",
+     "character": "Weightlifting Trainer",
+     "popularity": 0.1
+    },
+    {
+     "name": "Yahya",
+     "character": "Dixon's Opponent",
+     "popularity": 0
+    },
+    {
+     "name": "Marc Ratner",
+     "character": "Weigh-In Official",
+     "popularity": 0.1
+    },
+    {
+     "name": "Anthony Lato Jr.",
+     "character": "Rocky's Inspector",
+     "popularity": 0
+    },
+    {
+     "name": "Jack Lazzarado",
+     "character": "Dixon's Inspector",
+     "popularity": 0.1
+    },
+    {
+     "name": "Michael Buffer",
+     "character": "Ring Announcer",
+     "popularity": 1
+    },
+    {
+     "name": "Joe Cortez",
+     "character": "Referee",
+     "popularity": 0.1
+    },
+    {
+     "name": "Carter Mitchell",
+     "character": "Shamrock Foreman",
+     "popularity": 0.1
+    },
+    {
+     "name": "Vinod Kumar",
+     "character": "Ravi",
+     "popularity": 0.3
+    },
+    {
+     "name": "Fran Pultro",
+     "character": "Father at Restaurant",
+     "popularity": 0
+    },
+    {
+     "name": "Frank Stallone Jr.",
+     "character": "Dinner Patron",
+     "popularity": 1.3
+    },
+    {
+     "name": "Jody Giambelluca",
+     "character": "Dinner Patron",
+     "popularity": 0
+    },
+    {
+     "name": "Tobias Segal",
+     "character": "Robert's Friend",
+     "popularity": 0.7
+    },
+    {
+     "name": "Tim Carr",
+     "character": "Robert's Friend",
+     "popularity": 0.1
+    },
+    {
+     "name": "Matt Frack",
+     "character": "Robert's Friend #3",
+     "popularity": 0
+    },
+    {
+     "name": "Paul Dion Monte",
+     "character": "Robert's Friend",
+     "popularity": 0.3
+    },
+    {
+     "name": "Kevin King Templeton",
+     "character": "Robert's Friend",
+     "popularity": 0.5
+    },
+    {
+     "name": "Robert Michael Kelly",
+     "character": "Mr. Tomilson",
+     "popularity": 0.1
+    },
+    {
+     "name": "Rick Buchborn",
+     "character": "Rocky Fan",
+     "popularity": 0.1
+    },
+    {
+     "name": "Nick Baker",
+     "character": "Irish Pub Bartender",
+     "popularity": 0.1
+    },
+    {
+     "name": "Don Sherman",
+     "character": "Andy",
+     "popularity": 0.4
+    },
+    {
+     "name": "Stu Nahan",
+     "character": "Computer Fight Commentator",
+     "popularity": 0.6
+    },
+    {
+     "name": "Gary Compton",
+     "character": "Security Guard",
+     "popularity": 0.2
+    },
+    {
+     "name": "David Gere",
+     "character": "Patron at Adrian's",
+     "popularity": 0.6
+    },
+    {
+     "name": "Jacob 'Stitch' Duran",
+     "character": "Stitch",
+     "popularity": 0.3
+    },
+    {
+     "name": "Talia Shire",
+     "character": "Adrianna \"Adrian\" Balboa",
+     "popularity": 3.4
+    },
+    {
+     "name": "Burgess Meredith",
+     "character": "Micky Goldmill",
+     "popularity": 1.5
+    },
+    {
+     "name": "Angelyna Martinez-Boyd",
+     "character": "Angie",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jeffrey Mowery",
+     "character": "Neighbor",
+     "popularity": 0.2
+    }
+   ]
+  },
+  {
+   "tmdb_id": 35,
+   "imdb_id": "tt0462538",
+   "title": "The Simpsons Movie",
+   "year": 2007,
+   "imdb": 7.3,
+   "poster": "https://image.tmdb.org/t/p/w342/gzb6P78zeFTnv9eoFYnaJ2YrZ5q.jpg",
+   "cast": [
+    {
+     "name": "Dan Castellaneta",
+     "character": "Homer Simpson / Itchy / Barney / Abe Simpson / Stage Manager / Krusty the Clown / Mayor Quimby / Mayor's Aide / Multi-Eyed Squirrel / Panicky Man / Sideshow Mel / Mr. Teeny / EPA Official / Kissing Cop / Bear / Boy on Phone / NSA Worker / Officer / Santa's Little Helper / Squeaky-Voiced Teen",
+     "popularity": 1.8
+    },
+    {
+     "name": "Julie Kavner",
+     "character": "Marge Simpson / Selma Bouvier / Patty Bouvier",
+     "popularity": 2
+    },
+    {
+     "name": "Nancy Cartwright",
+     "character": "Bart Simpson / Maggie Simpson / Ralph / Nelson / Todd Flanders / TV Daughter / Woman on Phone",
+     "popularity": 1.5
+    },
+    {
+     "name": "Yeardley Smith",
+     "character": "Lisa Simpson",
+     "popularity": 1.2
+    },
+    {
+     "name": "Hank Azaria",
+     "character": "Professor Frink / Comic Book Guy / Moe / Chief Wiggum / Lou / Carl / Cletus / Bumblebee Man / Male EPA Worker / Dome Depot Announcer / Kissing Cop / Carnival Barker / Counter Man / Apu / Drederick Tatum / Sea Captain / EPA Passenger / Robot / Dr. Nick / Wise Guy",
+     "popularity": 2.3
+    },
+    {
+     "name": "Harry Shearer",
+     "character": "Scratchy / Mr. Burns / Rev. Lovejoy / Ned Flanders / Lenny / Skull / President Arnold Schwarzenegger / Kent Brockman / Principal Skinner / Dr. Hibbert / Smithers / Toll Booth Man / Guard / Otto / Kang",
+     "popularity": 1.2
+    },
+    {
+     "name": "Pamela Hayden",
+     "character": "Milhouse Van Houten / Jimbo Jones / Rod Flanders",
+     "popularity": 0.8
+    },
+    {
+     "name": "Tress MacNeille",
+     "character": "Sweet Old Lady / Colin / Mrs. Skinner / Nelson's Mother / Pig / Cat Lady / Female EPA Worker / G.P.S. Woman / Cookie Kwan / Lindsey Naegle / TV Son / Medicine Woman / Girl on Phone",
+     "popularity": 1.9
+    },
+    {
+     "name": "Albert Brooks",
+     "character": "Russ Cargill",
+     "popularity": 9.1
+    },
+    {
+     "name": "Karl Wiedergott",
+     "character": "Man / EPA Driver",
+     "popularity": 0.6
+    },
+    {
+     "name": "Marcia Wallace",
+     "character": "Edna Krabappel",
+     "popularity": 1.4
+    },
+    {
+     "name": "Russi Taylor",
+     "character": "Martin Prince",
+     "popularity": 1
+    },
+    {
+     "name": "Maggie Roswell",
+     "character": "Helen Lovejoy",
+     "popularity": 0.8
+    },
+    {
+     "name": "Phil Rosenthal",
+     "character": "TV Dad",
+     "popularity": 1
+    },
+    {
+     "name": "Billie Joe Armstrong",
+     "character": "Billie Joe Armstrong",
+     "popularity": 1.1
+    },
+    {
+     "name": "Mike Dirnt",
+     "character": "Mike Dirnt",
+     "popularity": 0.5
+    },
+    {
+     "name": "Tré Cool",
+     "character": "Tre Cool",
+     "popularity": 0.7
+    },
+    {
+     "name": "Joe Mantegna",
+     "character": "Fat Tony",
+     "popularity": 2.2
+    },
+    {
+     "name": "Tom Hanks",
+     "character": "Tom Hanks",
+     "popularity": 10.9
+    }
+   ]
+  }
+ ]
+}
