@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-31",
+ "movies": [
+  {
+   "tmdb_id": 934433,
+   "imdb_id": "tt17663992",
+   "title": "Scream VI",
+   "year": 2023,
+   "imdb": 6.4,
+   "poster": "https://image.tmdb.org/t/p/w342/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+   "cast": [
+    {
+     "name": "Melissa Barrera",
+     "character": "Sam Carpenter",
+     "popularity": 2.4
+    },
+    {
+     "name": "Jenna Ortega",
+     "character": "Tara Carpenter",
+     "popularity": 8.3
+    },
+    {
+     "name": "Jasmin Savoy Brown",
+     "character": "Mindy Meeks-Martin",
+     "popularity": 1.1
+    },
+    {
+     "name": "Mason Gooding",
+     "character": "Chad Meeks-Martin",
+     "popularity": 1.8
+    },
+    {
+     "name": "Jack Champion",
+     "character": "Ethan Landry",
+     "popularity": 1.3
+    },
+    {
+     "name": "Roger L. Jackson",
+     "character": "'The Voice'",
+     "popularity": 1.6
+    },
+    {
+     "name": "Liana Liberato",
+     "character": "Quinn Bailey",
+     "popularity": 2
+    },
+    {
+     "name": "Dermot Mulroney",
+     "character": "Detective Bailey",
+     "popularity": 5
+    },
+    {
+     "name": "Devyn Nekoda",
+     "character": "Anika Kayoko",
+     "popularity": 0.8
+    },
+    {
+     "name": "Josh Segarra",
+     "character": "Danny Brackett",
+     "popularity": 2.3
+    },
+    {
+     "name": "Hayden Panettiere",
+     "character": "Kirby Reed",
+     "popularity": 5.6
+    },
+    {
+     "name": "Henry Czerny",
+     "character": "Dr. Christopher Stone",
+     "popularity": 1.3
+    },
+    {
+     "name": "Tony Revolori",
+     "character": "Jason Carvey",
+     "popularity": 1.9
+    },
+    {
+     "name": "Skeet Ulrich",
+     "character": "Billy Loomis",
+     "popularity": 3.1
+    },
+    {
+     "name": "Samara Weaving",
+     "character": "Laura Crane",
+     "popularity": 6.2
+    },
+    {
+     "name": "Courteney Cox",
+     "character": "Gale Weathers",
+     "popularity": 4.6
+    },
+    {
+     "name": "Matthew Giuffrida",
+     "character": "Paul 2.0",
+     "popularity": 1.1
+    },
+    {
+     "name": "Andre Anthony",
+     "character": "Frankie",
+     "popularity": 0.8
+    },
+    {
+     "name": "Thomas Cadrot",
+     "character": "Brooks",
+     "popularity": 1.4
+    },
+    {
+     "name": "Barry Morgan",
+     "character": "TV Reporter",
+     "popularity": 0.1
+    },
+    {
+     "name": "Chanel Mings",
+     "character": "Restaurant Hostess",
+     "popularity": 0.2
+    },
+    {
+     "name": "Erika Prevost",
+     "character": "Frat Party Girl",
+     "popularity": 0.4
+    },
+    {
+     "name": "Jesse Camacho",
+     "character": "Frat Dude",
+     "popularity": 0.7
+    },
+    {
+     "name": "Jenna Wheeler-Hughes",
+     "character": "Angry Woman",
+     "popularity": 0.4
+    },
+    {
+     "name": "Mizinga Mwinga",
+     "character": "Police Officer",
+     "popularity": 0.3
+    },
+    {
+     "name": "Céleste Dubé",
+     "character": "Police Officer",
+     "popularity": 0.1
+    },
+    {
+     "name": "André Bédard",
+     "character": "Police Officer",
+     "popularity": 0.4
+    },
+    {
+     "name": "Eric Davis",
+     "character": "Reporter #1",
+     "popularity": 0.1
+    },
+    {
+     "name": "Lydia Zadel",
+     "character": "Reporter #2",
+     "popularity": 0.4
+    },
+    {
+     "name": "Elizabeth Neale",
+     "character": "EMT",
+     "popularity": 0.2
+    },
+    {
+     "name": "Justin Johnson",
+     "character": "Gale's Cameraman",
+     "popularity": 0
+    },
+    {
+     "name": "Stephane Ishmael",
+     "character": "MTA Worker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Max Laferriere",
+     "character": "Ghostface",
+     "popularity": 0.2
+    },
+    {
+     "name": "Jack Quaid",
+     "character": "Richie Kirsch",
+     "popularity": 3.3
+    },
+    {
+     "name": "Jason Cavalier",
+     "character": "Bodega Clerk",
+     "popularity": 0.4
+    },
+    {
+     "name": "Thom Newell",
+     "character": "Greg Bruckner",
+     "popularity": 0.3
+    },
+    {
+     "name": "Tim Robinson",
+     "character": "Paul 2.0",
+     "popularity": 1.2
+    },
+    {
+     "name": "Akiva Schaffer",
+     "character": "Subway Ghostface",
+     "popularity": 1.4
+    }
+   ]
+  },
+  {
+   "tmdb_id": 82520,
+   "imdb_id": "tt1677082",
+   "title": "Return",
+   "year": 2011,
+   "imdb": 6.1,
+   "poster": "https://image.tmdb.org/t/p/w342/xAuR564U2njKKcXSbfbq36rZLeA.jpg",
+   "cast": [
+    {
+     "name": "Linda Cardellini",
+     "character": "Kelli",
+     "popularity": 4.3
+    },
+    {
+     "name": "Michael Shannon",
+     "character": "Mike",
+     "popularity": 3.5
+    },
+    {
+     "name": "John Slattery",
+     "character": "Bud",
+     "popularity": 3.2
+    },
+    {
+     "name": "Talia Balsam",
+     "character": "Julie",
+     "popularity": 1
+    },
+    {
+     "name": "Emma Rayne Lyle",
+     "character": "Jackie",
+     "popularity": 0.5
+    },
+    {
+     "name": "Paul Sparks",
+     "character": "Ed",
+     "popularity": 1.6
+    },
+    {
+     "name": "Louisa Krause",
+     "character": "Shannon",
+     "popularity": 2.1
+    },
+    {
+     "name": "Rosie Benton",
+     "character": "Brooke",
+     "popularity": 0.4
+    },
+    {
+     "name": "Rutanya Alda",
+     "character": "Mrs. Miller",
+     "popularity": 1.2
+    },
+    {
+     "name": "James Murtaugh",
+     "character": "Mr. Miller",
+     "popularity": 0.9
+    }
+   ]
+  },
+  {
+   "tmdb_id": 1597,
+   "imdb_id": "tt0212338",
+   "title": "Meet the Parents",
+   "year": 2000,
+   "imdb": 7,
+   "poster": "https://image.tmdb.org/t/p/w342/5tXJ9ctuyEOMUFLaeqRisbXowWs.jpg",
+   "cast": [
+    {
+     "name": "Ben Stiller",
+     "character": "Greg Focker",
+     "popularity": 5.8
+    },
+    {
+     "name": "Robert De Niro",
+     "character": "Jack Byrnes",
+     "popularity": 7.6
+    },
+    {
+     "name": "Teri Polo",
+     "character": "Pam Byrnes",
+     "popularity": 3
+    },
+    {
+     "name": "Blythe Danner",
+     "character": "Dina Byrnes",
+     "popularity": 2.2
+    },
+    {
+     "name": "Jon Abrahams",
+     "character": "Denny Byrnes",
+     "popularity": 1.3
+    },
+    {
+     "name": "Nicole DeHuff",
+     "character": "Debbie Byrnes",
+     "popularity": 0.7
+    },
+    {
+     "name": "Owen Wilson",
+     "character": "Kevin Rawley",
+     "popularity": 7
+    },
+    {
+     "name": "James Rebhorn",
+     "character": "Dr. Larry Banks",
+     "popularity": 1.5
+    },
+    {
+     "name": "Tom McCarthy",
+     "character": "Dr. Bob Banks",
+     "popularity": 1.6
+    },
+    {
+     "name": "Phyllis George",
+     "character": "Linda Banks",
+     "popularity": 0.4
+    },
+    {
+     "name": "Kali Rocha",
+     "character": "Flight Attendant",
+     "popularity": 1.3
+    },
+    {
+     "name": "Bernie Sheredy",
+     "character": "Norm the Interrogator",
+     "popularity": 0.1
+    },
+    {
+     "name": "Judah Friedlander",
+     "character": "Pharmacy Clerk",
+     "popularity": 1.4
+    },
+    {
+     "name": "Peter Bartlett",
+     "character": "Animal Shelter Worker",
+     "popularity": 0.4
+    },
+    {
+     "name": "John Elsen",
+     "character": "Chicago Airport Security",
+     "popularity": 0.6
+    },
+    {
+     "name": "Mark Hammer",
+     "character": "Hospital Patient",
+     "popularity": 0.3
+    },
+    {
+     "name": "Amy Hohn",
+     "character": "Ticket Agent",
+     "popularity": 0.3
+    },
+    {
+     "name": "William Severs",
+     "character": "Father O'Boyle",
+     "popularity": 0.2
+    },
+    {
+     "name": "John Fiore",
+     "character": "Kinky",
+     "popularity": 0.8
+    },
+    {
+     "name": "Marilyn Dobrin",
+     "character": "Lost Luggage Clerk",
+     "popularity": 0.2
+    },
+    {
+     "name": "Marci Reid",
+     "character": "Traveler",
+     "popularity": 0.1
+    },
+    {
+     "name": "Frank Santorelli",
+     "character": "Courier",
+     "popularity": 0.3
+    },
+    {
+     "name": "Russell Hornsby",
+     "character": "Late Night Courier",
+     "popularity": 2.2
+    },
+    {
+     "name": "Patricia Cook",
+     "character": "Little Girl",
+     "popularity": 0.2
+    },
+    {
+     "name": "Cody Arens",
+     "character": "Little Boy",
+     "popularity": 0.5
+    },
+    {
+     "name": "Cole Hawkins",
+     "character": "Little Boy",
+     "popularity": 0.5
+    },
+    {
+     "name": "Spencer Breslin",
+     "character": "Little Boy",
+     "popularity": 1.3
+    },
+    {
+     "name": "Ina Rosenthal",
+     "character": "Wedding Worker",
+     "popularity": 0.1
+    },
+    {
+     "name": "Kim Rideout",
+     "character": "Nurse",
+     "popularity": 0.2
+    },
+    {
+     "name": "Kresh Novakovic",
+     "character": "Airport Policeman",
+     "popularity": 0.7
+    },
+    {
+     "name": "John Joseph Gallagher",
+     "character": "Cop",
+     "popularity": 0.3
+    },
+    {
+     "name": "G.A. Aguilar",
+     "character": "Cop",
+     "popularity": 0.3
+    },
+    {
+     "name": "Lynn Ann Castle",
+     "character": "Security Guard",
+     "popularity": 0.1
+    }
+   ]
+  }
+ ]
+}
